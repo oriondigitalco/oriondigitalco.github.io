@@ -211,6 +211,7 @@ function layout({
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
   <script defer src="${prefix}assets/js/config.js"></script>
   <script defer src="${prefix}assets/js/services-data.js"></script>
+  <script defer src="${prefix}assets/js/currency.js"></script>
   ${includeServicesScripts ? `<script defer src="${prefix}assets/js/services.js"></script>` : ""}
   <script defer src="${prefix}assets/js/main.js"></script>
   <script defer src="${prefix}assets/js/animations.js"></script>
@@ -381,7 +382,7 @@ fs.writeFileSync(
 
         <div id="services-grid" class="services-grid"></div>
         <div id="services-empty" class="empty-state" hidden>No services match your current search or category filter.</div>
-        <p class="metrics-footnote">
+        <p class="metrics-footnote" data-pricing-footnote>
           * Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
         </p>
       </div>
@@ -754,7 +755,7 @@ for (const s of SERVICES) {
             <nav class="breadcrumb" aria-label="Breadcrumb">
               <a href="../">Home</a> <span>/</span> <a href="../services.html">Services</a> <span>/</span> <span>${esc(s.title)}</span>
             </nav>
-            <span class="eyebrow">${esc(s.category)} &middot; Starting at NZ$${s.startingPrice}*</span>
+            <span class="eyebrow">${esc(s.category)} &middot; <span data-price-nzd="${s.startingPrice}" data-price-prefix="Starting at " data-price-suffix="*">Starting at NZ$${s.startingPrice}*</span></span>
             <h1 class="section-title" style="margin-top: 0.75rem;">${esc(s.title)}</h1>
             <p class="section-lead" style="margin-top: 1rem;">${esc(s.overview)}</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
@@ -820,7 +821,7 @@ for (const s of SERVICES) {
                 (pkg, idx) => `
             <div class="package-card${idx === 1 ? " package-card--featured" : ""}" data-pkg-panel="${pkg.tier.toLowerCase()}">
               <div class="package-card__tier">${esc(pkg.tier)} &mdash; ${esc(pkg.name)}</div>
-              <div class="package-card__price">NZ$${pkg.price}*</div>
+              <div class="package-card__price" data-price-nzd="${pkg.price}" data-price-suffix="*">NZ$${pkg.price}*</div>
               <div class="package-card__meta">${esc(pkg.deliveryTime)} &middot; ${esc(pkg.revisions)}</div>
               <p style="font-size: 0.9375rem; font-weight: 500;">${esc(pkg.deliverables)}</p>
               <ul class="package-card__list" style="color: var(--fg-muted);">
@@ -837,9 +838,9 @@ for (const s of SERVICES) {
               <thead>
                 <tr>
                   <th>Comparison</th>
-                  <th>BASIC (NZ$${s.packages.basic.price}*)</th>
-                  <th>STANDARD (NZ$${s.packages.standard.price}*)</th>
-                  <th>PREMIUM (NZ$${s.packages.premium.price}*)</th>
+                  <th>BASIC (<span data-price-nzd="${s.packages.basic.price}" data-price-suffix="*">NZ$${s.packages.basic.price}*</span>)</th>
+                  <th>STANDARD (<span data-price-nzd="${s.packages.standard.price}" data-price-suffix="*">NZ$${s.packages.standard.price}*</span>)</th>
+                  <th>PREMIUM (<span data-price-nzd="${s.packages.premium.price}" data-price-suffix="*">NZ$${s.packages.premium.price}*</span>)</th>
                 </tr>
               </thead>
               <tbody>
@@ -849,7 +850,7 @@ for (const s of SERVICES) {
               </tbody>
             </table>
           </div>
-          <p class="metrics-footnote">* Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
+          <p class="metrics-footnote" data-pricing-footnote>* Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
         </div>
       </section>
 
@@ -888,7 +889,7 @@ for (const s of SERVICES) {
             <article class="service-card">
               <div class="service-card__media"><img src="../${r.thumbnail}" alt="${esc(r.title)}" width="800" height="500" loading="lazy"></div>
               <div class="service-card__body">
-                <div class="service-card__meta"><span>${esc(r.category)}</span><span>From NZ$${r.startingPrice}*</span></div>
+                <div class="service-card__meta"><span>${esc(r.category)}</span><span data-price-nzd="${r.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${r.startingPrice}*</span></div>
                 <h3 class="service-card__title">${esc(r.title)}</h3>
                 <p class="service-card__desc">${esc(r.shortDescription)}</p>
                 <a class="btn btn--sm btn--primary-light" href="./${r.slug}.html">View Details</a>

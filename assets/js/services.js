@@ -105,7 +105,10 @@
         priceLabel.textContent = "Starting at";
         var priceVal = document.createElement("span");
         priceVal.className = "service-card__price";
-        priceVal.textContent = (cfg.currencySymbol || "NZ$") + s.startingPrice + "*";
+        priceVal.setAttribute("data-price-nzd", String(s.startingPrice));
+        priceVal.setAttribute("data-price-suffix", "*");
+        priceVal.textContent =
+          (window.ORION_CURRENCY ? window.ORION_CURRENCY.formatPrice(s.startingPrice) : (cfg.currencySymbol || "NZ$") + s.startingPrice) + "*";
         priceRow.appendChild(priceLabel);
         priceRow.appendChild(priceVal);
 

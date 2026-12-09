@@ -204,9 +204,13 @@
       tier.className = "package-card__tier";
       tier.textContent = pkg.tier + " — " + pkg.name;
 
+      var curFmt = window.ORION_CURRENCY
+        ? window.ORION_CURRENCY.formatPrice(pkg.price)
+        : (cfg.currencySymbol || "NZ$") + pkg.price;
+
       var price = document.createElement("div");
       price.className = "package-card__price";
-      price.textContent = (cfg.currencySymbol || "NZ$") + pkg.price;
+      price.textContent = curFmt;
 
       var meta = document.createElement("div");
       meta.className = "package-card__meta";
@@ -227,7 +231,7 @@
         "?service=" +
         encodeURIComponent(service.title) +
         "&package=" +
-        encodeURIComponent(pkg.tier + " (" + (cfg.currencySymbol || "NZ$") + pkg.price + ")");
+        encodeURIComponent(pkg.tier + " (" + curFmt + ")");
       cta.textContent = "Order / Select " + pkg.tier;
 
       card.appendChild(tier);
@@ -238,10 +242,11 @@
       grid.appendChild(card);
     });
 
+    var curState = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState() : { code: "NZD", name: "New Zealand Dollar" };
     var note = document.createElement("p");
     note.className = "config-notice";
     note.style.marginTop = "1.25rem";
-    note.textContent = "Starting rates in New Zealand Dollars (NZ$). USD billing available for international clients. " + (service.expenseNote || "Final scope is confirmed in writing before kickoff.");
+    note.textContent = "Approximate rates in " + curState.name + " (" + curState.code + "). " + (service.expenseNote || "Final scope is confirmed in writing before kickoff.");
 
     body.appendChild(grid);
     body.appendChild(note);
@@ -290,14 +295,23 @@
     if (!form) return;
 
     var serviceSelect = document.getElementById("enquiry-service");
-    if (serviceSelect && window.ORION_SERVICES) {
+    function populateServiceOptions() {
+      if (!serviceSelect || !window.ORION_SERVICES) return;
+      var currentVal = serviceSelect.value;
+      while (serviceSelect.options.length > 1) serviceSelect.remove(1);
       window.ORION_SERVICES.forEach(function (s) {
         var opt = document.createElement("option");
+        var priceTxt = window.ORION_CURRENCY
+          ? window.ORION_CURRENCY.formatPrice(s.startingPrice)
+          : (cfg.currencySymbol || "NZ$") + s.startingPrice;
         opt.value = s.title;
-        opt.textContent = s.title + " (From " + (cfg.currencySymbol || "NZ$") + s.startingPrice + ")";
+        opt.textContent = s.title + " (From " + priceTxt + ")";
         serviceSelect.appendChild(opt);
       });
+      if (currentVal) serviceSelect.value = currentVal;
     }
+    populateServiceOptions();
+    document.addEventListener("orion:currency-ready", populateServiceOptions);
 
     var params = new URLSearchParams(window.location.search);
     var preService = params.get("service");
@@ -379,7 +393,7 @@
         "Country: " + country,
         "Required Service: " + service,
         "Selected Package: " + (pkg || "Undecided"),
-        "Estimated Budget (NZD / USD): " + (budget || "To be discussed"),
+        "Estimated Budget (" + (window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().code : "NZD") + "): " + (budget || "To be discussed"),
         "",
         "Project Description:",
         desc,
