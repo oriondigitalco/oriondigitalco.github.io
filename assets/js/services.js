@@ -72,7 +72,7 @@
         media.className = "service-card__media";
         var img = document.createElement("img");
         img.src = resolvePath(s.thumbnail);
-        img.alt = s.title + " liquid glass illustration";
+        img.alt = s.title + " — ORION.DIGITAL New Zealand Service";
         img.width = 800;
         img.height = 500;
         img.loading = "lazy";
@@ -105,7 +105,7 @@
         priceLabel.textContent = "Starting at";
         var priceVal = document.createElement("span");
         priceVal.className = "service-card__price";
-        priceVal.textContent = "$" + s.startingPrice + "*";
+        priceVal.textContent = (cfg.currencySymbol || "NZ$") + s.startingPrice + "*";
         priceRow.appendChild(priceLabel);
         priceRow.appendChild(priceVal);
 

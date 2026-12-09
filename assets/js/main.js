@@ -206,7 +206,7 @@
 
       var price = document.createElement("div");
       price.className = "package-card__price";
-      price.textContent = "$" + pkg.price;
+      price.textContent = (cfg.currencySymbol || "NZ$") + pkg.price;
 
       var meta = document.createElement("div");
       meta.className = "package-card__meta";
@@ -227,7 +227,7 @@
         "?service=" +
         encodeURIComponent(service.title) +
         "&package=" +
-        encodeURIComponent(pkg.tier + " ($" + pkg.price + ")");
+        encodeURIComponent(pkg.tier + " (" + (cfg.currencySymbol || "NZ$") + pkg.price + ")");
       cta.textContent = "Order / Select " + pkg.tier;
 
       card.appendChild(tier);
@@ -241,7 +241,7 @@
     var note = document.createElement("p");
     note.className = "config-notice";
     note.style.marginTop = "1.25rem";
-    note.textContent = "Starting rates in USD ($). " + (service.expenseNote || "Final scope is confirmed in writing before kickoff.");
+    note.textContent = "Starting rates in New Zealand Dollars (NZ$). USD billing available for international clients. " + (service.expenseNote || "Final scope is confirmed in writing before kickoff.");
 
     body.appendChild(grid);
     body.appendChild(note);
@@ -294,7 +294,7 @@
       window.ORION_SERVICES.forEach(function (s) {
         var opt = document.createElement("option");
         opt.value = s.title;
-        opt.textContent = s.title + " (From $" + s.startingPrice + ")";
+        opt.textContent = s.title + " (From " + (cfg.currencySymbol || "NZ$") + s.startingPrice + ")";
         serviceSelect.appendChild(opt);
       });
     }

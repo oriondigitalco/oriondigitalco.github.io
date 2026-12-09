@@ -4,7 +4,7 @@ import vm from "node:vm";
 
 const rootDir = path.resolve("c:/Users/Lenovo/Downloads/New Project/orion-digital");
 const SITE_URL = "https://oriondigitalco.github.io";
-const OG_IMAGE = `${SITE_URL}/assets/images/logo/orion-logo.jpg`;
+const OG_IMAGE = `${SITE_URL}/assets/images/og-cover.png`;
 
 function loadGlobalScript(relPath) {
   const code = fs.readFileSync(path.join(rootDir, relPath), "utf8");
@@ -42,7 +42,7 @@ function layout({
 }) {
   const canonicalUrl = `${SITE_URL}/${pagePath}`;
   const navItems = [
-    { id: "home", label: "HOME", href: `${prefix}index.html` },
+    { id: "home", label: "HOME", href: `${prefix}` },
     { id: "portfolio", label: "WORK", href: `${prefix}portfolio.html` },
     { id: "services", label: "SERVICES", href: `${prefix}services.html` },
     { id: "about", label: "ABOUT", href: `${prefix}about.html` },
@@ -66,6 +66,8 @@ function layout({
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${esc(robots)}">
+  <meta name="geo.region" content="NZ">
+  <meta name="geo.placename" content="New Zealand">
   <meta name="google-site-verification" content="SXlWFpTgsWYyiMwQF1o4yowxIzICVfzBjNR3PacFa1w">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1SB0ET3B0"></script>
@@ -85,12 +87,14 @@ function layout({
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:image" content="${OG_IMAGE}">
-  <meta property="og:image:alt" content="ORION.DIGITAL Original OD Monogram Logo">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ORION.DIGITAL — Digital Marketing, SEO &amp; Web Design Studio New Zealand">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${OG_IMAGE}">
-  <meta name="twitter:image:alt" content="ORION.DIGITAL Original OD Monogram Logo">
+  <meta name="twitter:image:alt" content="ORION.DIGITAL — Digital Marketing, SEO &amp; Web Design Studio New Zealand">
   <link rel="icon" type="image/svg+xml" href="${prefix}assets/icons/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,7 +115,7 @@ function layout({
 
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand-mark" href="${prefix}index.html" data-brand-logo aria-label="ORION.DIGITAL Home">
+      <a class="brand-mark" href="${prefix}" data-brand-logo aria-label="ORION.DIGITAL Home">
         <span class="brand-mark__badge" aria-hidden="true">OD</span>
         <span>ORION.DIGITAL</span>
       </a>
@@ -183,7 +187,7 @@ function layout({
 
       <div class="footer-bar">
         <div class="footer-inline-links">
-          <a href="${prefix}index.html">Home</a>
+          <a href="${prefix}">Home</a>
           <a href="${prefix}portfolio.html">Work</a>
           <a href="${prefix}services.html">Services</a>
           <a href="${prefix}about.html">About</a>
@@ -251,7 +255,7 @@ fs.writeFileSync(
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/index.html` },
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
             { "@type": "ListItem", "position": 2, "name": "About", "item": `${SITE_URL}/about.html` }
           ]
         }
@@ -261,7 +265,7 @@ fs.writeFileSync(
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span>About</span>
+          <a href="./">Home</a> <span aria-hidden="true">/</span> <span>About</span>
         </nav>
         <span class="eyebrow">ABOUT THE STUDIO</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">NOT JUST AN AGENCY.<br>YOUR DIGITAL GROWTH PARTNER.</h1>
@@ -338,7 +342,7 @@ fs.writeFileSync(
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/index.html` },
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
             { "@type": "ListItem", "position": 2, "name": "Services", "item": `${SITE_URL}/services.html` }
           ]
         }
@@ -348,12 +352,12 @@ fs.writeFileSync(
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span>Services</span>
+          <a href="./">Home</a> <span aria-hidden="true">/</span> <span>Services</span>
         </nav>
         <span class="eyebrow">SERVICE CATALOGUE</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">EVERYTHING YOUR BRAND<br>NEEDS TO GROW.</h1>
         <p class="section-lead" style="margin-top: 1rem;">
-          Search and filter across all 15 services. Every service includes Basic, Standard, and Premium tiers in USD ($).
+          Search and filter across all 15 services. Every service includes Basic, Standard, and Premium tiers in New Zealand Dollars (NZ$).
         </p>
       </div>
     </section>
@@ -378,7 +382,7 @@ fs.writeFileSync(
         <div id="services-grid" class="services-grid"></div>
         <div id="services-empty" class="empty-state" hidden>No services match your current search or category filter.</div>
         <p class="metrics-footnote">
-          * Starting rates shown in USD ($), with transparent NZD billing available on request for New Zealand businesses. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
+          * Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
         </p>
       </div>
     </section>
@@ -406,7 +410,7 @@ fs.writeFileSync(
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/index.html` },
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
             { "@type": "ListItem", "position": 2, "name": "Work", "item": `${SITE_URL}/portfolio.html` }
           ]
         }
@@ -416,7 +420,7 @@ fs.writeFileSync(
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span>Work</span>
+          <a href="./">Home</a> <span aria-hidden="true">/</span> <span>Work</span>
         </nav>
         <span class="eyebrow">SELECTED WORK</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">GOOD WORK.<br>REAL IMPACT.</h1>
@@ -483,7 +487,7 @@ fs.writeFileSync(
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/index.html` },
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/` },
             { "@type": "ListItem", "position": 2, "name": "Contact", "item": `${SITE_URL}/contact.html` }
           ]
         }
@@ -493,7 +497,7 @@ fs.writeFileSync(
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact</span>
+          <a href="./">Home</a> <span aria-hidden="true">/</span> <span>Contact</span>
         </nav>
         <span class="eyebrow">ENQUIRIES &amp; CONSULTATIONS &middot; NEW ZEALAND &amp; GLOBAL</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">BOOK A FREE CONSULTATION.</h1>
@@ -605,7 +609,7 @@ fs.writeFileSync(
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> <span>/</span> <span>Privacy Policy</span></nav>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> <span>/</span> <span>Privacy Policy</span></nav>
         <h1 class="section-title">Privacy Policy</h1>
         <p class="section-lead" style="margin-top: 0.75rem;">Effective Date: December 2026 &middot; ORION.DIGITAL</p>
       </div>
@@ -634,7 +638,7 @@ fs.writeFileSync(
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> <span>/</span> <span>Terms of Service</span></nav>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> <span>/</span> <span>Terms of Service</span></nav>
         <h1 class="section-title">Terms of Service</h1>
         <p class="section-lead" style="margin-top: 0.75rem;">Effective Date: December 2026 &middot; ORION.DIGITAL</p>
       </div>
@@ -642,7 +646,7 @@ fs.writeFileSync(
     <section class="section">
       <div class="container" style="max-width: 76ch;">
         <h2 style="margin-bottom: 0.75rem;">1. Pricing &amp; Written Scope</h2>
-        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in USD ($), with transparent NZD billing available on request for New Zealand clients. Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
+        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in New Zealand Dollars (NZ$), with USD billing available on request for international clients. Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
         <h2 style="margin-bottom: 0.75rem;">2. Third-Party Expenses &amp; Client Ownership</h2>
         <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Paid advertising budgets, domain registrations, web hosting, and third-party software subscriptions are billed directly to the client so you retain 100% ownership of your accounts and assets.</p>
         <h2 style="margin-bottom: 0.75rem;">3. Performance &amp; Revisions</h2>
@@ -668,7 +672,7 @@ fs.writeFileSync(
         <h1 class="hero__title" style="margin-top: 0.75rem;">Page Not Found.</h1>
         <p class="hero__sub" style="margin-inline: 0;">The page you requested may have moved or does not exist.</p>
         <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;">
-          <a class="btn btn--primary-light" href="./index.html">Back to Home</a>
+          <a class="btn btn--primary-light" href="./">Back to Home</a>
           <a class="btn btn--outline-light" href="./services.html">Browse Services</a>
         </div>
       </div>
@@ -724,7 +728,7 @@ for (const s of SERVICES) {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/index.html` },
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services.html` },
           { "@type": "ListItem", position: 3, name: s.title, item: `${SITE_URL}/${svcPagePath}` }
         ]
@@ -748,9 +752,9 @@ for (const s of SERVICES) {
         <div class="container editorial-split" style="align-items: center;">
           <div>
             <nav class="breadcrumb" aria-label="Breadcrumb">
-              <a href="../index.html">Home</a> <span>/</span> <a href="../services.html">Services</a> <span>/</span> <span>${esc(s.title)}</span>
+              <a href="../">Home</a> <span>/</span> <a href="../services.html">Services</a> <span>/</span> <span>${esc(s.title)}</span>
             </nav>
-            <span class="eyebrow">${esc(s.category)} &middot; Starting at $${s.startingPrice}*</span>
+            <span class="eyebrow">${esc(s.category)} &middot; Starting at NZ$${s.startingPrice}*</span>
             <h1 class="section-title" style="margin-top: 0.75rem;">${esc(s.title)}</h1>
             <p class="section-lead" style="margin-top: 1rem;">${esc(s.overview)}</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
@@ -800,7 +804,7 @@ for (const s of SERVICES) {
       <section id="packages" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">PACKAGES &amp; PRICING (USD / NZD AVAILABLE)</span>
+            <span class="eyebrow">PACKAGES &amp; PRICING (NZD)</span>
             <h2 class="section-title">Choose your ${esc(s.title)} tier.</h2>
           </div>
 
@@ -816,7 +820,7 @@ for (const s of SERVICES) {
                 (pkg, idx) => `
             <div class="package-card${idx === 1 ? " package-card--featured" : ""}" data-pkg-panel="${pkg.tier.toLowerCase()}">
               <div class="package-card__tier">${esc(pkg.tier)} &mdash; ${esc(pkg.name)}</div>
-              <div class="package-card__price">$${pkg.price}*</div>
+              <div class="package-card__price">NZ$${pkg.price}*</div>
               <div class="package-card__meta">${esc(pkg.deliveryTime)} &middot; ${esc(pkg.revisions)}</div>
               <p style="font-size: 0.9375rem; font-weight: 500;">${esc(pkg.deliverables)}</p>
               <ul class="package-card__list" style="color: var(--fg-muted);">
@@ -833,9 +837,9 @@ for (const s of SERVICES) {
               <thead>
                 <tr>
                   <th>Comparison</th>
-                  <th>BASIC ($${s.packages.basic.price}*)</th>
-                  <th>STANDARD ($${s.packages.standard.price}*)</th>
-                  <th>PREMIUM ($${s.packages.premium.price}*)</th>
+                  <th>BASIC (NZ$${s.packages.basic.price}*)</th>
+                  <th>STANDARD (NZ$${s.packages.standard.price}*)</th>
+                  <th>PREMIUM (NZ$${s.packages.premium.price}*)</th>
                 </tr>
               </thead>
               <tbody>
@@ -845,7 +849,7 @@ for (const s of SERVICES) {
               </tbody>
             </table>
           </div>
-          <p class="metrics-footnote">* Starting rates shown in USD ($), with transparent NZD billing available on request for New Zealand businesses. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
+          <p class="metrics-footnote">* Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
         </div>
       </section>
 
@@ -884,7 +888,7 @@ for (const s of SERVICES) {
             <article class="service-card">
               <div class="service-card__media"><img src="../${r.thumbnail}" alt="${esc(r.title)}" width="800" height="500" loading="lazy"></div>
               <div class="service-card__body">
-                <div class="service-card__meta"><span>${esc(r.category)}</span><span>From $${r.startingPrice}*</span></div>
+                <div class="service-card__meta"><span>${esc(r.category)}</span><span>From NZ$${r.startingPrice}*</span></div>
                 <h3 class="service-card__title">${esc(r.title)}</h3>
                 <p class="service-card__desc">${esc(r.shortDescription)}</p>
                 <a class="btn btn--sm btn--primary-light" href="./${r.slug}.html">View Details</a>
@@ -921,7 +925,7 @@ for (const p of PORTFOLIO) {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/index.html` },
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
           { "@type": "ListItem", position: 2, name: "Work", item: `${SITE_URL}/portfolio.html` },
           { "@type": "ListItem", position: 3, name: p.title, item: `${SITE_URL}/${portPagePath}` }
         ]
@@ -942,7 +946,7 @@ for (const p of PORTFOLIO) {
       <section class="page-hero">
         <div class="container">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a> <span>/</span> <a href="../portfolio.html">Work</a> <span>/</span> <span>${esc(p.title)}</span>
+            <a href="../">Home</a> <span>/</span> <a href="../portfolio.html">Work</a> <span>/</span> <span>${esc(p.title)}</span>
           </nav>
           <span class="eyebrow">${esc(p.industry)}</span>
           <h1 class="section-title" style="margin-top: 0.75rem;">${esc(p.title)}</h1>
