@@ -98,7 +98,7 @@ try {
   await page.fill("#enquiry-name", "Alex Rivera");
   await page.fill("#enquiry-email", "alex@example.com");
   await page.fill("#enquiry-country", "United States");
-  await page.selectOption("#enquiry-service", "SEO Optimization");
+  await page.selectOption("#enquiry-service", "SEO Optimisation");
   await page.fill("#enquiry-description", "Looking for a technical SEO audit and metadata plan for our SaaS website.");
   await page.locator('#enquiry-form button[type="submit"]').click();
   assert(await page.locator("#enquiry-output").isVisible(), "Valid contact form submission generates formatted enquiry preview");

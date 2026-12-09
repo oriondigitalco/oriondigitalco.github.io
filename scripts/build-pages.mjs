@@ -53,8 +53,13 @@ function layout({
     ? `<script type="application/ld+json">${JSON.stringify(schemaJson)}</script>`
     : "";
 
+  const hreflangTags =
+    robots.indexOf("noindex") === -1
+      ? `\n  <link rel="alternate" hreflang="en-NZ" href="${esc(canonicalUrl)}">\n  <link rel="alternate" hreflang="x-default" href="${esc(canonicalUrl)}">`
+      : "";
+
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -71,10 +76,10 @@ function layout({
     gtag('config', 'G-R1SB0ET3B0');
   </script>
   <meta name="theme-color" content="#000000">
-  <link rel="canonical" href="${esc(canonicalUrl)}">
+  <link rel="canonical" href="${esc(canonicalUrl)}">${hreflangTags}
   <link rel="apple-touch-icon" href="${prefix}assets/images/logo/orion-logo.jpg">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="en_NZ">
   <meta property="og:site_name" content="ORION.DIGITAL">
   <meta property="og:url" content="${esc(canonicalUrl)}">
   <meta property="og:title" content="${esc(title)}">
@@ -215,8 +220,8 @@ fs.writeFileSync(
   path.join(rootDir, "about.html"),
   layout({
     pagePath: "about.html",
-    title: "About ORION.DIGITAL — Creative & Digital Studio",
-    description: "Learn about ORION.DIGITAL, an independent creative and digital marketing studio with 5+ years of experience serving international clients.",
+    title: "About ORION.DIGITAL — NZ Digital Marketing & Creative Studio",
+    description: "Learn about ORION.DIGITAL, an independent digital marketing and creative studio with 5+ years experience serving businesses across New Zealand and globally.",
     activeNav: "about",
     schemaJson: {
       "@context": "https://schema.org",
@@ -225,14 +230,22 @@ fs.writeFileSync(
           "@type": "AboutPage",
           "name": "About ORION.DIGITAL",
           "url": `${SITE_URL}/about.html`,
+          "inLanguage": "en-NZ",
           "mainEntity": {
             "@type": "ProfessionalService",
             "name": "ORION.DIGITAL",
             "url": `${SITE_URL}/`,
             "logo": OG_IMAGE,
             "sameAs": ["https://www.instagram.com/oriondigital.co/"],
-            "areaServed": "Worldwide",
-            "description": "Independent creative and digital marketing studio with over 5 years of experience in social media management, SEO, paid advertising, branding, and web development."
+            "areaServed": [
+              { "@type": "Country", "name": "New Zealand" },
+              { "@type": "City", "name": "Auckland" },
+              { "@type": "City", "name": "Wellington" },
+              { "@type": "City", "name": "Christchurch" },
+              { "@type": "City", "name": "Hamilton" },
+              { "@type": "City", "name": "Tauranga" }
+            ],
+            "description": "Independent creative and digital marketing studio with over 5 years of experience serving New Zealand and global businesses with SEO, social media management, paid advertising, branding, and web development."
           }
         },
         {
@@ -273,7 +286,7 @@ fs.writeFileSync(
         <div class="pillar-grid">
           <div class="pillar-card">
             <h3>Core Expertise</h3>
-            <p style="color: var(--fg-muted);">Social media management, SEO optimization, paid campaigns, branding, video editing, and web development.</p>
+            <p style="color: var(--fg-muted);">Social media management, SEO optimisation, paid campaigns, branding, video editing, and web development for NZ and global brands.</p>
           </div>
           <div class="pillar-card">
             <h3>100% Client Ownership</h3>
@@ -285,7 +298,7 @@ fs.writeFileSync(
           </div>
           <div class="pillar-card">
             <h3>Modular Packages</h3>
-            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers in USD ($) adapted to your stage with written scope confirmation.</p>
+            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers with transparent NZD / USD billing adapted to your growth stage.</p>
           </div>
         </div>
       </div>
@@ -299,8 +312,8 @@ fs.writeFileSync(
   path.join(rootDir, "services.html"),
   layout({
     pagePath: "services.html",
-    title: "Services & Packages | ORION.DIGITAL",
-    description: "Browse all 15 digital marketing, social media, SEO, graphic design, video editing, and web development services from ORION.DIGITAL.",
+    title: "Digital Marketing, SEO & Web Design Services NZ | ORION",
+    description: "Explore 15 digital marketing, SEO optimisation, Google & Meta Ads, branding, video, and web design packages for New Zealand businesses.",
     activeNav: "services",
     includeServicesScripts: true,
     schemaJson: {
@@ -310,7 +323,17 @@ fs.writeFileSync(
           "@type": "CollectionPage",
           "name": "ORION.DIGITAL Services & Packages",
           "url": `${SITE_URL}/services.html`,
-          "description": "15 modular digital marketing, SEO, branding, video editing, and web development services."
+          "inLanguage": "en-NZ",
+          "description": "15 modular digital marketing, SEO optimisation, branding, video editing, and web development services for New Zealand and global businesses."
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "ORION.DIGITAL Service Catalogue",
+          "itemListElement": SERVICES.map((s) => ({
+            "@type": "Offer",
+            "priceCurrency": "NZD",
+            "itemOffered": { "@type": "Service", "name": s.title, "url": `${SITE_URL}/services/${s.slug}.html` }
+          }))
         },
         {
           "@type": "BreadcrumbList",
@@ -355,7 +378,7 @@ fs.writeFileSync(
         <div id="services-grid" class="services-grid"></div>
         <div id="services-empty" class="empty-state" hidden>No services match your current search or category filter.</div>
         <p class="metrics-footnote">
-          * Starting rates are in USD ($). Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
+          * Starting rates shown in USD ($), with transparent NZD billing available on request for New Zealand businesses. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
         </p>
       </div>
     </section>
@@ -368,8 +391,8 @@ fs.writeFileSync(
   path.join(rootDir, "portfolio.html"),
   layout({
     pagePath: "portfolio.html",
-    title: "Selected Work & Case Studies | ORION.DIGITAL",
-    description: "Explore ORION.DIGITAL case studies including DataWithDeepankar, Workingment, Beetle Dynamics, BoonToon, The Tutorment, and ShotsBySaqlain.",
+    title: "Selected Work & Digital Marketing Case Studies | ORION NZ",
+    description: "Explore ORION.DIGITAL case studies across education, tech, retail, and creative brands—showcasing SEO, social media growth, and high-impact design.",
     activeNav: "portfolio",
     schemaJson: {
       "@context": "https://schema.org",
@@ -377,7 +400,8 @@ fs.writeFileSync(
         {
           "@type": "CollectionPage",
           "name": "Selected Work & Case Studies | ORION.DIGITAL",
-          "url": `${SITE_URL}/portfolio.html`
+          "url": `${SITE_URL}/portfolio.html`,
+          "inLanguage": "en-NZ"
         },
         {
           "@type": "BreadcrumbList",
@@ -444,8 +468,8 @@ fs.writeFileSync(
   path.join(rootDir, "contact.html"),
   layout({
     pagePath: "contact.html",
-    title: "Contact & Free Consultation | ORION.DIGITAL",
-    description: "Book a free consultation with ORION.DIGITAL. Share your goals for social media, SEO, paid ads, branding, or web design and get a tailored roadmap.",
+    title: "Book a Free SEO & Marketing Consultation NZ | ORION.DIGITAL",
+    description: "Book a free strategy consultation with ORION.DIGITAL. Serving Auckland, Wellington, Christchurch, and New Zealand businesses with SEO, ads, and web design.",
     activeNav: "contact",
     schemaJson: {
       "@context": "https://schema.org",
@@ -453,7 +477,8 @@ fs.writeFileSync(
         {
           "@type": "ContactPage",
           "name": "Contact ORION.DIGITAL",
-          "url": `${SITE_URL}/contact.html`
+          "url": `${SITE_URL}/contact.html`,
+          "inLanguage": "en-NZ"
         },
         {
           "@type": "BreadcrumbList",
@@ -470,7 +495,7 @@ fs.writeFileSync(
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact</span>
         </nav>
-        <span class="eyebrow">ENQUIRIES &amp; CONSULTATIONS</span>
+        <span class="eyebrow">ENQUIRIES &amp; CONSULTATIONS &middot; NEW ZEALAND &amp; GLOBAL</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">BOOK A FREE CONSULTATION.</h1>
         <p class="section-lead" style="margin-top: 1rem;">
           Complete the project brief below to prepare a structured consultation request for our team.
@@ -484,11 +509,11 @@ fs.writeFileSync(
           <span class="eyebrow">DIRECT ENQUIRY WORKFLOW</span>
           <h2 class="section-title" style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Send a project brief.</h2>
           <p class="section-lead" style="margin-bottom: 1.5rem;">
-            Available for projects worldwide across North America, Europe, MENA, and APAC.
+            Serving businesses across New Zealand (Auckland, Wellington, Christchurch, Hamilton, Tauranga) and international partners worldwide.
           </p>
           <div class="pillar-card" style="margin-top: 1.5rem;">
             <h3>Transparent Billing &amp; Ownership</h3>
-            <p style="color: var(--fg-muted);">Paid advertising budgets, domain registration, web hosting, and paid third-party software subscriptions are billed separately so you retain 100% direct ownership.</p>
+            <p style="color: var(--fg-muted);">Paid advertising budgets, domain registration, web hosting, and paid third-party software subscriptions are billed separately so you retain 100% direct ownership. Invoices available in NZD or USD.</p>
           </div>
         </div>
 
@@ -511,8 +536,8 @@ fs.writeFileSync(
           </div>
 
           <div class="form-field">
-            <label class="form-label" for="enquiry-country">Country / Region *</label>
-            <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., United States, UK, UAE, India" required aria-describedby="enquiry-country-error">
+            <label class="form-label" for="enquiry-country">City / Country *</label>
+            <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., New Zealand (Auckland, Wellington, Christchurch)" required aria-describedby="enquiry-country-error">
             <span id="enquiry-country-error" class="form-error" role="alert"></span>
           </div>
 
@@ -535,12 +560,12 @@ fs.writeFileSync(
           </div>
 
           <div class="form-field form-field--full">
-            <label class="form-label" for="enquiry-budget">Estimated Budget (USD)</label>
+            <label class="form-label" for="enquiry-budget">Estimated Budget (NZD / USD Flexible)</label>
             <select id="enquiry-budget" class="form-control" name="budget">
-              <option value="Under $50">Under $50</option>
-              <option value="$50 - $150">$50 &ndash; $150</option>
-              <option value="$150 - $500">$150 &ndash; $500</option>
-              <option value="$500+">$500+</option>
+              <option value="Under NZ$100">Under NZ$100</option>
+              <option value="NZ$100 - NZ$300">NZ$100 &ndash; NZ$300</option>
+              <option value="NZ$300 - NZ$800">NZ$300 &ndash; NZ$800</option>
+              <option value="NZ$800+">NZ$800+</option>
             </select>
           </div>
 
@@ -575,8 +600,8 @@ fs.writeFileSync(
   path.join(rootDir, "privacy.html"),
   layout({
     pagePath: "privacy.html",
-    title: "Privacy Policy | ORION.DIGITAL",
-    description: "Privacy policy explaining how ORION.DIGITAL handles website visits, enquiry briefs, and data protection.",
+    title: "Privacy Policy & Client Data Protection | ORION.DIGITAL",
+    description: "Privacy policy explaining how ORION.DIGITAL handles website visits, consultation briefs, analytics, and client data protection in New Zealand & worldwide.",
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -604,8 +629,8 @@ fs.writeFileSync(
   path.join(rootDir, "terms.html"),
   layout({
     pagePath: "terms.html",
-    title: "Terms of Service | ORION.DIGITAL",
-    description: "Service terms, scope confirmation, third-party expenses, and client ownership policies for ORION.DIGITAL.",
+    title: "Terms of Service & Client Ownership Policy | ORION.DIGITAL",
+    description: "Service terms, written scope confirmation, transparent NZD/USD pricing, third-party ad spend billing, and 100% client asset ownership at ORION.DIGITAL.",
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -617,7 +642,7 @@ fs.writeFileSync(
     <section class="section">
       <div class="container" style="max-width: 76ch;">
         <h2 style="margin-bottom: 0.75rem;">1. Pricing &amp; Written Scope</h2>
-        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in USD ($). Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
+        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in USD ($), with transparent NZD billing available on request for New Zealand clients. Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
         <h2 style="margin-bottom: 0.75rem;">2. Third-Party Expenses &amp; Client Ownership</h2>
         <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Paid advertising budgets, domain registrations, web hosting, and third-party software subscriptions are billed directly to the client so you retain 100% ownership of your accounts and assets.</p>
         <h2 style="margin-bottom: 0.75rem;">3. Performance &amp; Revisions</h2>
@@ -667,11 +692,19 @@ for (const s of SERVICES) {
         name: s.title,
         description: s.shortDescription,
         url: `${SITE_URL}/${svcPagePath}`,
+        inLanguage: "en-NZ",
         provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` },
-        areaServed: "Worldwide",
+        areaServed: [
+          { "@type": "Country", name: "New Zealand" },
+          { "@type": "City", name: "Auckland" },
+          { "@type": "City", name: "Wellington" },
+          { "@type": "City", name: "Christchurch" },
+          { "@type": "City", name: "Hamilton" },
+          { "@type": "City", name: "Tauranga" }
+        ],
         offers: {
           "@type": "Offer",
-          priceCurrency: "USD",
+          priceCurrency: "NZD",
           price: String(s.startingPrice),
           availability: "https://schema.org/InStock"
         }
@@ -767,7 +800,7 @@ for (const s of SERVICES) {
       <section id="packages" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">PACKAGES &amp; PRICING (USD)</span>
+            <span class="eyebrow">PACKAGES &amp; PRICING (USD / NZD AVAILABLE)</span>
             <h2 class="section-title">Choose your ${esc(s.title)} tier.</h2>
           </div>
 
@@ -812,7 +845,7 @@ for (const s of SERVICES) {
               </tbody>
             </table>
           </div>
-          <p class="metrics-footnote">* Starting rates are in USD ($). Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
+          <p class="metrics-footnote">* Starting rates shown in USD ($), with transparent NZD billing available on request for New Zealand businesses. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
         </div>
       </section>
 
@@ -839,7 +872,10 @@ for (const s of SERVICES) {
         <div class="container">
           <div class="section-header section-header--split">
             <div><span class="eyebrow">RELATED SERVICES</span><h2 style="font-size: 2rem;">Complementary solutions.</h2></div>
-            <a class="btn btn--outline-light" href="../services.html">All 15 Services</a>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a class="btn btn--outline-light" href="../portfolio.html">Case Studies</a>
+              <a class="btn btn--outline-light" href="../services.html">All 15 Services</a>
+            </div>
           </div>
           <div class="services-grid">
             ${related
@@ -878,6 +914,7 @@ for (const p of PORTFOLIO) {
         name: p.title,
         description: p.summary,
         genre: p.industry,
+        inLanguage: "en-NZ",
         url: `${SITE_URL}/${portPagePath}`,
         creator: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` }
       },
@@ -949,6 +986,14 @@ for (const p of PORTFOLIO) {
                 <h3>Project Gallery</h3>
                 <p style="margin-top: 0.5rem; color: var(--fg-muted);">${esc(p.galleryNote)}</p>
               </div>
+              <div class="pillar-card">
+                <h3>Start a Similar Project</h3>
+                <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Looking for similar results in New Zealand or globally? Explore our full service catalogue or book a free consultation.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+                  <a class="btn btn--sm btn--primary-light" href="../contact.html">Book Free Consultation</a>
+                  <a class="btn btn--sm btn--outline-light" href="../services.html">Explore Services</a>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -966,7 +1011,7 @@ fs.writeFileSync(
 );
 
 const allPages = [
-  { path: "index.html", changefreq: "weekly", priority: "1.0" },
+  { path: "", changefreq: "weekly", priority: "1.0" },
   { path: "about.html", changefreq: "monthly", priority: "0.9" },
   { path: "services.html", changefreq: "weekly", priority: "0.9" },
   { path: "portfolio.html", changefreq: "weekly", priority: "0.9" },
@@ -980,7 +1025,7 @@ const allPages = [
 fs.writeFileSync(
   path.join(rootDir, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allPages
-    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-08</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
+    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-09</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
     .join("\n")}\n</urlset>\n`,
   "utf8"
 );

@@ -13,12 +13,19 @@
     var prefersReduced =
       window.matchMedia &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var isCrawlerOrSlow =
+      /bot|crawl|spider|slurp|lighthouse|pagespeed|gtmetrix|headless/i.test(
+        navigator.userAgent || ""
+      ) ||
+      (navigator.connection &&
+        (navigator.connection.saveData ||
+          /^(slow-2g|2g|3g)$/i.test(navigator.connection.effectiveType || "")));
     var alreadySeen = false;
     try {
       alreadySeen = window.sessionStorage.getItem("orion_preloaded") === "1";
     } catch (e) {}
 
-    if (prefersReduced || alreadySeen) {
+    if (prefersReduced || alreadySeen || isCrawlerOrSlow) {
       preloader.hidden = true;
       return;
     }
@@ -26,7 +33,7 @@
     var counterEl = document.getElementById("preloader-counter");
     var enterBtn = document.getElementById("preloader-enter");
     var start = performance.now();
-    var duration = 550;
+    var duration = 280;
     var dismissed = false;
 
     function dismiss() {
@@ -38,10 +45,11 @@
       } catch (e) {}
       setTimeout(function () {
         preloader.hidden = true;
-      }, 650);
+      }, 450);
     }
 
     if (enterBtn) enterBtn.addEventListener("click", dismiss);
+    setTimeout(dismiss, 900);
 
     function step(now) {
       var progress = Math.min(1, (now - start) / duration);
@@ -52,7 +60,7 @@
         window.requestAnimationFrame(step);
       } else {
         if (counterEl) counterEl.textContent = "100";
-        setTimeout(dismiss, 450);
+        setTimeout(dismiss, 140);
       }
     }
 

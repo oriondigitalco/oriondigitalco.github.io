@@ -379,7 +379,7 @@
         "Country: " + country,
         "Required Service: " + service,
         "Selected Package: " + (pkg || "Undecided"),
-        "Estimated Budget (USD): " + (budget || "To be discussed"),
+        "Estimated Budget (NZD / USD): " + (budget || "To be discussed"),
         "",
         "Project Description:",
         desc,

@@ -8,8 +8,9 @@
   global.ORION_CONFIG = {
     brandName: "ORION.DIGITAL",
     tagline: "Digital Solutions. Real Growth.",
-    currency: "USD",
-    currencySymbol: "$",
+    currency: "NZD",
+    currencySymbol: "NZ$",
+    billingCurrencies: "NZD / USD",
     websiteUrl: "https://oriondigitalco.github.io/",
     googleAnalyticsId: "G-R1SB0ET3B0",
     logoPath: "assets/images/logo/orion-logo.jpg",
