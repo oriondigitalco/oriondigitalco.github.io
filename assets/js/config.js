@@ -10,7 +10,7 @@
     tagline: "Digital Solutions. Real Growth.",
     currency: "USD",
     currencySymbol: "$",
-    websiteUrl: "https://saqlainkhan364-star.github.io/oriondigital/",
+    websiteUrl: "https://oriondigitalco.github.io/",
     googleAnalyticsId: "G-R1SB0ET3B0",
     logoPath: "assets/images/logo/orion-logo.jpg",
     logoAlt: "ORION.DIGITAL Original OD Monogram Logo",

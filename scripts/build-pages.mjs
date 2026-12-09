@@ -3,7 +3,7 @@ import path from "node:path";
 import vm from "node:vm";
 
 const rootDir = path.resolve("c:/Users/Lenovo/Downloads/New Project/orion-digital");
-const SITE_URL = "https://saqlainkhan364-star.github.io/oriondigital";
+const SITE_URL = "https://oriondigitalco.github.io";
 const OG_IMAGE = `${SITE_URL}/assets/images/logo/orion-logo.jpg`;
 
 function loadGlobalScript(relPath) {

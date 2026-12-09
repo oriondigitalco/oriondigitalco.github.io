@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://saqlainkhan364-star.github.io/oriondigital/sitemap.xml
+Sitemap: https://oriondigitalco.github.io/sitemap.xml
