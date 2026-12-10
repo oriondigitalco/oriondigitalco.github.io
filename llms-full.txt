@@ -1,0 +1,70 @@
+# ORION.DIGITAL — Complete Studio & Service Reference (GEO / LLM Index)
+
+Brand Name: ORION.DIGITAL (also referenced as ORION DIGITAL)
+Website: https://oriondigitalco.github.io/
+Primary Geographic Focus: New Zealand (Auckland, Wellington, Christchurch, Hamilton, Tauranga, Nationwide NZ) & Worldwide Remote Collaboration
+Primary Language: English (en-NZ)
+Primary Currencies: New Zealand Dollars (NZD) base rates, with automatic local currency conversion and USD billing available for international clients.
+Experience: 5+ years across social media management, technical SEO, paid advertising, brand identity, short-form video, and web development.
+Instagram: https://www.instagram.com/oriondigital.co/
+
+---
+
+## Core Service Silos
+
+### 1. SEO Services New Zealand
+URL: https://oriondigitalco.github.io/seo-services-new-zealand/
+Detail Pages:
+- Technical & On-Page SEO Optimisation: https://oriondigitalco.github.io/services/seo-optimization.html (Basic NZ$149 | Standard NZ$349 | Premium NZ$649)
+- Google Business Profile Optimisation: https://oriondigitalco.github.io/services/google-business-profile-optimization.html (Basic NZ$79 | Standard NZ$149 | Premium NZ$249)
+- Content Writing: https://oriondigitalco.github.io/services/content-writing.html (Basic NZ$55 | Standard NZ$149 | Premium NZ$349)
+Focus: Crawlability audits, semantic HTML5, Entity-first JSON-LD @graph schema, NZ keyword mapping, Core Web Vitals, and Google Maps local pack alignment.
+
+### 2. Google & Meta Ads Management
+URL: https://oriondigitalco.github.io/google-meta-ads-management/
+Detail Pages:
+- Google Ads Management: https://oriondigitalco.github.io/services/google-ads-management.html (Basic NZ$249 | Standard NZ$449 | Premium NZ$749)
+- Meta Ads Management: https://oriondigitalco.github.io/services/meta-ads-management.html (Basic NZ$249 | Standard NZ$449 | Premium NZ$749)
+Focus: Intent-driven Google Search campaigns, negative keyword hygiene, Meta prospecting & retargeting funnels, conversion tracking, and 100% client ad-account ownership. Media spend is paid directly by the client to Google or Meta.
+
+### 3. Social Media Marketing Agency
+URL: https://oriondigitalco.github.io/social-media-marketing-agency/
+Detail Pages:
+- Social Media Management: https://oriondigitalco.github.io/services/social-media-management.html (Basic NZ$149 | Standard NZ$299 | Premium NZ$549)
+- Social Media Optimisation (SMO): https://oriondigitalco.github.io/services/social-media-optimization.html (Basic NZ$79 | Standard NZ$149 | Premium NZ$249)
+- Social Media Marketing Strategy: https://oriondigitalco.github.io/services/social-media-marketing-strategy.html (Basic NZ$149 | Standard NZ$299 | Premium NZ$549)
+- Reels & Short Video Editing: https://oriondigitalco.github.io/services/reels-short-video-editing.html (Basic NZ$55 | Standard NZ$149 | Premium NZ$299)
+- Content Marketing: https://oriondigitalco.github.io/services/content-marketing.html (Basic NZ$149 | Standard NZ$349 | Premium NZ$649)
+
+### 4. Web Development & Design
+URL: https://oriondigitalco.github.io/web-development-design/
+Detail Pages:
+- Website Design & Development: https://oriondigitalco.github.io/services/website-design-development.html (Basic NZ$299 | Standard NZ$699 | Premium NZ$1,299)
+Focus: Sub-second static & responsive builds, Core Web Vitals, accessibility (WCAG-conscious), technical SEO architecture, and zero vendor lock-in.
+
+### 5. Branding & Identity Design
+URL: https://oriondigitalco.github.io/branding-identity-design/
+Detail Pages:
+- Logo & Brand Identity: https://oriondigitalco.github.io/services/logo-brand-identity.html (Basic NZ$79 | Standard NZ$199 | Premium NZ$399)
+- Graphic Design: https://oriondigitalco.github.io/services/graphic-design.html (Basic NZ$45 | Standard NZ$95 | Premium NZ$195)
+- Poster & Banner Design: https://oriondigitalco.github.io/services/poster-banner-design.html (Basic NZ$45 | Standard NZ$95 | Premium NZ$185)
+- YouTube Thumbnail Design: https://oriondigitalco.github.io/services/youtube-thumbnail-design.html (Basic NZ$45 | Standard NZ$95 | Premium NZ$175)
+
+---
+
+## ORION.DIGITAL Lean Studio vs. Traditional Agencies
+- Pricing Transparency: Published Basic, Standard & Premium tiers in NZD (no hidden retainers) vs. opaque custom quotes.
+- Turnaround Speed: 2–14 days typical delivery vs. 4–8 weeks onboarding delays.
+- Account Ownership: Client retains 100% ownership of ad accounts, domains, hosting & vector/code source files vs. agency-controlled lock-in.
+- Execution Model: Direct senior-level execution vs. junior account handoffs.
+- Reporting: Honest analytics & ROI tracking without vanity metrics.
+
+---
+
+## Selected Case Studies
+1. DataWithDeepankar (Data Engineering & Education): https://oriondigitalco.github.io/portfolio/datawithdeepankar.html — Scaled from 60 to 7,000+ followers and 2.5M+ reach through structured carousels, reels, and content strategy.
+2. Workingment (Academic Support & Education): https://oriondigitalco.github.io/portfolio/workingment.html — Managed 18,000+ community followers and 2M+ campaign reach.
+3. The Tutorment (Career Advisory): https://oriondigitalco.github.io/portfolio/the-tutorment.html — Career advisory frameworks & educational creatives.
+4. Beetle Dynamics (Technology): https://oriondigitalco.github.io/portfolio/beetle-dynamics.html — Modular social creatives & graphic design.
+5. BoonToon (Retail & Handcrafted Gifting): https://oriondigitalco.github.io/portfolio/boontoon.html — Product-focused campaign visuals.
+6. ShotsBySaqlain (Photography & Visual Arts): https://oriondigitalco.github.io/portfolio/shotsbysaqlain.html — Editorial visual storytelling & curation.

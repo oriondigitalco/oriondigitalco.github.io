@@ -1008,15 +1008,275 @@ for (const p of PORTFOLIO) {
   );
 }
 
+// 9B. Topical Authority Silo Hub Pages (5 Zero-Cannibalization Hubs)
+const SILO_HUBS = [
+  {
+    slug: "seo-services-new-zealand",
+    eyebrow: "SILO 01 // TECHNICAL & LOCAL SEO NEW ZEALAND",
+    title: "SEO Services New Zealand | ORION.DIGITAL",
+    h1: "Technical SEO &amp; Local Search Growth in New Zealand.",
+    description: "Rank higher across Auckland, Wellington, Christchurch & NZ with technical SEO audits, schema engineering, Google Business Profile optimisation, and content.",
+    lead: "ORION.DIGITAL engineers crawlable, entity-verified websites and local search profiles built to win high-intent organic traffic across New Zealand.",
+    serviceSlugs: ["seo-optimization", "google-business-profile-optimization", "content-writing"],
+    siblings: [
+      { slug: "web-development-design", label: "Web Development & Design" },
+      { slug: "google-meta-ads-management", label: "Google & Meta Ads Management" },
+    ],
+    triples: [
+      "ORION.DIGITAL audits technical crawlability, Core Web Vitals, and internal link equity across New Zealand websites.",
+      "Our Google Business Profile structuring aligns Auckland, Wellington, and Christchurch listings for Google Maps pack visibility.",
+      "Every SEO deliverable pairs structured JSON-LD entity markup with clear, search-intent-aligned copywriting."
+    ],
+    faqs: [
+      { q: "How long does technical SEO take to impact New Zealand search rankings?", a: "Technical fixes and schema indexing typically reflect within 2 to 6 weeks, while competitive NZ keyword authority compounds over 3 to 6 months." },
+      { q: "Do you optimise Google Business Profiles for Auckland, Wellington, and Christchurch?", a: "Yes. We structure primary categories, local service descriptions, and Q&As for New Zealand service-area and brick-and-mortar businesses." }
+    ]
+  },
+  {
+    slug: "google-meta-ads-management",
+    eyebrow: "SILO 02 // PAID ACQUISITION & ROAS SCALING",
+    title: "Google & Meta Ads Management NZ | ORION.DIGITAL",
+    h1: "High-Intent Google Ads &amp; Meta Ads Management.",
+    description: "Scale qualified leads across New Zealand with intent-driven Google Search campaigns, Meta prospecting funnels, conversion tracking & 100% account ownership.",
+    lead: "Capture active search demand on Google and scale social demand on Facebook & Instagram—with zero agency ad-account lock-in.",
+    serviceSlugs: ["google-ads-management", "meta-ads-management"],
+    siblings: [
+      { slug: "seo-services-new-zealand", label: "SEO Services New Zealand" },
+      { slug: "social-media-marketing-agency", label: "Social Media Marketing Agency" },
+    ],
+    triples: [
+      "ORION.DIGITAL structures tightly themed Google Search ad groups with proactive negative keyword exclusions.",
+      "Our Meta Ads funnels separate prospecting and retargeting audiences to lower cost per acquisition.",
+      "Clients retain 100% administrative ownership of Google Ads and Meta Business Manager billing."
+    ],
+    faqs: [
+      { q: "Is ad spend included in ORION.DIGITAL management packages?", a: "No. Your Google and Meta advertising budgets are paid directly through your own billing account for full transparency." },
+      { q: "Can I preview projected ROAS before launching campaigns?", a: "Yes. Use our interactive ROI & Ad-Spend Calculator on the ORION.DIGITAL homepage to model clicks, leads, and projected revenue." }
+    ]
+  },
+  {
+    slug: "social-media-marketing-agency",
+    eyebrow: "SILO 03 // SOCIAL SYSTEMS & SHORT-FORM VIDEO",
+    title: "Social Media Marketing Agency NZ | ORION.DIGITAL",
+    h1: "Social Media Management, Reels &amp; Brand Growth.",
+    description: "Consistent content calendars, short-form Reels & Shorts editing, profile optimisation, and social strategy for New Zealand and international brands.",
+    lead: "Turn social channels into reliable discovery and trust engines through editorial carousels, crisp vertical video, and structured publishing.",
+    serviceSlugs: ["social-media-management", "social-media-optimization", "social-media-marketing-strategy", "reels-short-video-editing", "content-marketing"],
+    siblings: [
+      { slug: "google-meta-ads-management", label: "Google & Meta Ads Management" },
+      { slug: "branding-identity-design", label: "Branding & Identity Design" },
+    ],
+    triples: [
+      "ORION.DIGITAL combines monthly content calendars, branded carousels, and synced Reels editing into one cohesive workflow.",
+      "Our portfolio includes scaling DataWithDeepankar to 2.5M+ reach and managing Workingment's 18,000+ community.",
+      "Every social strategy maps content pillars directly to awareness, authority, and consultation enquiries."
+    ],
+    faqs: [
+      { q: "Which social platforms does ORION.DIGITAL manage?", a: "We manage Instagram, LinkedIn, Facebook, X, and YouTube Shorts depending on where your target buyers are active." },
+      { q: "Do you edit short-form vertical Reels and TikToks?", a: "Yes. We deliver 1080x1920 vertical edits with synced kinetic captions, pacing cuts, and balanced audio." }
+    ]
+  },
+  {
+    slug: "web-development-design",
+    eyebrow: "SILO 04 // SUB-SECOND WEB ENGINEERING",
+    title: "Web Development & Design NZ | ORION.DIGITAL",
+    h1: "Fast, SEO-Engineered Websites Built for Conversion.",
+    description: "Custom responsive website design and semantic HTML5 development for New Zealand businesses. Sub-second Core Web Vitals, accessibility & SEO architecture.",
+    lead: "We build lightweight, zero-bloat websites engineered to load in under a second, pass Core Web Vitals, and convert visitors across desktop, tablet, and mobile.",
+    serviceSlugs: ["website-design-development", "seo-optimization"],
+    siblings: [
+      { slug: "seo-services-new-zealand", label: "SEO Services New Zealand" },
+      { slug: "branding-identity-design", label: "Branding & Identity Design" },
+    ],
+    triples: [
+      "ORION.DIGITAL writes clean semantic HTML5 and deferred JavaScript without bloated page builders.",
+      "Every website ships with mobile-first responsive grids, canonicals, schema markup, and conversion-focused enquiry flows.",
+      "Clients receive 100% ownership of domains, hosting, and clean source code upon handover."
+    ],
+    faqs: [
+      { q: "Why build static/semantic websites instead of heavy templates?", a: "Clean semantic architecture delivers superior Core Web Vitals, stronger crawl efficiency, lower hosting costs, and zero plugin vulnerabilities." },
+      { q: "Are mobile and tablet layouts included?", a: "Yes. Every build is verified across 320px mobile, 768px tablet, and 1440px–1920px desktop viewports." }
+    ]
+  },
+  {
+    slug: "branding-identity-design",
+    eyebrow: "SILO 05 // BRAND IDENTITY & VISUAL SYSTEMS",
+    title: "Branding & Identity Design NZ | ORION.DIGITAL",
+    h1: "Minimalist Logo Systems &amp; Brand Identity Design.",
+    description: "Distinctive logo design, monochrome & colour brand guidelines, social creatives, posters, and YouTube thumbnails for modern New Zealand & global brands.",
+    lead: "Stand out with sharp, editorial brand identities, scalable vector marks, and cohesive campaign visuals built to endure across print and digital.",
+    serviceSlugs: ["logo-brand-identity", "graphic-design", "poster-banner-design", "youtube-thumbnail-design"],
+    siblings: [
+      { slug: "web-development-design", label: "Web Development & Design" },
+      { slug: "social-media-marketing-agency", label: "Social Media Marketing Agency" },
+    ],
+    triples: [
+      "ORION.DIGITAL crafts scalable SVG and PDF vector logos alongside clear typography and colour systems.",
+      "Every visual deliverable is formatted across social, web, and print dimensions for immediate deployment.",
+      "Standard and Premium brand tiers include reusable templates and comprehensive Brand Style Guides."
+    ],
+    faqs: [
+      { q: "Do I receive editable vector source files?", a: "Yes. Every logo package includes clean SVG vector exports alongside high-resolution transparent PNGs." },
+      { q: "Can branding be paired with website development?", a: "Yes. Many New Zealand startups bundle Logo & Brand Identity with Website Design & Development for a cohesive launch." }
+    ]
+  }
+];
+
+for (const hub of SILO_HUBS) {
+  const hubDir = path.join(rootDir, hub.slug);
+  fs.mkdirSync(hubDir, { recursive: true });
+  const hubServices = SERVICES.filter((s) => hub.serviceSlugs.includes(s.slug));
+  const hubUrl = `${SITE_URL}/${hub.slug}/`;
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: hub.title.replace(" | ORION.DIGITAL", ""),
+        description: hub.description,
+        url: hubUrl,
+        inLanguage: "en-NZ",
+        provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` },
+        areaServed: [
+          { "@type": "Country", "name": "New Zealand" },
+          { "@type": "City", "name": "Auckland" },
+          { "@type": "City", "name": "Wellington" },
+          { "@type": "City", "name": "Christchurch" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: hub.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: hub.title.replace(" | ORION.DIGITAL", ""), item: hubUrl }
+        ]
+      }
+    ]
+  };
+
+  fs.writeFileSync(
+    path.join(hubDir, "index.html"),
+    layout({
+      prefix: "../",
+      pagePath: `${hub.slug}/`,
+      title: hub.title,
+      description: hub.description,
+      activeNav: "services",
+      schemaJson: schema,
+      bodyHtml: `
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../">ORION.DIGITAL Growth Hub</a> <span aria-hidden="true">/</span> <span>${esc(hub.title.replace(" | ORION.DIGITAL", ""))}</span>
+          </nav>
+          <span class="eyebrow">${esc(hub.eyebrow)}</span>
+          <h1 class="section-title" style="margin-top: 0.75rem;">${hub.h1}</h1>
+          <p class="section-lead" style="margin-top: 1rem;">${esc(hub.lead)}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
+            <a class="btn btn--primary-light" href="../contact.html">Book a Free NZ Consultation</a>
+            <a class="btn btn--outline-light" href="../">Back to Main Studio Hub</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="pillar-grid">
+            ${hub.triples.map((t, i) => `
+            <div class="pillar-card">
+              <span class="eyebrow">0${i + 1} // KEY CAPABILITY</span>
+              <p style="margin-top: 0.5rem; color: var(--fg-muted);">${esc(t)}</p>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div><span class="eyebrow">INCLUDED SERVICES &amp; PRICING</span><h2 class="section-title" style="margin-top: 0.5rem;">Modular packages in this pillar.</h2></div>
+            <a class="btn btn--outline-light" href="../services.html">Browse All 15 Services</a>
+          </div>
+          <div class="services-grid">
+            ${hubServices.map((s) => `
+            <article class="service-card">
+              <div class="service-card__media"><img src="../${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL New Zealand" width="800" height="500" loading="lazy"></div>
+              <div class="service-card__body">
+                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-nzd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${s.startingPrice}*</span></div>
+                <h3 class="service-card__title">${esc(s.title)}</h3>
+                <p class="service-card__desc">${esc(s.shortDescription)}</p>
+                <div class="service-card__actions">
+                  <a class="btn btn--sm btn--primary-light" href="../services/${s.slug}.html">View Service</a>
+                  <button class="btn btn--sm btn--outline-light" type="button" data-open-packages="${esc(s.slug)}">Packages</button>
+                </div>
+              </div>
+            </article>`).join("")}
+          </div>
+          <p class="metrics-footnote" data-pricing-footnote>
+            * Starting rates are in New Zealand Dollars (NZ$). Prices adapt automatically to your local currency when browsing internationally. Custom scopes are confirmed in writing prior to kickoff.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 style="font-size: 1.75rem; margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            ${hub.faqs.map((f, i) => `
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="hub-faq-${i}">
+                <span>${esc(f.q)}</span><span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="hub-faq-${i}" class="faq-panel" hidden>${esc(f.a)}</div>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">RELATED GROWTH PILLARS</span>
+          <h2 style="font-size: 1.75rem; margin: 0.5rem 0 1.25rem;">Explore complementary studio capabilities.</h2>
+          <div class="silo-links-grid">
+            <a class="silo-link-card" href="../">
+              <span class="eyebrow">MAIN HUB</span>
+              <h3>ORION.DIGITAL Full-Stack Growth Agency</h3>
+            </a>
+            ${hub.siblings.map((sib) => `
+            <a class="silo-link-card" href="../${sib.slug}/">
+              <span class="eyebrow">SIBLING PILLAR</span>
+              <h3>${esc(sib.label)}</h3>
+            </a>`).join("")}
+            <a class="silo-link-card" href="../portfolio.html">
+              <span class="eyebrow">PROVEN WORK</span>
+              <h3>Client Case Studies</h3>
+            </a>
+          </div>
+        </div>
+      </section>
+      `,
+    })
+  );
+}
+
 // 10. robots.txt & sitemap.xml
 fs.writeFileSync(
   path.join(rootDir, "robots.txt"),
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`,
   "utf8"
 );
 
 const allPages = [
   { path: "", changefreq: "weekly", priority: "1.0" },
+  ...SILO_HUBS.map((h) => ({ path: `${h.slug}/`, changefreq: "weekly", priority: "0.95" })),
   { path: "about.html", changefreq: "monthly", priority: "0.9" },
   { path: "services.html", changefreq: "weekly", priority: "0.9" },
   { path: "portfolio.html", changefreq: "weekly", priority: "0.9" },
@@ -1030,9 +1290,9 @@ const allPages = [
 fs.writeFileSync(
   path.join(rootDir, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allPages
-    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-09</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
+    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-10</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
     .join("\n")}\n</urlset>\n`,
   "utf8"
 );
 
-console.log(`Generated 7 root subpages, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, and sitemap.xml.`);
+console.log(`Generated 7 root subpages, ${SILO_HUBS.length} silo hubs, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, and sitemap.xml.`);

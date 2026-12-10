@@ -1,0 +1,15 @@
+{
+  "site": "https://oriondigitalco.github.io/",
+  "brand": "ORION.DIGITAL",
+  "rule": "STRICT ONE-DOMAIN-ONE-BACKLINK (zero domain repetition)",
+  "entries": [
+    {
+      "domain": "instagram.com",
+      "live_url": "https://www.instagram.com/oriondigital.co/",
+      "anchor_type": "brand_social_profile",
+      "status": "LIVE",
+      "verified_via_gmail": false,
+      "timestamp": "2026-12-08T14:15:00+05:30"
+    }
+  ]
+}

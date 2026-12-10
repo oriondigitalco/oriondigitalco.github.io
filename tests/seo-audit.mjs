@@ -11,6 +11,11 @@ const files = [
   "privacy.html",
   "terms.html",
   "404.html",
+  "seo-services-new-zealand/index.html",
+  "google-meta-ads-management/index.html",
+  "social-media-marketing-agency/index.html",
+  "web-development-design/index.html",
+  "branding-identity-design/index.html",
   ...fs.readdirSync(path.join(rootDir, "services")).map((f) => `services/${f}`),
   ...fs.readdirSync(path.join(rootDir, "portfolio")).map((f) => `portfolio/${f}`),
 ];
