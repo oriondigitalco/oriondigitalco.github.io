@@ -10,6 +10,22 @@
       "status": "LIVE",
       "verified_via_gmail": false,
       "timestamp": "2026-12-08T14:15:00+05:30"
+    },
+    {
+      "domain": "github.com",
+      "live_url": "https://github.com/oriondigitalco",
+      "anchor_type": "organization_profile_readme",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-10T18:54:37+05:30"
+    },
+    {
+      "domain": "fiverr.com",
+      "live_url": "https://www.fiverr.com/saqlainfarouk01",
+      "anchor_type": "freelance_marketplace_profile",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-11T14:40:30+05:30"
     }
   ]
 }

@@ -241,7 +241,7 @@ fs.writeFileSync(
             "name": "ORION.DIGITAL",
             "url": `${SITE_URL}/`,
             "logo": OG_IMAGE,
-            "sameAs": ["https://www.instagram.com/oriondigital.co/"],
+            "sameAs": ["https://www.instagram.com/oriondigital.co/", "https://www.fiverr.com/saqlainfarouk01", "https://github.com/oriondigitalco"],
             "areaServed": [
               { "@type": "Country", "name": "New Zealand" },
               { "@type": "City", "name": "Auckland" },
