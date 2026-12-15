@@ -1,6 +1,6 @@
 /**
  * ORION.DIGITAL — Interactive Dwell-Time & Lead Conversion Tools
- * 1. Digital Marketing ROI & Ad-Spend Calculator
+ * 1. Digital Marketing ROI & Ad-Spend Calculator (USD Base + Global Currency Selector)
  * 2. Instant On-Page SEO & Website Readiness Scorecard
  */
 (function () {
@@ -8,16 +8,16 @@
 
   function getCurSymbol() {
     if (window.ORION_CURRENCY && window.ORION_CURRENCY.getState) {
-      return window.ORION_CURRENCY.getState().symbol || "NZ$";
+      return window.ORION_CURRENCY.getState().symbol || "$";
     }
-    return "NZ$";
+    return "$";
   }
 
-  function formatMoney(nzdVal) {
+  function formatMoney(usdVal) {
     if (window.ORION_CURRENCY && window.ORION_CURRENCY.formatPrice) {
-      return window.ORION_CURRENCY.formatPrice(nzdVal);
+      return window.ORION_CURRENCY.formatPrice(usdVal);
     }
-    return getCurSymbol() + Math.round(nzdVal).toLocaleString();
+    return getCurSymbol() + Math.round(usdVal).toLocaleString("en-US");
   }
 
   function initRoiCalculator() {
@@ -34,28 +34,34 @@
 
     var outClicks = document.getElementById("roi-clicks");
     var outLeads = document.getElementById("roi-leads");
+    var outSales = document.getElementById("roi-sales");
     var outRevenue = document.getElementById("roi-revenue");
     var outRoas = document.getElementById("roi-roas");
     var ctaBtn = document.getElementById("roi-cta");
 
     function compute() {
-      var spend = Number(spendInput.value) || 2000;
-      var cpc = Number(cpcInput.value) || 1.8;
+      var spend = Number(spendInput.value) || 1200;
+      var cpc = Number(cpcInput.value) || 1.2;
       var conv = Number(convInput.value) || 4.5;
-      var aov = Number(aovInput.value) || 450;
+      var aov = Number(aovInput.value) || 300;
+      var closeRate = 0.25; // Illustrative 25% lead-to-completed-sale benchmark
 
       var clicks = Math.round(spend / cpc);
       var leads = Math.max(1, Math.round(clicks * (conv / 100)));
-      var revenue = Math.round(leads * aov);
+      var completedSales = Math.max(1, Math.round(leads * closeRate));
+      var revenue = Math.round(completedSales * aov);
       var roas = spend > 0 ? (revenue / spend).toFixed(1) : "0.0";
 
+      var rate = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().rate || 1 : 1;
+
       if (spendVal) spendVal.textContent = formatMoney(spend);
-      if (cpcVal) cpcVal.textContent = getCurSymbol() + (window.ORION_CURRENCY ? (cpc * (window.ORION_CURRENCY.getState().rate || 1)).toFixed(2) : cpc.toFixed(2));
+      if (cpcVal) cpcVal.textContent = getCurSymbol() + (cpc * rate).toFixed(2);
       if (convVal) convVal.textContent = conv.toFixed(1) + "%";
       if (aovVal) aovVal.textContent = formatMoney(aov);
 
-      if (outClicks) outClicks.textContent = clicks.toLocaleString();
-      if (outLeads) outLeads.textContent = leads.toLocaleString();
+      if (outClicks) outClicks.textContent = clicks.toLocaleString("en-US");
+      if (outLeads) outLeads.textContent = leads.toLocaleString("en-US");
+      if (outSales) outSales.textContent = completedSales.toLocaleString("en-US");
       if (outRevenue) outRevenue.textContent = formatMoney(revenue);
       if (outRoas) outRoas.textContent = roas + "x";
     }
@@ -76,11 +82,13 @@
         }
         if (descEl) {
           descEl.value =
-            "Monthly ad spend target: " +
+            "Hypothetical monthly ad spend target: " +
             formatMoney(Number(spendInput.value)) +
-            " | Projected ROAS: " +
+            " | Est. leads: " +
+            (outLeads ? outLeads.textContent : "") +
+            " | Est. ROAS: " +
             (outRoas ? outRoas.textContent : "") +
-            ". Looking to scale paid acquisition in New Zealand / globally.";
+            ". Looking to scale paid acquisition.";
         }
       });
     }

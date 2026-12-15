@@ -206,7 +206,7 @@
 
       var curFmt = window.ORION_CURRENCY
         ? window.ORION_CURRENCY.formatPrice(pkg.price)
-        : (cfg.currencySymbol || "NZ$") + pkg.price;
+        : (cfg.currencySymbol || "$") + pkg.price;
 
       var price = document.createElement("div");
       price.className = "package-card__price";
@@ -242,11 +242,11 @@
       grid.appendChild(card);
     });
 
-    var curState = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState() : { code: "NZD", name: "New Zealand Dollar" };
+    var curState = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState() : { code: "USD", name: "United States Dollar" };
     var note = document.createElement("p");
     note.className = "config-notice";
     note.style.marginTop = "1.25rem";
-    note.textContent = "Approximate rates in " + curState.name + " (" + curState.code + "). " + (service.expenseNote || "Final scope is confirmed in writing before kickoff.");
+    note.textContent = "Prices are displayed in your selected currency (" + curState.code + ") for convenience. Final pricing depends on project scope, requirements and agreed deliverables. " + (service.expenseNote || "Advertising budgets, hosting, domains and third-party tools are billed separately.");
 
     body.appendChild(grid);
     body.appendChild(note);
@@ -303,7 +303,7 @@
         var opt = document.createElement("option");
         var priceTxt = window.ORION_CURRENCY
           ? window.ORION_CURRENCY.formatPrice(s.startingPrice)
-          : (cfg.currencySymbol || "NZ$") + s.startingPrice;
+          : (cfg.currencySymbol || "$") + s.startingPrice;
         opt.value = s.title;
         opt.textContent = s.title + " (From " + priceTxt + ")";
         serviceSelect.appendChild(opt);
@@ -399,7 +399,7 @@
         return;
       }
 
-      var curCode = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().code : "NZD";
+      var curCode = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().code : "USD";
       var formattedMessage = [
         "ORION.DIGITAL — New Strategy & Service Enquiry",
         "----------------------------------------",
@@ -410,7 +410,7 @@
         "City / Country: " + country,
         "Required Service: " + service,
         "Selected Package: " + (pkg || "Undecided"),
-        "Estimated Budget (" + curCode + "): " + (budget || "To be discussed"),
+        "Estimated Project Budget (" + curCode + "): " + (budget || "To be discussed"),
         "",
         "Project Description:",
         desc,

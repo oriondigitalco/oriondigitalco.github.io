@@ -72,7 +72,7 @@
         media.className = "service-card__media";
         var img = document.createElement("img");
         img.src = resolvePath(s.thumbnail);
-        img.alt = s.title + " — ORION.DIGITAL New Zealand Service";
+        img.alt = s.title + " — ORION.DIGITAL Global Digital Service";
         img.width = 800;
         img.height = 500;
         img.loading = "lazy";
@@ -105,10 +105,10 @@
         priceLabel.textContent = "Starting at";
         var priceVal = document.createElement("span");
         priceVal.className = "service-card__price";
-        priceVal.setAttribute("data-price-nzd", String(s.startingPrice));
+        priceVal.setAttribute("data-price-usd", String(s.startingPrice));
         priceVal.setAttribute("data-price-suffix", "*");
         priceVal.textContent =
-          (window.ORION_CURRENCY ? window.ORION_CURRENCY.formatPrice(s.startingPrice) : (cfg.currencySymbol || "NZ$") + s.startingPrice) + "*";
+          (window.ORION_CURRENCY ? window.ORION_CURRENCY.formatPrice(s.startingPrice) : (cfg.currencySymbol || "$") + s.startingPrice) + "*";
         priceRow.appendChild(priceLabel);
         priceRow.appendChild(priceVal);
 

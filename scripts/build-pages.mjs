@@ -36,6 +36,11 @@ function layout({
   description,
   activeNav = "",
   robots = "index, follow",
+  lang = "en",
+  ogLocale = "en_GB",
+  defaultCurrency = "",
+  geoRegion = "",
+  geoPlacename = "",
   schemaJson = null,
   bodyHtml,
   includeServicesScripts = false,
@@ -53,21 +58,20 @@ function layout({
     ? `<script type="application/ld+json">${JSON.stringify(schemaJson)}</script>`
     : "";
 
-  const hreflangTags =
-    robots.indexOf("noindex") === -1
-      ? `\n  <link rel="alternate" hreflang="en-NZ" href="${esc(canonicalUrl)}">\n  <link rel="alternate" hreflang="x-default" href="${esc(canonicalUrl)}">`
-      : "";
+  const geoTags = geoRegion
+    ? `\n  <meta name="geo.region" content="${esc(geoRegion)}">${geoPlacename ? `\n  <meta name="geo.placename" content="${esc(geoPlacename)}">` : ""}`
+    : "";
+
+  const bodyCurrencyAttr = defaultCurrency ? ` data-default-currency="${esc(defaultCurrency)}"` : "";
 
   return `<!DOCTYPE html>
-<html lang="en-NZ">
+<html lang="${esc(lang)}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
-  <meta name="robots" content="${esc(robots)}">
-  <meta name="geo.region" content="NZ">
-  <meta name="geo.placename" content="New Zealand">
+  <meta name="robots" content="${esc(robots)}">${geoTags}
   <meta name="google-site-verification" content="SXlWFpTgsWYyiMwQF1o4yowxIzICVfzBjNR3PacFa1w">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R1SB0ET3B0"></script>
@@ -78,10 +82,10 @@ function layout({
     gtag('config', 'G-R1SB0ET3B0');
   </script>
   <meta name="theme-color" content="#000000">
-  <link rel="canonical" href="${esc(canonicalUrl)}">${hreflangTags}
+  <link rel="canonical" href="${esc(canonicalUrl)}">
   <link rel="apple-touch-icon" href="${prefix}assets/images/logo/orion-logo.jpg">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_NZ">
+  <meta property="og:locale" content="${esc(ogLocale)}">
   <meta property="og:site_name" content="ORION.DIGITAL">
   <meta property="og:url" content="${esc(canonicalUrl)}">
   <meta property="og:title" content="${esc(title)}">
@@ -89,12 +93,12 @@ function layout({
   <meta property="og:image" content="${OG_IMAGE}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ORION.DIGITAL — Digital Marketing, SEO &amp; Web Design Studio New Zealand">
+  <meta property="og:image:alt" content="ORION.DIGITAL — Global Digital Marketing &amp; Creative Agency">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${OG_IMAGE}">
-  <meta name="twitter:image:alt" content="ORION.DIGITAL — Digital Marketing, SEO &amp; Web Design Studio New Zealand">
+  <meta name="twitter:image:alt" content="ORION.DIGITAL — Global Digital Marketing &amp; Creative Agency">
   <link rel="icon" type="image/svg+xml" href="${prefix}assets/icons/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,7 +108,7 @@ function layout({
   <link rel="stylesheet" href="${prefix}assets/css/animations.css">
   ${schemaTag}
 </head>
-<body data-root-prefix="${prefix}">
+<body data-root-prefix="${prefix}"${bodyCurrencyAttr}>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <div id="orion-cursor" class="custom-cursor" aria-hidden="true">
@@ -132,6 +136,7 @@ function layout({
       </nav>
 
       <div class="nav-actions">
+        <select class="currency-select" data-currency-selector aria-label="Select currency"></select>
         <a class="btn btn--sm btn--primary-light btn-magnetic btn--desktop-only" href="${prefix}contact.html">BOOK A FREE CONSULTATION</a>
         <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -225,8 +230,8 @@ fs.writeFileSync(
   path.join(rootDir, "about.html"),
   layout({
     pagePath: "about.html",
-    title: "About ORION.DIGITAL — NZ Digital Marketing & Creative Studio",
-    description: "Learn about ORION.DIGITAL, an independent digital marketing and creative studio with 5+ years experience serving businesses across New Zealand and globally.",
+    title: "About ORION.DIGITAL | Global Digital Studio",
+    description: "Learn about ORION.DIGITAL, an independent global digital marketing and creative studio with 5+ years experience serving ambitious businesses worldwide.",
     activeNav: "about",
     schemaJson: {
       "@context": "https://schema.org",
@@ -235,7 +240,7 @@ fs.writeFileSync(
           "@type": "AboutPage",
           "name": "About ORION.DIGITAL",
           "url": `${SITE_URL}/about.html`,
-          "inLanguage": "en-NZ",
+          "inLanguage": "en",
           "mainEntity": {
             "@type": "ProfessionalService",
             "name": "ORION.DIGITAL",
@@ -243,14 +248,16 @@ fs.writeFileSync(
             "logo": OG_IMAGE,
             "sameAs": ["https://www.instagram.com/oriondigital.co/", "https://www.fiverr.com/saqlainfarouk01", "https://github.com/oriondigitalco"],
             "areaServed": [
+              { "@type": "Country", "name": "United Kingdom" },
+              { "@type": "Country", "name": "United States" },
+              { "@type": "Country", "name": "Australia" },
               { "@type": "Country", "name": "New Zealand" },
-              { "@type": "City", "name": "Auckland" },
-              { "@type": "City", "name": "Wellington" },
-              { "@type": "City", "name": "Christchurch" },
-              { "@type": "City", "name": "Hamilton" },
-              { "@type": "City", "name": "Tauranga" }
+              { "@type": "Country", "name": "United Arab Emirates" },
+              { "@type": "Country", "name": "Saudi Arabia" },
+              { "@type": "Country", "name": "Oman" },
+              { "@type": "Place", "name": "Worldwide" }
             ],
-            "description": "Independent creative and digital marketing studio with over 5 years of experience serving New Zealand and global businesses with SEO, social media management, paid advertising, branding, and web development."
+            "description": "Independent global creative and digital marketing studio with over 5 years of experience serving ambitious businesses worldwide with SEO, social media management, paid advertising, branding, and web development."
           }
         },
         {
@@ -291,7 +298,7 @@ fs.writeFileSync(
         <div class="pillar-grid">
           <div class="pillar-card">
             <h3>Core Expertise</h3>
-            <p style="color: var(--fg-muted);">Social media management, SEO optimisation, paid campaigns, branding, video editing, and web development for NZ and global brands.</p>
+            <p style="color: var(--fg-muted);">Social media management, SEO optimisation, paid campaigns, branding, video editing, and web development for ambitious brands worldwide.</p>
           </div>
           <div class="pillar-card">
             <h3>100% Client Ownership</h3>
@@ -303,7 +310,7 @@ fs.writeFileSync(
           </div>
           <div class="pillar-card">
             <h3>Modular Packages</h3>
-            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers with transparent NZD / USD billing adapted to your growth stage.</p>
+            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers with transparent USD base pricing and multi-currency display.</p>
           </div>
         </div>
       </div>
@@ -317,8 +324,8 @@ fs.writeFileSync(
   path.join(rootDir, "services.html"),
   layout({
     pagePath: "services.html",
-    title: "Digital Marketing, SEO & Web Design Services NZ | ORION",
-    description: "Explore 15 digital marketing, SEO optimisation, Google & Meta Ads, branding, video, and web design packages for New Zealand businesses.",
+    title: "Digital Marketing, SEO & Web Design Services | ORION.DIGITAL",
+    description: "Explore 15 digital marketing, SEO optimisation, Google & Meta Ads, branding, video, and web design packages for ambitious businesses worldwide.",
     activeNav: "services",
     includeServicesScripts: true,
     schemaJson: {
@@ -328,15 +335,16 @@ fs.writeFileSync(
           "@type": "CollectionPage",
           "name": "ORION.DIGITAL Services & Packages",
           "url": `${SITE_URL}/services.html`,
-          "inLanguage": "en-NZ",
-          "description": "15 modular digital marketing, SEO optimisation, branding, video editing, and web development services for New Zealand and global businesses."
+          "inLanguage": "en",
+          "description": "15 modular digital marketing, SEO optimisation, branding, video editing, and web development services for international businesses."
         },
         {
           "@type": "OfferCatalog",
           "name": "ORION.DIGITAL Service Catalogue",
           "itemListElement": SERVICES.map((s) => ({
             "@type": "Offer",
-            "priceCurrency": "NZD",
+            "priceCurrency": "USD",
+            "price": String(s.startingPrice),
             "itemOffered": { "@type": "Service", "name": s.title, "url": `${SITE_URL}/services/${s.slug}.html` }
           }))
         },
@@ -358,7 +366,7 @@ fs.writeFileSync(
         <span class="eyebrow">SERVICE CATALOGUE</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">EVERYTHING YOUR BRAND<br>NEEDS TO GROW.</h1>
         <p class="section-lead" style="margin-top: 1rem;">
-          Search and filter across all 15 services. Every service includes Basic, Standard, and Premium tiers in New Zealand Dollars (NZ$).
+          Search and filter across all 15 services. Every service includes Basic, Standard, and Premium tiers with multi-currency display.
         </p>
       </div>
     </section>
@@ -385,12 +393,12 @@ fs.writeFileSync(
           ${SERVICES.map(
             (s) => `
           <article class="service-card">
-            <div class="service-card__media"><img src="./${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL New Zealand Service" width="800" height="500" loading="lazy"></div>
+            <div class="service-card__media"><img src="./${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL Service" width="800" height="500" loading="lazy"></div>
             <div class="service-card__body">
               <div class="service-card__meta"><span>${esc(s.category)}</span><span>${esc(s.deliveryTime)}</span></div>
               <h3 class="service-card__title">${esc(s.title)}</h3>
               <p class="service-card__desc">${esc(s.shortDescription)}</p>
-              <div class="service-card__price-row"><span class="eyebrow">Starting at</span><span class="service-card__price" data-price-nzd="${s.startingPrice}" data-price-suffix="*">NZ$${s.startingPrice}*</span></div>
+              <div class="service-card__price-row"><span class="eyebrow">Starting at</span><span class="service-card__price" data-price-usd="${s.startingPrice}" data-price-suffix="*">$${s.startingPrice}*</span></div>
               <div class="service-card__actions">
                 <a class="btn btn--sm btn--outline-light" href="./services/${s.slug}.html">View Details</a>
                 <button class="btn btn--sm btn--outline-light" type="button" data-open-packages="${esc(s.slug)}">View Packages</button>
@@ -402,7 +410,7 @@ fs.writeFileSync(
         </div>
         <div id="services-empty" class="empty-state" hidden>No services match your current search or category filter.</div>
         <p class="metrics-footnote" data-pricing-footnote>
-          * Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
+          Prices are displayed in your selected currency for convenience. Final pricing depends on project scope, requirements and agreed deliverables. Advertising budgets, hosting, domains and third-party tools are billed separately.
         </p>
       </div>
     </section>
@@ -415,7 +423,7 @@ fs.writeFileSync(
   path.join(rootDir, "portfolio.html"),
   layout({
     pagePath: "portfolio.html",
-    title: "Selected Work & Digital Marketing Case Studies | ORION NZ",
+    title: "Selected Work & Case Studies | ORION.DIGITAL",
     description: "Explore ORION.DIGITAL case studies across education, tech, retail, and creative brands—showcasing SEO, social media growth, and high-impact design.",
     activeNav: "portfolio",
     schemaJson: {
@@ -425,7 +433,7 @@ fs.writeFileSync(
           "@type": "CollectionPage",
           "name": "Selected Work & Case Studies | ORION.DIGITAL",
           "url": `${SITE_URL}/portfolio.html`,
-          "inLanguage": "en-NZ"
+          "inLanguage": "en"
         },
         {
           "@type": "BreadcrumbList",
@@ -492,8 +500,8 @@ fs.writeFileSync(
   path.join(rootDir, "contact.html"),
   layout({
     pagePath: "contact.html",
-    title: "Book a Free SEO & Marketing Consultation NZ | ORION.DIGITAL",
-    description: "Book a free strategy consultation with ORION.DIGITAL. Serving Auckland, Wellington, Christchurch, and New Zealand businesses with SEO, ads, and web design.",
+    title: "Book a Free Marketing Consultation | ORION.DIGITAL",
+    description: "Book a free strategy consultation with ORION.DIGITAL. Serving ambitious businesses worldwide with SEO, Google & Meta Ads, social media, and web design.",
     activeNav: "contact",
     schemaJson: {
       "@context": "https://schema.org",
@@ -502,7 +510,7 @@ fs.writeFileSync(
           "@type": "ContactPage",
           "name": "Contact ORION.DIGITAL",
           "url": `${SITE_URL}/contact.html`,
-          "inLanguage": "en-NZ"
+          "inLanguage": "en"
         },
         {
           "@type": "BreadcrumbList",
@@ -519,7 +527,7 @@ fs.writeFileSync(
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="./">Home</a> <span aria-hidden="true">/</span> <span>Contact</span>
         </nav>
-        <span class="eyebrow">ENQUIRIES &amp; CONSULTATIONS &middot; NEW ZEALAND &amp; GLOBAL</span>
+        <span class="eyebrow">ENQUIRIES &amp; CONSULTATIONS &middot; GLOBAL REMOTE STUDIO</span>
         <h1 class="section-title" style="margin-top: 0.75rem;">BOOK A FREE CONSULTATION.</h1>
         <p class="section-lead" style="margin-top: 1rem;">
           Complete the project brief below to prepare a structured consultation request for our team.
@@ -533,11 +541,11 @@ fs.writeFileSync(
           <span class="eyebrow">DIRECT ENQUIRY WORKFLOW</span>
           <h2 class="section-title" style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Send a project brief.</h2>
           <p class="section-lead" style="margin-bottom: 1.5rem;">
-            Serving businesses across New Zealand (Auckland, Wellington, Christchurch, Hamilton, Tauranga) and international partners worldwide.
+            Partnering with ambitious businesses across the UK, USA, Australia, New Zealand, UAE, Saudi Arabia, Oman, and worldwide.
           </p>
           <div class="pillar-card" style="margin-top: 1.5rem;">
             <h3>Transparent Billing &amp; Ownership</h3>
-            <p style="color: var(--fg-muted);">Paid advertising budgets, domain registration, web hosting, and paid third-party software subscriptions are billed separately so you retain 100% direct ownership. Invoices available in NZD or USD.</p>
+            <p style="color: var(--fg-muted);">Paid advertising budgets, domain registration, web hosting, and paid third-party software subscriptions are billed separately so you retain 100% direct ownership. Display prices adjust to your selected currency (USD base).</p>
           </div>
         </div>
 
@@ -561,7 +569,7 @@ fs.writeFileSync(
 
           <div class="form-field">
             <label class="form-label" for="enquiry-website">Business Website URL</label>
-            <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.co.nz" autocomplete="url">
+            <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
           </div>
 
           <div hidden aria-hidden="true">
@@ -571,7 +579,7 @@ fs.writeFileSync(
 
           <div class="form-field">
             <label class="form-label" for="enquiry-country">City / Country *</label>
-            <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., New Zealand (Auckland, Wellington, Christchurch)" required aria-describedby="enquiry-country-error">
+            <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., London, UK / Dubai, UAE / Sydney, Australia" required aria-describedby="enquiry-country-error">
             <span id="enquiry-country-error" class="form-error" role="alert"></span>
           </div>
 
@@ -594,12 +602,12 @@ fs.writeFileSync(
           </div>
 
           <div class="form-field form-field--full">
-            <label class="form-label" for="enquiry-budget">Estimated Budget (NZD / USD Flexible)</label>
+            <label class="form-label" for="enquiry-budget">Estimated Project Budget</label>
             <select id="enquiry-budget" class="form-control" name="budget">
-              <option value="Under NZ$100">Under NZ$100</option>
-              <option value="NZ$100 - NZ$300">NZ$100 &ndash; NZ$300</option>
-              <option value="NZ$300 - NZ$800">NZ$300 &ndash; NZ$800</option>
-              <option value="NZ$800+">NZ$800+</option>
+              <option value="Under $100">Under $100</option>
+              <option value="$100 - $300">$100 &ndash; $300</option>
+              <option value="$300 - $800">$300 &ndash; $800</option>
+              <option value="$800+">$800+</option>
             </select>
           </div>
 
@@ -635,7 +643,7 @@ fs.writeFileSync(
   layout({
     pagePath: "privacy.html",
     title: "Privacy Policy & Client Data Protection | ORION.DIGITAL",
-    description: "Privacy policy explaining how ORION.DIGITAL handles website visits, consultation briefs, analytics, and client data protection in New Zealand & worldwide.",
+    description: "Privacy policy explaining how ORION.DIGITAL handles website visits, consultation briefs, analytics, and client data protection worldwide.",
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -664,7 +672,7 @@ fs.writeFileSync(
   layout({
     pagePath: "terms.html",
     title: "Terms of Service & Client Ownership Policy | ORION.DIGITAL",
-    description: "Service terms, written scope confirmation, transparent NZD/USD pricing, third-party ad spend billing, and 100% client asset ownership at ORION.DIGITAL.",
+    description: "Service terms, written scope confirmation, transparent multi-currency pricing, third-party ad spend billing, and 100% client asset ownership at ORION.DIGITAL.",
     bodyHtml: `
     <section class="page-hero">
       <div class="container">
@@ -676,7 +684,7 @@ fs.writeFileSync(
     <section class="section">
       <div class="container" style="max-width: 76ch;">
         <h2 style="margin-bottom: 0.75rem;">1. Pricing &amp; Written Scope</h2>
-        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in New Zealand Dollars (NZ$), with USD billing available on request for international clients. Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
+        <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Listed package prices represent starting rates in US Dollars ($) with indicative local currency conversion available for convenience. Exact deliverables, timelines, and milestones are confirmed in writing prior to project kickoff.</p>
         <h2 style="margin-bottom: 0.75rem;">2. Third-Party Expenses &amp; Client Ownership</h2>
         <p style="margin-bottom: 1.5rem; color: var(--fg-muted);">Paid advertising budgets, domain registrations, web hosting, and third-party software subscriptions are billed directly to the client so you retain 100% ownership of your accounts and assets.</p>
         <h2 style="margin-bottom: 0.75rem;">3. Performance &amp; Revisions</h2>
@@ -726,19 +734,21 @@ for (const s of SERVICES) {
         name: s.title,
         description: s.shortDescription,
         url: `${SITE_URL}/${svcPagePath}`,
-        inLanguage: "en-NZ",
+        inLanguage: "en",
         provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` },
         areaServed: [
+          { "@type": "Country", name: "United Kingdom" },
+          { "@type": "Country", name: "United States" },
+          { "@type": "Country", name: "Australia" },
           { "@type": "Country", name: "New Zealand" },
-          { "@type": "City", name: "Auckland" },
-          { "@type": "City", name: "Wellington" },
-          { "@type": "City", name: "Christchurch" },
-          { "@type": "City", name: "Hamilton" },
-          { "@type": "City", name: "Tauranga" }
+          { "@type": "Country", name: "United Arab Emirates" },
+          { "@type": "Country", name: "Saudi Arabia" },
+          { "@type": "Country", name: "Oman" },
+          { "@type": "Place", name: "Worldwide" }
         ],
         offers: {
           "@type": "Offer",
-          priceCurrency: "NZD",
+          priceCurrency: "USD",
           price: String(s.startingPrice),
           availability: "https://schema.org/InStock"
         }
@@ -784,7 +794,7 @@ for (const s of SERVICES) {
             <nav class="breadcrumb" aria-label="Breadcrumb">
               <a href="../">Home</a> <span>/</span> <a href="../services.html">Services</a> <span>/</span> <span>${esc(s.title)}</span>
             </nav>
-            <span class="eyebrow">${esc(s.category)} &middot; <span data-price-nzd="${s.startingPrice}" data-price-prefix="Starting at " data-price-suffix="*">Starting at NZ$${s.startingPrice}*</span></span>
+            <span class="eyebrow">${esc(s.category)} &middot; <span data-price-usd="${s.startingPrice}" data-price-prefix="Starting at " data-price-suffix="*">Starting at $${s.startingPrice}*</span></span>
             <h1 class="section-title" style="margin-top: 0.75rem;">${esc(s.title)}</h1>
             <p class="section-lead" style="margin-top: 1rem;">${esc(s.overview)}</p>
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
@@ -833,7 +843,7 @@ for (const s of SERVICES) {
       <section id="packages" class="section">
         <div class="container">
           <div class="section-header">
-            <span class="eyebrow">PACKAGES &amp; PRICING (NZD)</span>
+            <span class="eyebrow">PACKAGES &amp; PRICING</span>
             <h2 class="section-title">Choose your ${esc(s.title)} tier.</h2>
           </div>
 
@@ -849,7 +859,7 @@ for (const s of SERVICES) {
                 (pkg, idx) => `
             <div class="package-card${idx === 1 ? " package-card--featured" : ""}" data-pkg-panel="${pkg.tier.toLowerCase()}">
               <div class="package-card__tier">${esc(pkg.tier)} &mdash; ${esc(pkg.name)}</div>
-              <div class="package-card__price" data-price-nzd="${pkg.price}" data-price-suffix="*">NZ$${pkg.price}*</div>
+              <div class="package-card__price" data-price-usd="${pkg.price}" data-price-suffix="*">$${pkg.price}*</div>
               <div class="package-card__meta">${esc(pkg.deliveryTime)} &middot; ${esc(pkg.revisions)}</div>
               <p style="font-size: 0.9375rem; font-weight: 500;">${esc(pkg.deliverables)}</p>
               <ul class="package-card__list" style="color: var(--fg-muted);">
@@ -866,9 +876,9 @@ for (const s of SERVICES) {
               <thead>
                 <tr>
                   <th>Comparison</th>
-                  <th>BASIC (<span data-price-nzd="${s.packages.basic.price}" data-price-suffix="*">NZ$${s.packages.basic.price}*</span>)</th>
-                  <th>STANDARD (<span data-price-nzd="${s.packages.standard.price}" data-price-suffix="*">NZ$${s.packages.standard.price}*</span>)</th>
-                  <th>PREMIUM (<span data-price-nzd="${s.packages.premium.price}" data-price-suffix="*">NZ$${s.packages.premium.price}*</span>)</th>
+                  <th>BASIC (<span data-price-usd="${s.packages.basic.price}" data-price-suffix="*">$${s.packages.basic.price}*</span>)</th>
+                  <th>STANDARD (<span data-price-usd="${s.packages.standard.price}" data-price-suffix="*">$${s.packages.standard.price}*</span>)</th>
+                  <th>PREMIUM (<span data-price-usd="${s.packages.premium.price}" data-price-suffix="*">$${s.packages.premium.price}*</span>)</th>
                 </tr>
               </thead>
               <tbody>
@@ -878,7 +888,7 @@ for (const s of SERVICES) {
               </tbody>
             </table>
           </div>
-          <p class="metrics-footnote" data-pricing-footnote>* Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. ${esc(s.expenseNote)}</p>
+          <p class="metrics-footnote" data-pricing-footnote>Prices are displayed in your selected currency for convenience. Final pricing depends on project scope, requirements and agreed deliverables. ${esc(s.expenseNote)}</p>
         </div>
       </section>
 
@@ -917,7 +927,7 @@ for (const s of SERVICES) {
             <article class="service-card">
               <div class="service-card__media"><img src="../${r.thumbnail}" alt="${esc(r.title)}" width="800" height="500" loading="lazy"></div>
               <div class="service-card__body">
-                <div class="service-card__meta"><span>${esc(r.category)}</span><span data-price-nzd="${r.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${r.startingPrice}*</span></div>
+                <div class="service-card__meta"><span>${esc(r.category)}</span><span data-price-usd="${r.startingPrice}" data-price-prefix="From " data-price-suffix="*">From $${r.startingPrice}*</span></div>
                 <h3 class="service-card__title">${esc(r.title)}</h3>
                 <p class="service-card__desc">${esc(r.shortDescription)}</p>
                 <a class="btn btn--sm btn--primary-light" href="./${r.slug}.html">View Details</a>
@@ -947,7 +957,7 @@ for (const p of PORTFOLIO) {
         name: p.title,
         description: p.summary,
         genre: p.industry,
-        inLanguage: "en-NZ",
+        inLanguage: "en",
         url: `${SITE_URL}/${portPagePath}`,
         creator: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` }
       },
@@ -1021,7 +1031,7 @@ for (const p of PORTFOLIO) {
               </div>
               <div class="pillar-card">
                 <h3>Start a Similar Project</h3>
-                <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Looking for similar results in New Zealand or globally? Explore our full service catalogue or book a free consultation.</p>
+                <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Looking for similar results for your business? Explore our full service catalogue or book a free consultation.</p>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
                   <a class="btn btn--sm btn--primary-light" href="../contact.html">Book Free Consultation</a>
                   <a class="btn btn--sm btn--outline-light" href="../services.html">Explore Services</a>
@@ -1063,9 +1073,9 @@ const SILO_HUBS = [
   {
     slug: "google-meta-ads-management",
     eyebrow: "SILO 02 // PAID ACQUISITION & ROAS SCALING",
-    title: "Google & Meta Ads Management NZ | ORION.DIGITAL",
+    title: "Google & Meta Ads Management | ORION.DIGITAL",
     h1: "High-Intent Google Ads &amp; Meta Ads Management.",
-    description: "Scale qualified leads across New Zealand with intent-driven Google Search campaigns, Meta prospecting funnels, conversion tracking & 100% account ownership.",
+    description: "Scale qualified leads worldwide with intent-driven Google Search campaigns, Meta prospecting funnels, conversion tracking & 100% account ownership.",
     lead: "Capture active search demand on Google and scale social demand on Facebook & Instagram—with zero agency ad-account lock-in.",
     serviceSlugs: ["google-ads-management", "meta-ads-management"],
     siblings: [
@@ -1085,9 +1095,9 @@ const SILO_HUBS = [
   {
     slug: "social-media-marketing-agency",
     eyebrow: "SILO 03 // SOCIAL SYSTEMS & SHORT-FORM VIDEO",
-    title: "Social Media Marketing Agency NZ | ORION.DIGITAL",
+    title: "Social Media Marketing Agency | ORION.DIGITAL",
     h1: "Social Media Management, Reels &amp; Brand Growth.",
-    description: "Consistent content calendars, short-form Reels & Shorts editing, profile optimisation, and social strategy for New Zealand and international brands.",
+    description: "Consistent content calendars, short-form Reels & Shorts editing, profile optimisation, and social strategy for ambitious international brands.",
     lead: "Turn social channels into reliable discovery and trust engines through editorial carousels, crisp vertical video, and structured publishing.",
     serviceSlugs: ["social-media-management", "social-media-optimization", "social-media-marketing-strategy", "reels-short-video-editing", "content-marketing"],
     siblings: [
@@ -1107,9 +1117,9 @@ const SILO_HUBS = [
   {
     slug: "web-development-design",
     eyebrow: "SILO 04 // SUB-SECOND WEB ENGINEERING",
-    title: "Web Development & Design NZ | ORION.DIGITAL",
+    title: "Web Development & Design Studio | ORION.DIGITAL",
     h1: "Fast, SEO-Engineered Websites Built for Conversion.",
-    description: "Custom responsive website design and semantic HTML5 development for New Zealand businesses. Sub-second Core Web Vitals, accessibility & SEO architecture.",
+    description: "Custom responsive website design and semantic HTML5 development for global businesses. Sub-second Core Web Vitals, accessibility & SEO architecture.",
     lead: "We build lightweight, zero-bloat websites engineered to load in under a second, pass Core Web Vitals, and convert visitors across desktop, tablet, and mobile.",
     serviceSlugs: ["website-design-development", "seo-optimization"],
     siblings: [
@@ -1129,9 +1139,9 @@ const SILO_HUBS = [
   {
     slug: "branding-identity-design",
     eyebrow: "SILO 05 // BRAND IDENTITY & VISUAL SYSTEMS",
-    title: "Branding & Identity Design NZ | ORION.DIGITAL",
+    title: "Branding & Identity Design Studio | ORION.DIGITAL",
     h1: "Minimalist Logo Systems &amp; Brand Identity Design.",
-    description: "Distinctive logo design, monochrome & colour brand guidelines, social creatives, posters, and YouTube thumbnails for modern New Zealand & global brands.",
+    description: "Distinctive logo design, monochrome & colour brand guidelines, social creatives, posters, and YouTube thumbnails for modern global brands.",
     lead: "Stand out with sharp, editorial brand identities, scalable vector marks, and cohesive campaign visuals built to endure across print and digital.",
     serviceSlugs: ["logo-brand-identity", "graphic-design", "poster-banner-design", "youtube-thumbnail-design"],
     siblings: [
@@ -1199,6 +1209,7 @@ for (const hub of SILO_HUBS) {
   fs.mkdirSync(hubDir, { recursive: true });
   const hubServices = SERVICES.filter((s) => hub.serviceSlugs.includes(s.slug));
   const hubUrl = `${SITE_URL}/${hub.slug}/`;
+  const isNzHub = hub.slug.endsWith("-nz") || hub.slug.endsWith("-new-zealand");
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -1207,14 +1218,25 @@ for (const hub of SILO_HUBS) {
         name: hub.title.replace(" | ORION.DIGITAL", ""),
         description: hub.description,
         url: hubUrl,
-        inLanguage: "en-NZ",
+        inLanguage: isNzHub ? "en-NZ" : "en",
         provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` },
-        areaServed: [
-          { "@type": "Country", "name": "New Zealand" },
-          { "@type": "City", "name": "Auckland" },
-          { "@type": "City", "name": "Wellington" },
-          { "@type": "City", "name": "Christchurch" }
-        ]
+        areaServed: isNzHub
+          ? [
+              { "@type": "Country", name: "New Zealand" },
+              { "@type": "City", name: "Auckland" },
+              { "@type": "City", name: "Wellington" },
+              { "@type": "City", name: "Christchurch" }
+            ]
+          : [
+              { "@type": "Country", name: "United Kingdom" },
+              { "@type": "Country", name: "United States" },
+              { "@type": "Country", name: "Australia" },
+              { "@type": "Country", name: "New Zealand" },
+              { "@type": "Country", name: "United Arab Emirates" },
+              { "@type": "Country", name: "Saudi Arabia" },
+              { "@type": "Country", name: "Oman" },
+              { "@type": "Place", name: "Worldwide" }
+            ]
       },
       {
         "@type": "FAQPage",
@@ -1242,6 +1264,11 @@ for (const hub of SILO_HUBS) {
       title: hub.title,
       description: hub.description,
       activeNav: "services",
+      lang: isNzHub ? "en-NZ" : "en",
+      ogLocale: isNzHub ? "en_NZ" : "en_GB",
+      defaultCurrency: isNzHub ? "NZD" : "",
+      geoRegion: isNzHub ? "NZ" : "",
+      geoPlacename: isNzHub ? "New Zealand" : "",
       schemaJson: schema,
       bodyHtml: `
       <section class="page-hero">
@@ -1253,7 +1280,7 @@ for (const hub of SILO_HUBS) {
           <h1 class="section-title" style="margin-top: 0.75rem;">${hub.h1}</h1>
           <p class="section-lead" style="margin-top: 1rem;">${esc(hub.lead)}</p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
-            <a class="btn btn--primary-light" href="../contact.html">Book a Free NZ Consultation</a>
+            <a class="btn btn--primary-light" href="../contact.html">${isNzHub ? "Book a Free NZ Consultation" : "Book a Free Consultation"}</a>
             <a class="btn btn--outline-light" href="../">Back to Main Studio Hub</a>
           </div>
         </div>
@@ -1280,9 +1307,9 @@ for (const hub of SILO_HUBS) {
           <div class="services-grid">
             ${hubServices.map((s) => `
             <article class="service-card">
-              <div class="service-card__media"><img src="../${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL New Zealand" width="800" height="500" loading="lazy"></div>
+              <div class="service-card__media"><img src="../${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL" width="800" height="500" loading="lazy"></div>
               <div class="service-card__body">
-                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-nzd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${s.startingPrice}*</span></div>
+                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-usd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From $${s.startingPrice}*</span></div>
                 <h3 class="service-card__title">${esc(s.title)}</h3>
                 <p class="service-card__desc">${esc(s.shortDescription)}</p>
                 <div class="service-card__actions">
@@ -1293,7 +1320,7 @@ for (const hub of SILO_HUBS) {
             </article>`).join("")}
           </div>
           <p class="metrics-footnote" data-pricing-footnote>
-            * Starting rates are in New Zealand Dollars (NZ$). Prices adapt automatically to your local currency when browsing internationally. Custom scopes are confirmed in writing prior to kickoff.
+            Prices are displayed in your selected currency for convenience. Final pricing depends on project scope, requirements and agreed deliverables. Advertising budgets, hosting, domains and third-party tools are billed separately.
           </p>
         </div>
       </section>
@@ -1339,33 +1366,33 @@ for (const hub of SILO_HUBS) {
   );
 }
 
-// 9C. Industry-Specific Client Acquisition Pages (NZ & International)
+// 9C. Industry-Specific Client Acquisition Pages (Global)
 const INDUSTRIES = [
   {
     slug: "builders-trades-nz",
-    eyebrow: "INDUSTRY 01 // TRADES & CONSTRUCTION NZ",
-    title: "Digital Marketing for Builders & Trades NZ | ORION.DIGITAL",
-    h1: "Lead Generation &amp; Websites for Builders, Plumbers &amp; Trades in NZ.",
-    description: "Get consistent local job enquiries across Auckland, Wellington & Christchurch with tradie SEO, Google Ads, and fast websites built for NZ builders.",
+    eyebrow: "INDUSTRY 01 // CONSTRUCTION, TRADES & HOME SERVICES",
+    title: "Trades & Home Services Marketing | ORION.DIGITAL",
+    h1: "Lead Generation &amp; Websites for Builders, Plumbers &amp; Trade Businesses.",
+    description: "Get consistent local job enquiries with trade SEO, high-intent Google Ads, and fast mobile-first websites built for construction and home service firms.",
     lead: "Homeowners and commercial clients search Google first when hiring builders, carpenters, plumbers, and electricians. We structure your search presence so qualified local jobs land directly in your inbox.",
     problems: [
       "Relying 100% on word-of-mouth or expensive lead-reseller platforms that send the same quote to 5 competitors.",
       "Outdated or slow websites that fail to showcase finished workmanship on mobile phones.",
-      "Incomplete Google Business Profiles missing service suburbs, categories, and clear quote CTAs."
+      "Incomplete Google Business Profiles missing service areas, categories, and clear quote CTAs."
     ],
     recommended: [
-      { slug: "google-business-profile-optimization", reason: "Capture local suburb searches on Google Maps." },
-      { slug: "google-ads-management", reason: "Appear immediately when NZ homeowners search emergency or renovation terms." },
+      { slug: "google-business-profile-optimization", reason: "Capture local suburb and city searches on Google Maps." },
+      { slug: "google-ads-management", reason: "Appear immediately when homeowners search emergency or renovation terms." },
       { slug: "website-design-development", reason: "Fast, mobile-first project showcase with instant quote request forms." }
     ],
-    guideLink: { href: "../../insights/digital-marketing-builders-trades-nz.html", label: "Read: Digital Marketing Guide for NZ Builders & Tradespeople" }
+    guideLink: { href: "../../insights/digital-marketing-builders-trades-nz.html", label: "Read: Digital Marketing Guide for Builders & Tradespeople" }
   },
   {
     slug: "real-estate-marketing",
     eyebrow: "INDUSTRY 02 // REAL ESTATE & PROPERTY",
-    title: "Real Estate Digital Marketing Agency | ORION.DIGITAL",
+    title: "Real Estate & Property Marketing Agency | ORION.DIGITAL",
     h1: "Qualified Buyer &amp; Off-Plan Leads for Real Estate Brokerages.",
-    description: "High-intent Google & Meta Ads, 9:16 property walkthrough Reels, and SEO landing pages for real estate agencies in New Zealand, Dubai & globally.",
+    description: "High-intent Google & Meta Ads, 9:16 property walkthrough Reels, and SEO landing pages for real estate agencies across the UK, Dubai & worldwide.",
     lead: "Stand out in competitive property markets with high-converting off-plan project funnels, short-form video property tours, and investor-focused search campaigns.",
     problems: [
       "High cost-per-lead on generic property portal ads with low buyer qualification.",
@@ -1377,14 +1404,14 @@ const INDUSTRIES = [
       { slug: "reels-short-video-editing", reason: "Turn raw property walkthroughs into scroll-stopping 9:16 Reels & Shorts." },
       { slug: "google-ads-management", reason: "Capture active search intent for off-plan launches and community names." }
     ],
-    guideLink: { href: "../../insights/google-ads-vs-meta-ads-nz.html", label: "Read: Google Ads vs Meta Ads for High-Ticket Lead Generation" }
+    guideLink: { href: "../../insights/b2b-lead-generation-uae-uk-usa.html", label: "Read: High-Intent Lead Generation for Real Estate & B2B" }
   },
   {
     slug: "ecommerce-brands-nz",
-    eyebrow: "INDUSTRY 03 // E-COMMERCE & RETAIL NZ",
-    title: "E-Commerce Digital Marketing Agency NZ | ORION.DIGITAL",
+    eyebrow: "INDUSTRY 03 // E-COMMERCE & RETAIL BRANDS",
+    title: "E-Commerce & Retail Digital Marketing | ORION.DIGITAL",
     h1: "Scale Online Store Sales Without Bloated Agency Retainers.",
-    description: "Product SEO, Meta Ads retargeting funnels, and conversion-focused creative assets for New Zealand & international e-commerce brands.",
+    description: "Product SEO, Meta Ads retargeting funnels, and conversion-focused creative assets for international e-commerce and retail brands.",
     lead: "Turn browsers into repeat buyers with cohesive product creatives, structured category SEO, and disciplined paid acquisition.",
     problems: [
       "Rising Meta CPMs paired with unoptimised static product ads and weak hooks.",
@@ -1396,14 +1423,14 @@ const INDUSTRIES = [
       { slug: "seo-optimization", reason: "Technical & category-page SEO to capture non-branded organic buyer demand." },
       { slug: "graphic-design", reason: "Clean promotional carousels, product comparison graphics & storefront banners." }
     ],
-    guideLink: { href: "../../insights/seo-cost-new-zealand.html", label: "Read: How Much Does SEO Cost in New Zealand?" }
+    guideLink: { href: "../../insights/international-digital-marketing-guide.html", label: "Read: International Growth & Multi-Market Digital Strategy" }
   },
   {
     slug: "hospitality-local-services-nz",
-    eyebrow: "INDUSTRY 04 // HOSPITALITY & LOCAL SERVICES NZ",
-    title: "Hospitality &amp; Local Business Marketing NZ | ORION.DIGITAL",
-    h1: "More Bookings &amp; Foot Traffic for NZ Hospitality &amp; Local Services.",
-    description: "Google Maps visibility, short-form Reels storytelling, and clean websites for New Zealand restaurants, cafés, cleaning firms & local services.",
+    eyebrow: "INDUSTRY 04 // HOSPITALITY & LOCAL BUSINESSES",
+    title: "Hospitality & Local Business Marketing | ORION.DIGITAL",
+    h1: "More Bookings &amp; Foot Traffic for Hospitality &amp; Local Businesses.",
+    description: "Google Maps visibility, short-form Reels storytelling, and clean websites for restaurants, cafés, clinics & local service brands worldwide.",
     lead: "Ensure locals and travellers searching nearby find your menu, services, and booking link first—backed by cohesive social visuals.",
     problems: [
       "Invisible on Google Maps 'near me' searches due to unoptimised categories and sparse listings.",
@@ -1415,7 +1442,7 @@ const INDUSTRIES = [
       { slug: "social-media-management", reason: "Consistent monthly calendar, posts, and local engagement." },
       { slug: "website-design-development", reason: "Fast mobile-first site built for direct bookings and enquiries." }
     ],
-    guideLink: { href: "../../insights/website-design-cost-nz.html", label: "Read: How Much Does Website Design Cost in New Zealand?" }
+    guideLink: { href: "../../insights/international-digital-marketing-guide.html", label: "Read: International Growth & Local Visibility Playbook" }
   }
 ];
 
@@ -1432,7 +1459,7 @@ for (const ind of INDUSTRIES) {
         name: ind.title.replace(" | ORION.DIGITAL", ""),
         description: ind.description,
         url: `${SITE_URL}/${indPagePath}`,
-        inLanguage: "en-NZ",
+        inLanguage: "en",
         provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` }
       },
       {
@@ -1495,7 +1522,7 @@ for (const ind of INDUSTRIES) {
             <article class="service-card">
               <div class="service-card__media"><img src="../../${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL" width="800" height="500" loading="lazy"></div>
               <div class="service-card__body">
-                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-nzd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${s.startingPrice}*</span></div>
+                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-usd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From $${s.startingPrice}*</span></div>
                 <h3 class="service-card__title">${esc(s.title)}</h3>
                 <p class="service-card__desc">${esc(rec ? rec.reason : s.shortDescription)}</p>
                 <div class="service-card__actions">
@@ -1572,11 +1599,45 @@ const INSIGHTS = [
     readTime: "5 min read",
     ctaService: "Google Business Profile Optimisation",
     ctaHref: "../industries/builders-trades-nz/",
-    ctaLabel: "View NZ Trades Marketing Solutions",
+    ctaLabel: "View Trades Marketing Solutions",
     sections: [
       { h2: "Step 1: Own Local Suburb Searches on Google Maps", p: "Before spending heavily on ads, ensure your Google Business Profile lists accurate primary and secondary trade categories, service suburbs (e.g., North Shore, East Auckland, Lower Hutt, Riccarton), and real photos of completed jobs." },
       { h2: "Step 2: Replace Slow Brochure Sites with Fast Quote Funnels", p: "Homeowners browsing on mobile decide in seconds whether a builder looks trustworthy. Show real project photos, clear areas served, licensing/credentials, and a short 4-field quote request form." },
       { h2: "Step 3: Layer High-Intent Search Ads During Quiet Months", p: "Combine organic local SEO with targeted Google Search campaigns focused strictly on high-margin jobs (renovations, extensions, new builds) while excluding irrelevant DIY search terms via negative keywords." }
+    ]
+  },
+  {
+    slug: "international-digital-marketing-guide",
+    lang: "en",
+    title: "How Growing Brands Scale Across International Markets Remotely",
+    metaTitle: "International Digital Marketing & SEO Guide | ORION.DIGITAL",
+    description: "A structured guide to multi-market SEO, currency-localised landing pages, and remote creative production across the UK, US, Australia, NZ & Middle East.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "SEO Optimisation",
+    ctaHref: "../services/seo-optimization.html",
+    ctaLabel: "Explore Global SEO Services",
+    sections: [
+      { h2: "1. Separate Global Brand Pages from Localised Market Pages", p: "A frequent technical SEO mistake is forcing one country's terminology and currency across your entire homepage. Keep core product and service pages geographically neutral while building genuinely differentiated country pages with local cities, pricing context, and sector examples." },
+      { h2: "2. Align Pricing & Currency With Buyer Expectations", p: "International buyers evaluate agencies faster when starting packages translate cleanly into GBP, USD, AUD, NZD, AED, SAR, or OMR without inflating underlying scope costs." },
+      { h2: "3. Asynchronous Remote Delivery Across Time Zones", p: "With structured weekly sprints, clear revision scopes, and shared cloud deliverables, an independent remote studio delivers senior execution without brick-and-mortar agency markups." }
+    ]
+  },
+  {
+    slug: "b2b-lead-generation-uae-uk-usa",
+    lang: "en",
+    title: "Google Ads vs Meta Ads for High-Ticket B2B & Real Estate Leads",
+    metaTitle: "B2B & Property Lead Gen: UK, UAE & USA | ORION",
+    description: "Compare Search intent and Meta retargeting funnels for real estate brokerages, SaaS firms, and B2B services across Dubai, London, and New York.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "Meta Ads Management",
+    ctaHref: "../google-meta-ads-management/",
+    ctaLabel: "Explore Paid Acquisition",
+    sections: [
+      { h2: "High-Intent Search for Urgent Service & Property Demand", p: "In competitive hubs like London, Dubai, and New York, CPCs are steep. Disciplined negative keyword hygiene, tight ad group themes, and fast single-focus landing pages prevent wasted spend." },
+      { h2: "Short-Form Video & Retargeting for Longer Sales Cycles", p: "For off-plan developments, B2B consulting, and high-ticket retainers, pairing 9:16 vertical video walkthroughs on Meta with retargeting keeps your brand top-of-mind across 14-to-45 day decision windows." },
+      { h2: "Own Your Pixel and Ad Account Data", p: "Always run campaigns through your own Google Ads and Meta Business Manager accounts so historical conversion data stays an asset your business owns." }
     ]
   }
 ];
@@ -1589,13 +1650,13 @@ fs.writeFileSync(
   layout({
     prefix: "../",
     pagePath: "insights/",
-    title: "NZ Digital Marketing & SEO Insights | ORION.DIGITAL",
-    description: "Practical, research-backed guides on SEO costs, website pricing, Google Ads vs Meta Ads, and local lead generation for New Zealand businesses.",
+    title: "Digital Marketing & SEO Insights | ORION.DIGITAL",
+    description: "Practical, research-backed guides on international SEO, website pricing, Google Ads vs Meta Ads, B2B lead generation, and regional New Zealand benchmarks.",
     activeNav: "services",
     schemaJson: {
       "@context": "https://schema.org",
       "@graph": [
-        { "@type": "CollectionPage", name: "ORION.DIGITAL Insights", url: `${SITE_URL}/insights/`, inLanguage: "en-NZ" },
+        { "@type": "CollectionPage", name: "ORION.DIGITAL Insights", url: `${SITE_URL}/insights/`, inLanguage: "en" },
         { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` }, { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE_URL}/insights/` }] }
       ]
     },
@@ -1605,10 +1666,10 @@ fs.writeFileSync(
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="../">Home</a> <span aria-hidden="true">/</span> <span>Insights</span>
         </nav>
-        <span class="eyebrow">TOPICAL AUTHORITY HUB // NEW ZEALAND</span>
-        <h1 class="section-title" style="margin-top: 0.75rem;">Digital Marketing &amp; SEO Guides for NZ Businesses.</h1>
+        <span class="eyebrow">TOPICAL AUTHORITY HUB // GLOBAL &amp; REGIONAL</span>
+        <h1 class="section-title" style="margin-top: 0.75rem;">Digital Marketing &amp; SEO Insights.</h1>
         <p class="section-lead" style="margin-top: 1rem;">
-          Transparent cost breakdowns, strategy comparisons, and practical growth playbooks written for New Zealand founders and marketing teams.
+          Transparent cost breakdowns, international growth playbooks, and regional market guides written for founders and marketing teams.
         </p>
       </div>
     </section>
@@ -1641,7 +1702,7 @@ for (const art of INSIGHTS) {
         description: art.description,
         datePublished: art.date,
         dateModified: art.date,
-        inLanguage: "en-NZ",
+        inLanguage: art.lang || "en-NZ",
         mainEntityOfPage: `${SITE_URL}/${artPath}`,
         author: { "@type": "Person", name: "Saqlain", jobTitle: "Founder & Digital Strategist", worksFor: { "@type": "Organization", name: "ORION.DIGITAL", url: `${SITE_URL}/` } },
         publisher: { "@type": "Organization", name: "ORION.DIGITAL", url: `${SITE_URL}/`, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/images/logo/orion-logo.jpg` } }
@@ -1665,6 +1726,9 @@ for (const art of INSIGHTS) {
       title: art.metaTitle,
       description: art.description,
       activeNav: "services",
+      lang: art.lang || "en-NZ",
+      ogLocale: art.lang === "en" ? "en_GB" : "en_NZ",
+      defaultCurrency: art.lang === "en" ? "" : "NZD",
       schemaJson: artSchema,
       bodyHtml: `
       <section class="page-hero">
@@ -1691,11 +1755,340 @@ for (const art of INSIGHTS) {
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
               <a class="btn btn--sm btn--primary-light" href="../contact.html?service=${encodeURIComponent(art.ctaService)}">Book a Free Consultation</a>
               <a class="btn btn--sm btn--outline-light" href="${art.ctaHref}">${esc(art.ctaLabel)}</a>
-              <a class="btn btn--sm btn--outline-light" href="./">All NZ Insights</a>
+              <a class="btn btn--sm btn--outline-light" href="./">All Insights</a>
             </div>
           </div>
         </div>
       </article>
+      `,
+    })
+  );
+}
+
+// 9E. Country-Specific Landing Pages (7 Primary & Secondary Markets)
+const MARKETS = [
+  {
+    slug: "new-zealand",
+    country: "New Zealand",
+    lang: "en-NZ",
+    ogLocale: "en_NZ",
+    currency: "NZD",
+    geoRegion: "NZ",
+    cities: ["Auckland", "Wellington", "Christchurch", "Hamilton", "Tauranga"],
+    title: "Digital Marketing Agency Serving New Zealand | ORION.DIGITAL",
+    h1: "Digital Marketing, SEO &amp; Web Design for New Zealand Businesses.",
+    description: "Remote-first SEO, Google & Meta Ads, social media management, and fast websites for ambitious businesses across Auckland, Wellington, Christchurch & NZ.",
+    lead: "Partner with an independent creative and digital marketing studio delivering senior execution for Aotearoa businesses—without city-centre agency overheads.",
+    challenges: [
+      { h: "High Agency Retainers vs. SME Budgets", p: "Many New Zealand SMEs face NZ$1,500–$3,000+ monthly minimums before seeing measurable results. Our modular packages let you start focused and scale." },
+      { h: "Regional & Suburb Map Visibility", p: "From Auckland suburbs to Wellington CBD and Christchurch trade corridors, structured Google Business Profiles and clean local SEO capture high-intent searches." },
+      { h: "Full Asset & Ad Account Ownership", p: "Your domain, website code, Google Ads account, and Meta Pixel remain 100% in your business name." }
+    ],
+    regionalLinks: [
+      { href: "../seo-services-new-zealand/", label: "SEO Services New Zealand" },
+      { href: "../local-seo-new-zealand/", label: "Local SEO New Zealand" },
+      { href: "../digital-marketing-small-business-nz/", label: "Small Business Marketing NZ" },
+      { href: "../insights/seo-cost-new-zealand.html", label: "NZ SEO Cost Guide" }
+    ],
+    faqs: [
+      { q: "Do you have a physical office in New Zealand?", a: "No. ORION.DIGITAL operates as a 100% remote digital studio serving businesses across New Zealand and internationally via structured online collaboration." },
+      { q: "Are prices available in New Zealand Dollars (NZD)?", a: "Yes. Indicative pricing converts cleanly into NZD on this page, with final scope and deliverables confirmed in writing prior to kickoff." }
+    ]
+  },
+  {
+    slug: "australia",
+    country: "Australia",
+    lang: "en-AU",
+    ogLocale: "en_AU",
+    currency: "AUD",
+    geoRegion: "AU",
+    cities: ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide"],
+    title: "Digital Marketing Agency Serving Australia | ORION.DIGITAL",
+    h1: "Performance SEO, Paid Ads &amp; Creative Systems for Australian Brands.",
+    description: "Remote digital marketing, technical SEO, Google & Meta Ads, and custom web builds for growing businesses across Sydney, Melbourne, Brisbane & Australia.",
+    lead: "From competitive metro search markets in Sydney and Melbourne to fast-growing regional brands, we build lean acquisition and creative systems built for commercial ROI.",
+    challenges: [
+      { h: "Rising CPCs in Metro Search Auctions", p: "Competitive clicks in Sydney and Melbourne demand disciplined negative keyword lists, tightly themed ad groups, and fast conversion landing pages." },
+      { h: "Short-Form Social Consistency", p: "Australian consumer and B2B brands need regular vertical video and sharp carousel design to stay visible across Instagram, LinkedIn, and TikTok." },
+      { h: "Transparent Project Scope", p: "Clear Basic, Standard, and Premium deliverables in AUD without locked-in 12-month agency retainers." }
+    ],
+    regionalLinks: [
+      { href: "../services/seo-optimization.html", label: "Technical & On-Page SEO" },
+      { href: "../google-meta-ads-management/", label: "Google & Meta Ads" },
+      { href: "../web-development-design/", label: "Web Design & Development" }
+    ],
+    faqs: [
+      { q: "How does ORION.DIGITAL collaborate with Australian businesses?", a: "We work remotely with teams in Sydney, Melbourne, Brisbane, and Perth using structured briefs, milestone check-ins, and direct Email or WhatsApp communication." },
+      { q: "Can we view package pricing in Australian Dollars (AUD)?", a: "Yes. This page defaults to AUD display pricing, and you can switch currencies anytime in the site header." }
+    ]
+  },
+  {
+    slug: "united-kingdom",
+    country: "United Kingdom",
+    lang: "en-GB",
+    ogLocale: "en_GB",
+    currency: "GBP",
+    geoRegion: "GB",
+    cities: ["London", "Manchester", "Birmingham", "Edinburgh", "Bristol"],
+    title: "Digital Marketing Agency Serving the UK | ORION.DIGITAL",
+    h1: "Editorial Brand Design, SEO &amp; Paid Growth for UK Businesses.",
+    description: "Remote digital marketing studio delivering SEO, Google & Meta Ads, branding, and fast websites for businesses in London, Manchester & the UK.",
+    lead: "Built with British English editorial precision and lean remote delivery—helping UK startups, service firms, and e-commerce brands stand out without London agency overheads.",
+    challenges: [
+      { h: "Standing Out in Saturated UK Sectors", p: "Generic templates fail in competitive UK markets. Monochrome editorial craft paired with technical SEO creates immediate authority." },
+      { h: "Paid Search Efficiency in GBP", p: "Structured campaign architecture and negative keyword hygiene reduce wasted ad spend across UK regional and national campaigns." },
+      { h: "Core Web Vitals & Accessibility", p: "Clean semantic HTML5 websites engineered for mobile speed and clear user journeys." }
+    ],
+    regionalLinks: [
+      { href: "../branding-identity-design/", label: "Branding & Visual Identity" },
+      { href: "../services/seo-optimization.html", label: "Search Engine Optimisation" },
+      { href: "../insights/b2b-lead-generation-uae-uk-usa.html", label: "UK & International Lead Gen Guide" }
+    ],
+    faqs: [
+      { q: "Do you write copy and metadata in British English?", a: "Yes. Our global and UK editorial copy follows British English conventions across websites, SEO metadata, and social campaigns." },
+      { q: "How are UK projects billed?", a: "Indicative rates display in GBP on this page; USD is our base billing currency with final scope confirmed in writing before work begins." }
+    ]
+  },
+  {
+    slug: "usa",
+    country: "United States",
+    lang: "en-US",
+    ogLocale: "en_US",
+    currency: "USD",
+    geoRegion: "US",
+    cities: ["New York", "Austin", "Los Angeles", "Chicago", "Miami"],
+    title: "Digital Marketing Agency Serving USA | ORION.DIGITAL",
+    h1: "High-Velocity SEO, Paid Acquisition &amp; Web Design for US Brands.",
+    description: "Independent digital marketing studio delivering technical SEO, Google & Meta Ads, short-form video, and responsive web builds for US startups and B2B teams.",
+    lead: "Senior creative and growth execution priced transparently in USD—helping US founders, SaaS products, and service businesses ship faster without bloated agency layers.",
+    challenges: [
+      { h: "High Cost-Per-Click in US Niches", p: "Intent-segmented Search campaigns and dedicated landing pages improve Quality Score and lower acquisition costs." },
+      { h: "Omnichannel Creative Velocity", p: "Pair static ad variations, 9:16 Reels edits, and LinkedIn carousels in a single cohesive sprint." },
+      { h: "Fast Turnaround Without Lock-In", p: "Modular 2-to-21 day delivery cycles with full source-file and ad-account ownership." }
+    ],
+    regionalLinks: [
+      { href: "../google-meta-ads-management/", label: "Google & Meta Ads" },
+      { href: "../social-media-marketing-agency/", label: "Social Media Marketing" },
+      { href: "../web-development-design/", label: "Web Engineering" }
+    ],
+    faqs: [
+      { q: "How do time-zone handoffs work for US clients?", a: "We run structured asynchronous updates alongside scheduled consultation calls aligned to US Eastern and Pacific mornings." },
+      { q: "Do US clients keep full ownership of Google Ads and Meta assets?", a: "Yes. Media spend goes directly to Google or Meta from your billing profile, and all creative source files belong to you." }
+    ]
+  },
+  {
+    slug: "uae",
+    country: "United Arab Emirates",
+    lang: "en-AE",
+    ogLocale: "en_GB",
+    currency: "AED",
+    geoRegion: "AE",
+    cities: ["Dubai", "Abu Dhabi", "Sharjah"],
+    title: "Digital Marketing Agency Serving Dubai & UAE | ORION.DIGITAL",
+    h1: "Performance Marketing, Real Estate Funnels &amp; Branding for UAE.",
+    description: "Remote digital marketing studio serving Dubai and Abu Dhabi businesses with Meta & Google Ads, luxury brand identity, property Reels, and SEO.",
+    lead: "Supporting fast-moving UAE real estate brokerages, hospitality venues, and B2B enterprises with sharp visual identity, investor lead funnels, and search visibility.",
+    challenges: [
+      { h: "Lead Quality in Dubai Property & B2B Ads", p: "Broad targeting drains budgets quickly. We structure qualifying landing copy, retargeting loops, and intent-focused Search terms." },
+      { h: "Luxury Visual Positioning", p: "High-contrast editorial design, 9:16 property walkthrough Reels, and cohesive brand identity systems that build instant trust." },
+      { h: "Multi-Market Investor Reach", p: "Reach local UAE buyers alongside UK, European, and GCC investors from one unified campaign strategy." }
+    ],
+    regionalLinks: [
+      { href: "../industries/real-estate-marketing/", label: "Real Estate & Property Marketing" },
+      { href: "../insights/b2b-lead-generation-uae-uk-usa.html", label: "Dubai & UK Lead Generation Guide" },
+      { href: "../services/reels-short-video-editing.html", label: "Property & Brand Reels Editing" }
+    ],
+    faqs: [
+      { q: "Do you work with Dubai real estate brokerages and SMEs remotely?", a: "Yes. We collaborate remotely with UAE brokerages, hospitality brands, and service firms—handling creative production, ad architecture, and web builds." },
+      { q: "Are prices displayed in UAE Dirhams (AED)?", a: "Yes. Package pricing on this page converts automatically to AED for convenience, with scope confirmed in writing prior to kickoff." }
+    ]
+  },
+  {
+    slug: "saudi-arabia",
+    country: "Saudi Arabia",
+    lang: "en-SA",
+    ogLocale: "en_GB",
+    currency: "SAR",
+    geoRegion: "SA",
+    cities: ["Riyadh", "Jeddah", "Dammam", "Khobar"],
+    title: "Digital Marketing Agency Serving Saudi Arabia | ORION.DIGITAL",
+    h1: "Modern Brand Identity, SEO &amp; Paid Media for Saudi Businesses.",
+    description: "Remote creative and digital marketing partner for ambitious enterprises in Riyadh and Jeddah—offering SEO, paid ads, branding, and web design.",
+    lead: "As Saudi Arabia's commercial landscape accelerates across Riyadh and Jeddah, ambitious companies need fast websites, crisp brand systems, and measurable paid acquisition.",
+    challenges: [
+      { h: "Enterprise-Grade Visual Credibility", p: "Clean typography, structured vector identity systems, and responsive web interfaces tailored for modern B2B and consumer brands." },
+      { h: "Search & Social Visibility", p: "Technical SEO architecture alongside Meta and Google Ads campaigns designed for commercial lead capture." },
+      { h: "Agile Remote Execution", p: "Modular deliverables shipped in days with transparent SAR indicative pricing." }
+    ],
+    regionalLinks: [
+      { href: "../branding-identity-design/", label: "Brand Identity Design" },
+      { href: "../web-development-design/", label: "Website Design & Development" },
+      { href: "../google-meta-ads-management/", label: "Paid Acquisition" }
+    ],
+    faqs: [
+      { q: "Can ORION.DIGITAL support English-language and bilingual-ready web builds?", a: "Yes. We build clean semantic web foundations and creative systems for KSA businesses targeting domestic and international partners." },
+      { q: "Do you maintain a physical office in Riyadh?", a: "No—we operate strictly as a remote digital studio serving clients in Saudi Arabia and worldwide." }
+    ]
+  },
+  {
+    slug: "oman",
+    country: "Oman",
+    lang: "en-OM",
+    ogLocale: "en_GB",
+    currency: "OMR",
+    geoRegion: "OM",
+    cities: ["Muscat", "Salalah", "Sohar"],
+    title: "Digital Marketing Studio Serving Oman | ORION.DIGITAL",
+    h1: "SEO, Web Design &amp; Social Growth for Businesses in Oman.",
+    description: "Remote digital marketing, website development, social media management, and brand design for growing businesses in Muscat and across Oman.",
+    lead: "Helping Omani hospitality brands, service firms, and emerging ventures establish a standout digital presence, rank on Google, and convert online enquiries.",
+    challenges: [
+      { h: "Google Maps & Local Search Presence", p: "Structured Google Business Profile setup and technical SEO help customers in Muscat and Salalah find your business first." },
+      { h: "Consistent Social Storytelling", p: "Cohesive graphic design, Reels editing, and monthly content calendars that turn followers into direct enquiries." },
+      { h: "Transparent OMR Pricing Context", p: "Indicative rates display clearly in Omani Rial (OMR) across every service package." }
+    ],
+    regionalLinks: [
+      { href: "../services/google-business-profile-optimization.html", label: "Google Business Profile SEO" },
+      { href: "../services/social-media-management.html", label: "Social Media Management" },
+      { href: "../services/website-design-development.html", label: "Website Design & Development" }
+    ],
+    faqs: [
+      { q: "How do businesses in Muscat start a project with ORION.DIGITAL?", a: "Submit a brief on our Contact page with your goals and timeline; we respond with a written scope and milestone plan." },
+      { q: "Are prices shown in Omani Rials (OMR)?", a: "Yes. This page defaults to OMR display pricing converted from our transparent USD base rates." }
+    ]
+  }
+];
+
+for (const m of MARKETS) {
+  const mDir = path.join(rootDir, m.slug);
+  fs.mkdirSync(mDir, { recursive: true });
+  const mPath = `${m.slug}/`;
+  const mUrl = `${SITE_URL}/${mPath}`;
+  const mSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: `Digital Marketing Services — ${m.country}`,
+        description: m.description,
+        url: mUrl,
+        inLanguage: m.lang,
+        provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` },
+        areaServed: [
+          { "@type": "Country", name: m.country },
+          ...m.cities.map((c) => ({ "@type": "City", name: c }))
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: m.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: m.country, item: mUrl }
+        ]
+      }
+    ]
+  };
+
+  fs.writeFileSync(
+    path.join(mDir, "index.html"),
+    layout({
+      prefix: "../",
+      pagePath: mPath,
+      title: m.title,
+      description: m.description,
+      activeNav: "services",
+      lang: m.lang,
+      ogLocale: m.ogLocale,
+      defaultCurrency: m.currency,
+      geoRegion: m.geoRegion,
+      geoPlacename: m.country,
+      schemaJson: mSchema,
+      bodyHtml: `
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Home</a> <span aria-hidden="true">/</span> <span>${esc(m.country)}</span>
+          </nav>
+          <span class="eyebrow">REGIONAL MARKET // ${esc(m.country.toUpperCase())} &middot; ${esc(m.cities.join(" · "))}</span>
+          <h1 class="section-title" style="margin-top: 0.75rem;">${m.h1}</h1>
+          <p class="section-lead" style="margin-top: 1rem;">${esc(m.lead)}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
+            <a class="btn btn--primary-light" href="../contact.html">Get a Free Growth Strategy</a>
+            <a class="btn btn--outline-light" href="../services.html">Explore All 15 Services</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">MARKET FOCUS // ${esc(m.country.toUpperCase())}</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Built for businesses in ${esc(m.cities.slice(0, 3).join(", "))} &amp; nationwide.</h2>
+          <div class="pillar-grid">
+            ${m.challenges.map((ch) => `
+            <div class="pillar-card">
+              <h3>${esc(ch.h)}</h3>
+              <p style="margin-top: 0.5rem; color: var(--fg-muted);">${esc(ch.p)}</p>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div>
+              <span class="eyebrow">INDICATIVE PACKAGES (${esc(m.currency)} VIEW)</span>
+              <h2 class="section-title" style="margin-top: 0.5rem;">Core Growth Solutions.</h2>
+            </div>
+            <a class="btn btn--outline-light" href="../portfolio.html">View Case Studies</a>
+          </div>
+          <div class="services-grid">
+            ${SERVICES.slice(0, 6).map((s) => `
+            <article class="service-card">
+              <div class="service-card__media"><img src="../${s.thumbnail}" alt="${esc(s.title)} for ${esc(m.country)} businesses" width="800" height="500" loading="lazy"></div>
+              <div class="service-card__body">
+                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-usd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From $${s.startingPrice}*</span></div>
+                <h3 class="service-card__title">${esc(s.title)}</h3>
+                <p class="service-card__desc">${esc(s.shortDescription)}</p>
+                <div class="service-card__actions">
+                  <a class="btn btn--sm btn--primary-light" href="../services/${s.slug}.html">View Details</a>
+                  <a class="btn btn--sm btn--outline-light" href="../contact.html?service=${encodeURIComponent(s.title)}">Enquire</a>
+                </div>
+              </div>
+            </article>`).join("")}
+          </div>
+          <p class="metrics-footnote" data-pricing-footnote>
+            Prices are displayed in your selected currency for convenience. Final pricing depends on project scope, requirements and agreed deliverables. Advertising budgets, hosting, domains and third-party tools are billed separately.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">FREQUENTLY ASKED QUESTIONS // ${esc(m.country.toUpperCase())}</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Remote Collaboration &amp; Billing.</h2>
+          <div class="faq-list">
+            ${m.faqs.map((f, i) => `
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="mkt-faq-${i}">
+                <span>${esc(f.q)}</span><span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="mkt-faq-${i}" class="faq-panel" hidden>${esc(f.a)}</div>
+            </div>`).join("")}
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem;">
+            ${m.regionalLinks.map((rl) => `<a class="btn btn--sm btn--outline-light" href="${rl.href}">${esc(rl.label)}</a>`).join("")}
+          </div>
+        </div>
+      </section>
       `,
     })
   );
@@ -1710,6 +2103,7 @@ fs.writeFileSync(
 
 const allPages = [
   { path: "", changefreq: "weekly", priority: "1.0" },
+  ...MARKETS.map((m) => ({ path: `${m.slug}/`, changefreq: "weekly", priority: "0.95" })),
   ...SILO_HUBS.map((h) => ({ path: `${h.slug}/`, changefreq: "weekly", priority: "0.95" })),
   ...INDUSTRIES.map((i) => ({ path: `industries/${i.slug}/`, changefreq: "monthly", priority: "0.9" })),
   { path: "insights/", changefreq: "weekly", priority: "0.9" },

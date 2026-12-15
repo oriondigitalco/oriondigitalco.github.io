@@ -27,9 +27,35 @@ const files = [
   "insights/website-design-cost-nz.html",
   "insights/google-ads-vs-meta-ads-nz.html",
   "insights/digital-marketing-builders-trades-nz.html",
+  "insights/international-digital-marketing-guide.html",
+  "insights/b2b-lead-generation-uae-uk-usa.html",
+  "new-zealand/index.html",
+  "australia/index.html",
+  "united-kingdom/index.html",
+  "usa/index.html",
+  "uae/index.html",
+  "saudi-arabia/index.html",
+  "oman/index.html",
   ...fs.readdirSync(path.join(rootDir, "services")).map((f) => `services/${f}`),
   ...fs.readdirSync(path.join(rootDir, "portfolio")).map((f) => `portfolio/${f}`),
 ];
+
+const MARKET_EXPECTATIONS = {
+  "new-zealand/index.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "seo-services-new-zealand/index.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "local-seo-new-zealand/index.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "digital-marketing-small-business-nz/index.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "insights/seo-cost-new-zealand.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "insights/website-design-cost-nz.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "insights/google-ads-vs-meta-ads-nz.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "insights/digital-marketing-builders-trades-nz.html": { lang: "en-NZ", locale: "en_NZ", currency: "NZD" },
+  "australia/index.html": { lang: "en-AU", locale: "en_AU", currency: "AUD" },
+  "united-kingdom/index.html": { lang: "en-GB", locale: "en_GB", currency: "GBP" },
+  "usa/index.html": { lang: "en-US", locale: "en_US", currency: "USD" },
+  "uae/index.html": { lang: "en-AE", locale: "en_GB", currency: "AED" },
+  "saudi-arabia/index.html": { lang: "en-SA", locale: "en_GB", currency: "SAR" },
+  "oman/index.html": { lang: "en-OM", locale: "en_GB", currency: "OMR" },
+};
 
 const titles = new Map();
 const descs = new Map();
@@ -52,17 +78,15 @@ for (const f of files) {
   const twImg = html.match(/<meta\s+name="twitter:image"\s+content="([^"]*)"/i)?.[1] || "";
   const jsonLd = [...html.matchAll(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/gi)];
 
-  if (!/<html\s+lang="en-NZ">/i.test(html)) issues.push(`${f}: missing lang="en-NZ"`);
-  if (!/<meta\s+name="geo\.region"\s+content="NZ">/i.test(html)) issues.push(`${f}: missing geo.region NZ`);
-  if (!/<meta\s+property="og:locale"\s+content="en_NZ">/i.test(html)) issues.push(`${f}: missing og:locale en_NZ`);
+  const expected = MARKET_EXPECTATIONS[f] || { lang: "en", locale: "en_GB", currency: null };
+  if (!new RegExp(`<html\\s+lang="${expected.lang}">`, "i").test(html)) issues.push(`${f}: missing lang="${expected.lang}"`);
+  if (!new RegExp(`<meta\\s+property="og:locale"\\s+content="${expected.locale}">`, "i").test(html)) issues.push(`${f}: missing og:locale ${expected.locale}`);
+  if (!expected.currency && /<meta\s+name="geo\.region"\s+content="NZ">/i.test(html)) issues.push(`${f}: unexpected geo.region NZ on global page`);
+  if (!expected.currency && /hreflang="en-NZ"/i.test(html)) issues.push(`${f}: unexpected hreflang en-NZ on global page`);
+  if (expected.currency && !new RegExp(`data-default-currency="${expected.currency}"`, "i").test(html)) issues.push(`${f}: missing data-default-currency="${expected.currency}"`);
   if (!/G-R1SB0ET3B0/.test(html)) issues.push(`${f}: missing GA4 G-R1SB0ET3B0`);
   if (!/SXlWFpTgsWYyiMwQF1o4yowxIzICVfzBjNR3PacFa1w/.test(html)) issues.push(`${f}: missing GSC verification`);
   if (/href="\.{1,2}\/index\.html"/.test(html)) issues.push(`${f}: non-canonical internal link to index.html`);
-
-  if (isIndexable) {
-    if (!/<link\s+rel="alternate"\s+hreflang="en-NZ"/i.test(html)) issues.push(`${f}: missing hreflang en-NZ`);
-    if (!/<link\s+rel="alternate"\s+hreflang="x-default"/i.test(html)) issues.push(`${f}: missing hreflang x-default`);
-  }
 
   if (!title) issues.push(`${f}: missing <title>`);
   else {

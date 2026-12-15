@@ -1,23 +1,32 @@
 # ORION.DIGITAL
 
-> Independent creative and digital marketing studio serving New Zealand (Auckland, Wellington, Christchurch, Hamilton, Tauranga) and international B2B clients with SEO, Google & Meta Ads, social media marketing, brand identity, and high-performance web development.
+> Independent global creative and digital marketing studio serving businesses across the United Kingdom, United States, Australia, New Zealand, United Arab Emirates, Saudi Arabia, Oman, and worldwide with SEO, Google & Meta Ads, social media marketing, brand identity, and high-performance web development.
 
 ## Core Positioning
-ORION.DIGITAL delivers agency-grade strategy, creative production, and technical execution without bloated agency overheads. Clients retain 100% ownership of all ad accounts, domains, hosting, and design source files, with transparent NZD and USD pricing.
+ORION.DIGITAL delivers agency-grade strategy, creative production, and technical execution without bloated agency overheads. Clients retain 100% ownership of all ad accounts, domains, hosting, and design source files, with USD base pricing and 10-currency display support (USD, GBP, EUR, AUD, NZD, AED, SAR, OMR, INR, CAD).
+
+## Regional Market Pages
+- [United Kingdom](https://oriondigitalco.github.io/united-kingdom/)
+- [United States](https://oriondigitalco.github.io/usa/)
+- [Australia](https://oriondigitalco.github.io/australia/)
+- [New Zealand](https://oriondigitalco.github.io/new-zealand/)
+- [United Arab Emirates](https://oriondigitalco.github.io/uae/)
+- [Saudi Arabia](https://oriondigitalco.github.io/saudi-arabia/)
+- [Oman](https://oriondigitalco.github.io/oman/)
 
 ## Primary Service Hubs
 - [Full-Stack Digital Growth Hub](https://oriondigitalco.github.io/): Core studio overview, 15 modular service packages, interactive ROI calculator, SEO readiness scorecard, and consultation brief builder.
-- [SEO Services New Zealand](https://oriondigitalco.github.io/seo-services-new-zealand/): Technical SEO audits, local NZ Map Pack optimisation, schema engineering, and organic search growth.
 - [Google & Meta Ads Management](https://oriondigitalco.github.io/google-meta-ads-management/): Intent-driven Google Search campaigns, Meta prospecting/retargeting funnels, and ROAS scaling.
 - [Social Media Marketing Agency](https://oriondigitalco.github.io/social-media-marketing-agency/): Content calendars, short-form Reels/Shorts editing, carousels, and community growth.
 - [Web Development & Design](https://oriondigitalco.github.io/web-development-design/): Sub-second, mobile-first semantic HTML5 websites engineered for Core Web Vitals and conversions.
 - [Branding & Identity Design](https://oriondigitalco.github.io/branding-identity-design/): Minimalist logo systems, monograms, typography, and brand guidelines.
+- [SEO Services New Zealand (Regional)](https://oriondigitalco.github.io/seo-services-new-zealand/): Technical SEO audits, local NZ Map Pack optimisation, and organic search growth.
 
 ## Key Pages
 - [About ORION.DIGITAL](https://oriondigitalco.github.io/about.html): Studio philosophy, 5+ years experience, and 100% client ownership standards.
-- [All 15 Services & Pricing](https://oriondigitalco.github.io/services.html): Complete searchable catalogue with Basic, Standard, and Premium tiers in NZD (auto-converted to visitor currency).
+- [All 15 Services & Pricing](https://oriondigitalco.github.io/services.html): Complete searchable catalogue with Basic, Standard, and Premium tiers in USD (with 10-currency selector).
 - [Selected Work & Case Studies](https://oriondigitalco.github.io/portfolio.html): Client engagements including DataWithDeepankar (60 -> 7,000+ followers, 2.5M+ reach) and Workingment (18,000+ followers, 2M+ reach).
-- [Book a Free Consultation](https://oriondigitalco.github.io/contact.html): Project brief builder for New Zealand and international enquiries.
+- [Book a Free Consultation](https://oriondigitalco.github.io/contact.html): Project brief builder for international enquiries.
 
 ## Full Context
 - [Extended LLM Documentation](https://oriondigitalco.github.io/llms-full.txt): Complete service specifications, pricing tiers, comparison data, FAQs, and case study details.

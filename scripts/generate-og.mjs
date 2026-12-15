@@ -16,11 +16,11 @@ await page.setContent(`<!DOCTYPE html>
     <span style="font-size:22px;font-weight:700;letter-spacing:0.12em;">ORION.DIGITAL</span>
   </div>
   <div>
-    <div style="font-size:15px;letter-spacing:0.18em;color:#a1a1aa;text-transform:uppercase;margin-bottom:20px;">INDEPENDENT CREATIVE &amp; DIGITAL STUDIO &middot; NEW ZEALAND</div>
-    <div style="font-size:64px;font-weight:700;line-height:1.04;letter-spacing:-0.03em;">WE BUILD BRANDS.<br>WE CREATE IMPACT.</div>
+    <div style="font-size:15px;letter-spacing:0.18em;color:#a1a1aa;text-transform:uppercase;margin-bottom:20px;">GLOBAL CREATIVE &amp; DIGITAL STUDIO</div>
+    <div style="font-size:56px;font-weight:700;line-height:1.06;letter-spacing:-0.03em;">DIGITAL SOLUTIONS.<br>REAL GROWTH.<br>WITHOUT BORDERS.</div>
   </div>
   <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid #27272a;padding-top:24px;font-size:18px;color:#d4d4d8;">
-    <span>SEO &middot; Social Media &middot; Paid Ads &middot; Branding &amp; Web Design NZ</span>
+    <span>SEO &middot; Social Media &middot; Paid Ads &middot; Branding &amp; Web Design</span>
     <span style="color:#fff;font-weight:600;">oriondigitalco.github.io</span>
   </div>
 </body>
