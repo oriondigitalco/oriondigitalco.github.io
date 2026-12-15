@@ -21,7 +21,7 @@
     },
     social: {
       instagram: "https://www.instagram.com/oriondigital.co/",
-      fiverr: "https://www.fiverr.com/saqlainfarouk01",
+      fiverr: "",
       linkedin: "",
       github: "",
     },

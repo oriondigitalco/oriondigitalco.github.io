@@ -36,7 +36,6 @@
     var containers = document.querySelectorAll("[data-social-links]");
     var social = cfg.social || {};
     var entries = [
-      { key: "fiverr", label: "Fiverr" },
       { key: "linkedin", label: "LinkedIn" },
       { key: "instagram", label: "@oriondigital.co", icon: "instagram", ariaLabel: "ORION.DIGITAL on Instagram (@oriondigital.co)" },
       { key: "github", label: "GitHub" },
