@@ -9,6 +9,7 @@
 
   var STORAGE_KEY = "orion_selected_currency_v1";
   var RATES_CACHE_KEY = "orion_usd_rates_v1";
+  var GEO_CACHE_KEY = "orion_geo_currency_v1";
 
   var CURRENCIES = {
     USD: { code: "USD", symbol: "$", name: "United States Dollar", decimals: 0 },
@@ -61,14 +62,44 @@
     } catch (e) {}
   }
 
+  function ensureCurrencyEntry(code, symbolOverride, nameOverride) {
+    var upper = (code || "").toUpperCase();
+    if (!/^[A-Z]{3}$/.test(upper)) return null;
+    if (CURRENCIES[upper]) return CURRENCIES[upper];
+    var sym = symbolOverride || "";
+    if (!sym) {
+      try {
+        var parts = new Intl.NumberFormat("en", { style: "currency", currency: upper }).formatToParts(1);
+        var curPart = parts.find(function (p) { return p.type === "currency"; });
+        sym = curPart ? curPart.value : upper + " ";
+      } catch (e) {
+        sym = upper + " ";
+      }
+    }
+    if (/^[A-Za-z]{2,}$/.test(sym)) sym = sym + " ";
+    CURRENCIES[upper] = {
+      code: upper,
+      symbol: sym,
+      name: nameOverride || upper,
+      decimals: 0,
+    };
+    return CURRENCIES[upper];
+  }
+
   function getInitialCurrencyCode() {
     var saved = getSavedCurrency();
     if (saved) return saved;
     var pageDefault =
       document.body && document.body.getAttribute("data-default-currency");
-    if (pageDefault && CURRENCIES[pageDefault.toUpperCase()]) {
+    if (pageDefault && ensureCurrencyEntry(pageDefault)) {
       return pageDefault.toUpperCase();
     }
+    try {
+      var geoCached = window.sessionStorage.getItem(GEO_CACHE_KEY);
+      if (geoCached && ensureCurrencyEntry(geoCached)) {
+        return geoCached.toUpperCase();
+      }
+    } catch (e) {}
     return "USD";
   }
 
@@ -97,7 +128,7 @@
 
   function setCurrency(code, persist) {
     var upper = (code || "USD").toUpperCase();
-    var meta = CURRENCIES[upper] || CURRENCIES.USD;
+    var meta = ensureCurrencyEntry(upper) || CURRENCIES.USD;
     var rate =
       (liveRates && liveRates[meta.code]) ||
       FALLBACK_RATES_FROM_USD[meta.code] ||
@@ -109,7 +140,15 @@
     state.rate = Number(rate) || 1;
     state.ready = true;
 
-    if (persist) saveCurrency(meta.code);
+    if (persist) {
+      saveCurrency(meta.code);
+      if (typeof global.gtag === "function") {
+        try {
+          global.gtag("event", "currency_selected", { currency: meta.code });
+        } catch (e) {}
+      }
+    }
+    bindSelectors();
     applyToDom();
   }
 
@@ -164,14 +203,15 @@
 
   function bindSelectors() {
     document.querySelectorAll("[data-currency-selector]").forEach(function (sel) {
-      if (sel.options.length === 0) {
-        Object.keys(CURRENCIES).forEach(function (code) {
+      var existing = Array.from(sel.options).map(function (o) { return o.value; });
+      Object.keys(CURRENCIES).forEach(function (code) {
+        if (existing.indexOf(code) === -1) {
           var opt = document.createElement("option");
           opt.value = code;
           opt.textContent = code + " (" + CURRENCIES[code].symbol.trim() + ")";
           sel.appendChild(opt);
-        });
-      }
+        }
+      });
       sel.value = state.code;
       if (!sel.getAttribute("data-currency-bound")) {
         sel.setAttribute("data-currency-bound", "1");
@@ -180,6 +220,53 @@
         });
       }
     });
+  }
+
+  function applyGeoCurrency(code, name) {
+    if (getSavedCurrency()) return;
+    if (document.body && document.body.getAttribute("data-default-currency")) return;
+    var entry = ensureCurrencyEntry(code, null, name);
+    if (!entry) return;
+    try {
+      window.sessionStorage.setItem(GEO_CACHE_KEY, entry.code);
+    } catch (e) {}
+    if (state.code !== entry.code) {
+      setCurrency(entry.code, false);
+    }
+  }
+
+  function detectVisitorCurrency() {
+    if (getSavedCurrency()) return;
+    if (document.body && document.body.getAttribute("data-default-currency")) return;
+    try {
+      if (window.sessionStorage.getItem(GEO_CACHE_KEY)) return;
+    } catch (e) {}
+
+    fetch("https://ipapi.co/json/")
+      .then(function (r) {
+        if (!r.ok) throw new Error("ipapi");
+        return r.json();
+      })
+      .then(function (d) {
+        if (d && d.currency) {
+          applyGeoCurrency(d.currency, d.currency_name);
+        } else {
+          throw new Error("no-currency");
+        }
+      })
+      .catch(function () {
+        fetch("https://ipwho.is/")
+          .then(function (r) {
+            if (!r.ok) throw new Error("ipwhois");
+            return r.json();
+          })
+          .then(function (d) {
+            if (d && d.success !== false && d.currency && d.currency.code) {
+              applyGeoCurrency(d.currency.code, d.currency.name);
+            }
+          })
+          .catch(function () {});
+      });
   }
 
   function fetchRates() {
@@ -218,6 +305,7 @@
     setCurrency(initialCode, false);
     bindSelectors();
     fetchRates();
+    detectVisitorCurrency();
   }
 
   global.ORION_CURRENCY = {
