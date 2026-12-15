@@ -761,7 +761,6 @@ for (const s of SERVICES) {
             <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
               <a class="btn btn--primary-light" href="../contact.html?service=${encodeURIComponent(s.title)}">Book a Free Consultation</a>
               <a class="btn btn--outline-light" href="#packages">Compare Packages</a>
-              <a class="btn btn--outline-light" data-service-fiverr="${esc(s.slug)}" href="#" target="_blank" rel="noopener noreferrer" hidden>Order on Fiverr</a>
             </div>
           </div>
           <div>

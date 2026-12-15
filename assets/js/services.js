@@ -135,17 +135,6 @@
         actions.appendChild(pkgBtn);
         actions.appendChild(enquireLink);
 
-        var fiverrUrl = typeof fiverrGigs[s.slug] === "string" ? fiverrGigs[s.slug].trim() : "";
-        if (fiverrUrl) {
-          var fiverrLink = document.createElement("a");
-          fiverrLink.className = "btn btn--sm btn--outline-light btn--full";
-          fiverrLink.href = fiverrUrl;
-          fiverrLink.target = "_blank";
-          fiverrLink.rel = "noopener noreferrer";
-          fiverrLink.textContent = "Order via Fiverr";
-          actions.appendChild(fiverrLink);
-        }
-
         body.appendChild(meta);
         body.appendChild(title);
         body.appendChild(desc);
@@ -187,18 +176,6 @@
           });
         });
       });
-    }
-
-    var fiverrBtn = document.querySelector("[data-service-fiverr]");
-    if (fiverrBtn) {
-      var slug = fiverrBtn.getAttribute("data-service-fiverr");
-      var url = cfg.fiverrGigs && cfg.fiverrGigs[slug] ? cfg.fiverrGigs[slug].trim() : "";
-      if (url) {
-        fiverrBtn.href = url;
-        fiverrBtn.hidden = false;
-      } else {
-        fiverrBtn.hidden = true;
-      }
     }
   }
 
