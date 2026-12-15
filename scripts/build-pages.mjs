@@ -247,6 +247,7 @@ fs.writeFileSync(
             "url": `${SITE_URL}/`,
             "logo": OG_IMAGE,
             "sameAs": ["https://www.instagram.com/oriondigital.co/", "https://github.com/oriondigitalco"],
+            "email": "connectwithoriondigital@gmail.com",
             "areaServed": [
               { "@type": "Country", "name": "United Kingdom" },
               { "@type": "Country", "name": "United States" },

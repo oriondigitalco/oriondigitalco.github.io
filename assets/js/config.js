@@ -16,7 +16,7 @@
     logoPath: "assets/images/logo/orion-logo.jpg",
     logoAlt: "ORION.DIGITAL Original OD Monogram Logo",
     contact: {
-      businessEmail: "",
+      businessEmail: "connectwithoriondigital@gmail.com",
       whatsappNumber: "",
     },
     social: {

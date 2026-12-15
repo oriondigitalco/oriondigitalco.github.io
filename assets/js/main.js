@@ -35,12 +35,14 @@
   function initSocialLinks() {
     var containers = document.querySelectorAll("[data-social-links]");
     var social = cfg.social || {};
+    var contact = cfg.contact || {};
     var entries = [
-      { key: "linkedin", label: "LinkedIn" },
-      { key: "instagram", label: "@oriondigital.co", icon: "instagram", ariaLabel: "ORION.DIGITAL on Instagram (@oriondigital.co)" },
-      { key: "github", label: "GitHub" },
+      { key: "email", label: (contact.businessEmail || "").trim(), href: contact.businessEmail ? "mailto:" + contact.businessEmail.trim() : "", icon: "mail", isMail: true, ariaLabel: "Email ORION.DIGITAL (" + (contact.businessEmail || "").trim() + ")" },
+      { key: "linkedin", label: "LinkedIn", href: social.linkedin || "" },
+      { key: "instagram", label: "@oriondigital.co", href: social.instagram || "", icon: "instagram", ariaLabel: "ORION.DIGITAL on Instagram (@oriondigital.co)" },
+      { key: "github", label: "GitHub", href: social.github || "" },
     ].filter(function (item) {
-      return typeof social[item.key] === "string" && social[item.key].trim().length > 0;
+      return typeof item.href === "string" && item.href.trim().length > 0;
     });
 
     containers.forEach(function (container) {
@@ -52,12 +54,35 @@
       container.hidden = false;
       entries.forEach(function (item) {
         var a = document.createElement("a");
-        a.href = social[item.key].trim();
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
+        a.href = item.href.trim();
+        if (!item.isMail) {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
         a.className = "footer-social-link";
         if (item.ariaLabel) a.setAttribute("aria-label", item.ariaLabel);
-        if (item.icon === "instagram") {
+        if (item.icon === "mail") {
+          var mailNS = "http://www.w3.org/2000/svg";
+          var mSvg = document.createElementNS(mailNS, "svg");
+          mSvg.setAttribute("width", "16");
+          mSvg.setAttribute("height", "16");
+          mSvg.setAttribute("viewBox", "0 0 24 24");
+          mSvg.setAttribute("fill", "none");
+          mSvg.setAttribute("stroke", "currentColor");
+          mSvg.setAttribute("stroke-width", "1.75");
+          mSvg.setAttribute("aria-hidden", "true");
+          var mRect = document.createElementNS(mailNS, "rect");
+          mRect.setAttribute("x", "2");
+          mRect.setAttribute("y", "4");
+          mRect.setAttribute("width", "20");
+          mRect.setAttribute("height", "16");
+          mRect.setAttribute("rx", "2");
+          var mPath = document.createElementNS(mailNS, "path");
+          mPath.setAttribute("d", "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7");
+          mSvg.appendChild(mRect);
+          mSvg.appendChild(mPath);
+          a.appendChild(mSvg);
+        } else if (item.icon === "instagram") {
           var svgNS = "http://www.w3.org/2000/svg";
           var svg = document.createElementNS(svgNS, "svg");
           svg.setAttribute("width", "16");
