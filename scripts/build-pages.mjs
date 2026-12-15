@@ -309,7 +309,34 @@ fs.writeFileSync(
           </div>
           <div class="pillar-card">
             <h3>Modular Packages</h3>
-            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers with transparent USD base pricing and multi-currency display.</p>
+            <p style="color: var(--fg-muted);">Basic, Standard, and Premium tiers with transparent USD base pricing and automatic local currency conversion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container editorial-split">
+        <div>
+          <span class="eyebrow">FOUNDER &amp; EDITORIAL STANDARDS (E-E-A-T)</span>
+          <h2 class="section-title" style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Led by Strategy, Built Without Agency Bloat.</h2>
+          <p style="margin-bottom: 1rem; color: var(--fg-muted);">
+            Founded and led by <strong>Saqlain</strong> (Founder &amp; Digital Strategist), ORION.DIGITAL brings over five years of hands-on execution across organic social growth, technical SEO, paid search, and brand design.
+          </p>
+          <p style="color: var(--fg-muted);">
+            Every strategy, case study, and cost guide published on ORION.DIGITAL follows strict editorial standards: verified portfolio metrics only, zero fabricated testimonials, and written scope confirmation prior to kickoff.
+          </p>
+        </div>
+        <div class="pillar-grid">
+          <div class="pillar-card">
+            <h3>Proven Case Studies</h3>
+            <p style="color: var(--fg-muted); margin-bottom: 0.75rem;">Scaled DataWithDeepankar (60 &rarr; 7,000+ followers, 2.5M+ reach) and Workingment (18,000+ followers, 2M+ reach).</p>
+            <a class="btn btn--sm btn--outline-light" href="./portfolio.html">Explore Case Studies</a>
+          </div>
+          <div class="pillar-card">
+            <h3>International Delivery</h3>
+            <p style="color: var(--fg-muted); margin-bottom: 0.75rem;">Serving clients remotely across the <a href="./united-kingdom/">UK</a>, <a href="./usa/">USA</a>, <a href="./australia/">Australia</a>, <a href="./new-zealand/">New Zealand</a>, <a href="./uae/">UAE</a>, <a href="./saudi-arabia/">Saudi Arabia</a>, and <a href="./oman/">Oman</a>.</p>
+            <a class="btn btn--sm btn--primary-light" href="./contact.html">Book Free Consultation</a>
           </div>
         </div>
       </div>
@@ -937,6 +964,46 @@ for (const s of SERVICES) {
           </div>
         </div>
       </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">GLOBAL DELIVERY &amp; INSIGHTS</span>
+          <h2 style="font-size: 1.5rem; margin: 0.5rem 0 1rem;">Remote execution across primary markets.</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+            <a class="btn btn--sm btn--outline-light" href="../united-kingdom/">United Kingdom</a>
+            <a class="btn btn--sm btn--outline-light" href="../usa/">United States</a>
+            <a class="btn btn--sm btn--outline-light" href="../australia/">Australia</a>
+            <a class="btn btn--sm btn--outline-light" href="../new-zealand/">New Zealand</a>
+            <a class="btn btn--sm btn--outline-light" href="../uae/">UAE</a>
+            <a class="btn btn--sm btn--outline-light" href="../saudi-arabia/">Saudi Arabia</a>
+            <a class="btn btn--sm btn--outline-light" href="../oman/">Oman</a>
+            <a class="btn btn--sm btn--outline-light" href="../insights/">Marketing Insights</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div>
+            <span class="eyebrow">EXECUTION METHODOLOGY</span>
+            <h2 style="font-size: 1.65rem; margin: 0.5rem 0 1rem;">How we turn industry demand into pipeline.</h2>
+            <p style="color: var(--fg-muted); margin-bottom: 1rem;">
+              We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
+            </p>
+            <p style="color: var(--fg-muted);">
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3>Start With a Tailored Growth Strategy</h3>
+            <p style="color: var(--fg-muted); margin: 0.5rem 0 1.25rem;">Share your target city or country, current website, and monthly goals to receive a structured scope and package recommendation.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a class="btn btn--sm btn--primary-light" href="../../contact.html">Book Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="../../services.html">Compare All 15 Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
       `,
     })
   );
@@ -1033,9 +1100,35 @@ for (const p of PORTFOLIO) {
                 <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Looking for similar results for your business? Explore our full service catalogue or book a free consultation.</p>
                 <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
                   <a class="btn btn--sm btn--primary-light" href="../contact.html">Book Free Consultation</a>
-                  <a class="btn btn--sm btn--outline-light" href="../services.html">Explore Services</a>
+                  <a class="btn btn--sm btn--outline-light" href="../services/social-media-management.html">Social Media Management</a>
+                  <a class="btn btn--sm btn--outline-light" href="../services/content-marketing.html">Content Marketing</a>
+                  <a class="btn btn--sm btn--outline-light" href="../services/reels-short-video-editing.html">Reels Editing</a>
+                  <a class="btn btn--sm btn--outline-light" href="../services.html">All Services</a>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div>
+            <span class="eyebrow">EXECUTION METHODOLOGY</span>
+            <h2 style="font-size: 1.65rem; margin: 0.5rem 0 1rem;">How we turn industry demand into pipeline.</h2>
+            <p style="color: var(--fg-muted); margin-bottom: 1rem;">
+              We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
+            </p>
+            <p style="color: var(--fg-muted);">
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3>Start With a Tailored Growth Strategy</h3>
+            <p style="color: var(--fg-muted); margin: 0.5rem 0 1.25rem;">Share your target city or country, current website, and monthly goals to receive a structured scope and package recommendation.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a class="btn btn--sm btn--primary-light" href="../../contact.html">Book Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="../../services.html">Compare All 15 Services</a>
             </div>
           </div>
         </div>
@@ -1360,6 +1453,29 @@ for (const hub of SILO_HUBS) {
           </div>
         </div>
       </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div>
+            <span class="eyebrow">EXECUTION METHODOLOGY</span>
+            <h2 style="font-size: 1.65rem; margin: 0.5rem 0 1rem;">How we turn industry demand into pipeline.</h2>
+            <p style="color: var(--fg-muted); margin-bottom: 1rem;">
+              We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
+            </p>
+            <p style="color: var(--fg-muted);">
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3>Start With a Tailored Growth Strategy</h3>
+            <p style="color: var(--fg-muted); margin: 0.5rem 0 1.25rem;">Share your target city or country, current website, and monthly goals to receive a structured scope and package recommendation.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a class="btn btn--sm btn--primary-light" href="../../contact.html">Book Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="../../services.html">Compare All 15 Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
       `,
     })
   );
@@ -1442,6 +1558,63 @@ const INDUSTRIES = [
       { slug: "website-design-development", reason: "Fast mobile-first site built for direct bookings and enquiries." }
     ],
     guideLink: { href: "../../insights/international-digital-marketing-guide.html", label: "Read: International Growth & Local Visibility Playbook" }
+  },
+  {
+    slug: "cleaning-services-marketing",
+    eyebrow: "INDUSTRY 05 // CLEANING & FACILITY SERVICES",
+    title: "Cleaning Company Digital Marketing | ORION.DIGITAL",
+    h1: "Consistent Residential &amp; Commercial Leads for Cleaning Businesses.",
+    description: "Capture high-intent local cleaning enquiries with Google Business Profile SEO, Google Search Ads, and fast booking-focused websites.",
+    lead: "Commercial facility managers and homeowners search locally when hiring recurring office, end-of-lease, and residential cleaners. We structure your search and Maps presence to convert nearby searches into recurring contracts.",
+    problems: [
+      "Competing strictly on price inside crowded local classifieds and lead-reseller platforms.",
+      "Weak local Google Maps visibility across target commercial and residential suburbs.",
+      "Slow or cluttered websites lacking instant quote request forms and service checklists."
+    ],
+    recommended: [
+      { slug: "google-business-profile-optimization", reason: "Rank in local map packs for commercial and domestic cleaning queries." },
+      { slug: "google-ads-management", reason: "Target urgent end-of-lease, office, and deep-clean searches with negative keyword filtering." },
+      { slug: "website-design-development", reason: "Clean service breakdown pages with fast mobile quote forms." }
+    ],
+    guideLink: { href: "../../insights/local-seo-checklist-small-business.html", label: "Read: Local SEO Checklist for Small Businesses" }
+  },
+  {
+    slug: "furniture-interiors-marketing",
+    eyebrow: "INDUSTRY 06 // FURNITURE, JOINERY & INTERIORS",
+    title: "Marketing for Furniture & Joinery Brands | ORION.DIGITAL",
+    h1: "Showroom Traffic, Custom Enquiries &amp; Online Sales for Furniture Brands.",
+    description: "Editorial social creatives, product SEO, Meta Ads, and custom websites for bespoke furniture makers, joinery workshops & homeware brands.",
+    lead: "High-consideration furniture and bespoke joinery buyers research craftsmanship online weeks before visiting a showroom or requesting a quote. Visual authority and search visibility turn browsers into qualified orders.",
+    problems: [
+      "Low-contrast smartphone photos failing to communicate timber quality, joinery, and craftsmanship.",
+      "Missing category SEO metadata for high-intent terms like custom dining tables, cabinetry, or commercial fitouts.",
+      "No retargeting funnel to bring showroom researchers back to complete enquiries."
+    ],
+    recommended: [
+      { slug: "meta-ads-management", reason: "Visual prospecting and showroom/catalogue retargeting across Instagram and Facebook." },
+      { slug: "graphic-design", reason: "Editorial lookbook carousels, dimension cards, and campaign creatives." },
+      { slug: "seo-optimization", reason: "Structure collection and service pages for high-intent buyer searches." }
+    ],
+    guideLink: { href: "../../insights/seo-vs-google-ads-small-business.html", label: "Read: SEO vs Google Ads for Small Businesses" }
+  },
+  {
+    slug: "education-coaching-marketing",
+    eyebrow: "INDUSTRY 07 // EDUCATION, EDTECH & COACHING",
+    title: "Digital Marketing for Education & EdTech | ORION.DIGITAL",
+    h1: "Audience Growth &amp; Student Enrolments for Education Brands.",
+    description: "Proven social media management, educational Reels, SEO, and content systems for educators, academies, and career platforms.",
+    lead: "Backed by verified portfolio growth—including scaling DataWithDeepankar from 60 to 7,000+ followers (2.5M+ reach) and managing Workingment's 18,000+ community (2M+ reach)—we build trust-led content engines for educators.",
+    problems: [
+      "Posting educational tips inconsistently without a structured hook, carousel, or short-form Reels format.",
+      "High ad spend with low student/course conversion because organic trust hasn't been built first.",
+      "Disconnected website landing pages that fail to turn viewers into enrolled leads."
+    ],
+    recommended: [
+      { slug: "social-media-management", reason: "Consistent weekly calendars, carousels, and community engagement." },
+      { slug: "reels-short-video-editing", reason: "Crisp 9:16 educational Reels with synced captions and visual callouts." },
+      { slug: "content-marketing", reason: "Topic-cluster articles and multi-platform distribution systems." }
+    ],
+    guideLink: { href: "../../portfolio/datawithdeepankar.html", label: "View Case Study: DataWithDeepankar (2.5M+ Reach)" }
   }
 ];
 
@@ -1531,6 +1704,29 @@ for (const ind of INDUSTRIES) {
               </div>
             </article>`;
             }).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div>
+            <span class="eyebrow">EXECUTION METHODOLOGY</span>
+            <h2 style="font-size: 1.65rem; margin: 0.5rem 0 1rem;">How we turn industry demand into pipeline.</h2>
+            <p style="color: var(--fg-muted); margin-bottom: 1rem;">
+              We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
+            </p>
+            <p style="color: var(--fg-muted);">
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3>Start With a Tailored Growth Strategy</h3>
+            <p style="color: var(--fg-muted); margin: 0.5rem 0 1.25rem;">Share your target city or country, current website, and monthly goals to receive a structured scope and package recommendation.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a class="btn btn--sm btn--primary-light" href="../../contact.html">Book Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="../../services.html">Compare All 15 Services</a>
+            </div>
           </div>
         </div>
       </section>
@@ -1637,6 +1833,74 @@ const INSIGHTS = [
       { h2: "High-Intent Search for Urgent Service & Property Demand", p: "In competitive hubs like London, Dubai, and New York, CPCs are steep. Disciplined negative keyword hygiene, tight ad group themes, and fast single-focus landing pages prevent wasted spend." },
       { h2: "Short-Form Video & Retargeting for Longer Sales Cycles", p: "For off-plan developments, B2B consulting, and high-ticket retainers, pairing 9:16 vertical video walkthroughs on Meta with retargeting keeps your brand top-of-mind across 14-to-45 day decision windows." },
       { h2: "Own Your Pixel and Ad Account Data", p: "Always run campaigns through your own Google Ads and Meta Business Manager accounts so historical conversion data stays an asset your business owns." }
+    ]
+  },
+  {
+    slug: "social-media-management-cost-uk",
+    lang: "en",
+    title: "How Much Does Social Media Management Cost in the UK?",
+    metaTitle: "Social Media Management Cost in the UK | ORION.DIGITAL",
+    description: "Compare UK social media management retainers (£250–£3,000+/month) vs lean modular packages—what drives pricing, Reels costs & deliverables.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "Social Media Management",
+    ctaHref: "../united-kingdom/",
+    ctaLabel: "Explore UK Marketing Services",
+    sections: [
+      { h2: "Typical UK Social Media Retainer Ranges (GBP)", p: "Across the United Kingdom, entry-level social media support for 1–2 platforms typically starts around £250–£500 per month, mid-tier multi-platform management with custom graphics and light Reels ranges from £500–£1,500 per month, and full-service creative + daily community management ranges from £1,500–£3,000+ per month." },
+      { h2: "What Drives Agency Retainers Higher", p: "Short-form vertical video (Reels, TikToks, Shorts), the number of managed channels, daily DM/comment management, and city-centre London agency overheads account for the biggest cost differences. Paid Meta ad spend is always billed separately from management fees." },
+      { h2: "Modular Remote Delivery Without Long Lock-Ins", p: "ORION.DIGITAL structures social media management, Reels editing, and graphic design into clear Basic, Standard, and Premium tiers converted cleanly into GBP (£) for UK clients—with 100% ownership of all creative assets." }
+    ]
+  },
+  {
+    slug: "digital-marketing-cost-australia",
+    lang: "en",
+    title: "Digital Marketing Costs for Australian Small Businesses",
+    metaTitle: "Digital Marketing Cost in Australia (AUD) | ORION.DIGITAL",
+    description: "Understand Australian digital marketing agency pricing in AUD (A$1,000–A$6,000+/mo) across SEO, Google Ads & Meta Ads for SMEs.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "SEO Optimisation",
+    ctaHref: "../australia/",
+    ctaLabel: "Explore Australian Services",
+    sections: [
+      { h2: "Australian Digital Marketing Retainer Benchmarks (AUD)", p: "In competitive Australian metro markets like Sydney, Melbourne, and Brisbane, single-channel SME packages typically start around A$1,000–A$1,500 per month, while multi-channel growth retainers covering SEO, Google Ads, Meta Ads, and creative production commonly range from A$3,000 to A$6,000+ per month." },
+      { h2: "Separating Management Fees From Media Budgets", p: "Transparent partners separate management fees from your Google and Meta ad spend. Your media budget should flow directly from your own billing profile so you retain full pixel history and ad-account control." },
+      { h2: "Lean Remote Alternatives for Growing Brands", p: "By pairing modular technical SEO, negative-keyword Search hygiene, and crisp creative production without physical office overheads, growing Australian brands can launch faster and scale channels based on real conversion data." }
+    ]
+  },
+  {
+    slug: "seo-vs-google-ads-small-business",
+    lang: "en",
+    title: "SEO vs Google Ads for Small Businesses: Which Comes First?",
+    metaTitle: "SEO vs Google Ads for Small Businesses | ORION.DIGITAL",
+    description: "Compare SEO and Google Search Ads for small business lead generation—speed to pipeline, CPC economics, compounding ROI & when to combine both.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "Google Ads Management",
+    ctaHref: "../services/seo-optimization.html",
+    ctaLabel: "Compare SEO & Ads Packages",
+    sections: [
+      { h2: "When Google Ads Delivers Faster Enquiries", p: "If your business needs immediate enquiries this month—for example, emergency trades, local services, or a new product launch—Google Search Ads puts your offer in front of active buyers within days, provided negative keywords and landing pages are structured tightly." },
+      { h2: "Why SEO Builds Compounding Lower-Cost Pipeline", p: "Unlike paid clicks that stop the moment you pause ad spend, technical SEO, structured service pages, and Google Business Profile authority continue generating non-branded organic traffic month after month." },
+      { h2: "The Practical Small-Business Split", p: "Start with a clean, fast website and Google Business Profile foundation, use Google Search Ads for immediate high-intent demand where unit economics work, and build out topical SEO pages so organic leads steadily reduce reliance on paid CPCs." }
+    ]
+  },
+  {
+    slug: "local-seo-checklist-small-business",
+    lang: "en",
+    title: "Local SEO Checklist for Small Businesses",
+    metaTitle: "Local SEO Checklist for Small Businesses | ORION.DIGITAL",
+    description: "A practical local SEO checklist covering Google Business Profile categories, suburb pages, mobile speed, schema & conversion CTAs.",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    ctaService: "Google Business Profile Optimisation",
+    ctaHref: "../services/google-business-profile-optimization.html",
+    ctaLabel: "Explore Local SEO Services",
+    sections: [
+      { h2: "1. Google Business Profile Hygiene", p: "Select the most accurate primary category, add secondary categories matching real services, define genuine service areas without creating fake addresses, and keep hours, phone numbers, and website URLs consistent." },
+      { h2: "2. Dedicated Service + Location Clarity", p: "Ensure your website clearly states what you do, which cities or suburbs you serve, and how visitors can request a quote on mobile in under two taps." },
+      { h2: "3. Clean Technical Foundations", p: "Verify HTTPS, fast mobile LCP, descriptive image alt text, valid Breadcrumb and Service structured data, and a clean XML sitemap submitted to Google Search Console." }
     ]
   }
 ];
@@ -1786,7 +2050,8 @@ const MARKETS = [
     regionalLinks: [
       { href: "../seo-services-new-zealand/", label: "SEO Services New Zealand" },
       { href: "../local-seo-new-zealand/", label: "Local SEO New Zealand" },
-      { href: "../digital-marketing-small-business-nz/", label: "Small Business Marketing NZ" },
+      { href: "../industries/builders-trades-nz/", label: "Builders & Trades" },
+      { href: "../industries/cleaning-services-marketing/", label: "Cleaning Services" },
       { href: "../insights/seo-cost-new-zealand.html", label: "NZ SEO Cost Guide" }
     ],
     faqs: [
@@ -1814,7 +2079,8 @@ const MARKETS = [
     regionalLinks: [
       { href: "../services/seo-optimization.html", label: "Technical & On-Page SEO" },
       { href: "../google-meta-ads-management/", label: "Google & Meta Ads" },
-      { href: "../web-development-design/", label: "Web Design & Development" }
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Joinery" },
+      { href: "../insights/digital-marketing-cost-australia.html", label: "Australian Marketing Costs" }
     ],
     faqs: [
       { q: "How does ORION.DIGITAL collaborate with Australian businesses?", a: "We work remotely with teams in Sydney, Melbourne, Brisbane, and Perth using structured briefs, milestone check-ins, and direct Email or WhatsApp communication." },
@@ -1841,7 +2107,8 @@ const MARKETS = [
     regionalLinks: [
       { href: "../branding-identity-design/", label: "Branding & Visual Identity" },
       { href: "../services/seo-optimization.html", label: "Search Engine Optimisation" },
-      { href: "../insights/b2b-lead-generation-uae-uk-usa.html", label: "UK & International Lead Gen Guide" }
+      { href: "../industries/education-coaching-marketing/", label: "Education & Coaching" },
+      { href: "../insights/social-media-management-cost-uk.html", label: "UK Social Media Cost Guide" }
     ],
     faqs: [
       { q: "Do you write copy and metadata in British English?", a: "Yes. Our global and UK editorial copy follows British English conventions across websites, SEO metadata, and social campaigns." },
@@ -2085,6 +2352,29 @@ for (const m of MARKETS) {
           </div>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem;">
             ${m.regionalLinks.map((rl) => `<a class="btn btn--sm btn--outline-light" href="${rl.href}">${esc(rl.label)}</a>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container editorial-split">
+          <div>
+            <span class="eyebrow">EXECUTION METHODOLOGY</span>
+            <h2 style="font-size: 1.65rem; margin: 0.5rem 0 1rem;">How we turn industry demand into pipeline.</h2>
+            <p style="color: var(--fg-muted); margin-bottom: 1rem;">
+              We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
+            </p>
+            <p style="color: var(--fg-muted);">
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+            </p>
+          </div>
+          <div class="pillar-card">
+            <h3>Start With a Tailored Growth Strategy</h3>
+            <p style="color: var(--fg-muted); margin: 0.5rem 0 1.25rem;">Share your target city or country, current website, and monthly goals to receive a structured scope and package recommendation.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+              <a class="btn btn--sm btn--primary-light" href="../../contact.html">Book Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="../../services.html">Compare All 15 Services</a>
+            </div>
           </div>
         </div>
       </section>

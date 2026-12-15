@@ -1,0 +1,53 @@
+Prospect Name,Website URL,Country,Relevance,Opportunity Type,Submission or Contact Process,Quality Assessment,Outreach Priority,Verified Cost
+Clutch,https://clutch.co/,Global / US / UK / AU,High (B2B agency directory),Agency Profile,Register vendor profile & verify business email,High Authority,P1,Free (basic listing)
+GoodFirms,https://www.goodfirms.co/,Global / US / UK / AU,High (Digital marketing directory),Agency Profile,Submit agency profile with portfolio case studies,High Authority,P1,Free
+Sortlist,https://www.sortlist.com/,Global / UK / UAE,High (Agency matching),Agency Profile,Create studio profile & select target regions,High Authority,P1,Free profile / optional leads
+DesignRush,https://www.designrush.com/,Global / US / UK,High (Creative & web agencies),Agency Directory,Submit agency listing via editorial form,High Authority,P1,Free
+Agency Spotter,https://www.agencyspotter.com/,Global / US,High (Creative & marketing),Agency Directory,Claim studio profile & add case studies,High Authority,P1,Free
+Behance,https://www.behance.net/,Global,High (Visual & branding showcase),Portfolio Profile,Publish branding/design case studies linking studio URL,High Authority,P1,Free
+Dribbble,https://dribbble.com/,Global,High (Web & UI showcase),Portfolio Profile,Publish monochrome UI & logo shots linking site,High Authority,P1,Free
+GitHub Organization,https://github.com/oriondigitalco,Global,High (Verified org & open-source),Technical Authority,Maintain org README + open-source web/SEO tools,High Authority,P1,Free
+Dev.to,https://dev.to/,Global,High (Web perf & technical SEO),Technical Article,Publish semantic HTML5 / Core Web Vitals breakdowns,High Authority,P1,Free
+Hashnode,https://hashnode.com/,Global,High (Developer & web engineering),Technical Blog,Publish static-site SEO & schema guides,High Authority,P1,Free
+Medium,https://medium.com/,Global,High (Marketing & strategy),Editorial Publication,Publish case study & marketing cost insights,High Authority,P1,Free
+Substack,https://substack.com/,Global,High (Growth newsletter),Newsletter / Profile,Publish monthly digital growth dispatches,High Authority,P2,Free
+LinkedIn Company Page,https://www.linkedin.com/,Global,High (B2B brand entity),Social Entity Profile,Create official ORION.DIGITAL company page,High Authority,P1,Free
+Crunchbase,https://www.crunchbase.com/,Global,High (Business entity graph),Entity Profile,Submit ORION.DIGITAL organization profile,High Authority,P1,Free
+F6S,https://www.f6s.com/,Global,Medium-High (Startup services),Startup/Service Profile,Register service provider profile,High Authority,P2,Free
+Product Hunt,https://www.producthunt.com/,Global,High (Digital products/tools),Maker / Service Profile,Build maker profile & publish free tools,High Authority,P2,Free
+Wellfound,https://wellfound.com/,Global / US / UK,Medium-High (Startup ecosystem),Company Profile,Create remote studio profile,High Authority,P2,Free
+About.me,https://about.me/,Global,Medium (Founder E-E-A-T),Founder Bio Profile,Publish founder bio linking ORION.DIGITAL,Medium-High,P2,Free
+Gravatar,https://gravatar.com/,Global,Medium (Author identity),Author Profile,Verify founder email & link studio website,High Authority,P2,Free
+CodePen,https://codepen.io/,Global,Medium-High (Frontend demos),Developer Showcase,Share clean CSS/GSAP monochrome components,High Authority,P2,Free
+SpeakerDeck,https://speakerdeck.com/,Global,Medium (Strategy decks),Presentation Host,Upload SEO & social growth PDF decks,High Authority,P3,Free
+SlideShare,https://www.slideshare.net/,Global,Medium (B2B decks),Presentation Host,Upload marketing framework decks,High Authority,P3,Free
+Issuu,https://issuu.com/,Global,Medium (Digital lookbooks),Digital Publishing,Publish brand guidelines & portfolio PDF,High Authority,P3,Free
+Trustpilot,https://www.trustpilot.com/,Global / UK / AU / NZ,High (Brand trust entity),Business Profile,Claim business profile cleanly (no fake reviews),High Authority,P2,Free
+Bark UK,https://www.bark.com/en/gb/,United Kingdom,Medium-High (UK local leads),Service Provider,Register UK remote marketing provider profile,High Authority,P2,Free profile / paid credits
+Yell UK,https://www.yell.com/,United Kingdom,Medium (UK directory),UK Directory,Check eligibility for UK remote/online service listing,High Authority,P3,Free basic
+Cylex UK,https://www.cylex-uk.co.uk/,United Kingdom,Medium (UK citation),Business Listing,Submit online/remote digital service profile,Medium,P3,Free
+Hotfrog UK,https://www.hotfrog.co.uk/,United Kingdom,Medium (UK citation),Business Directory,Register UK service listing without fake address,Medium,P3,Free
+UK Small Business Directory,https://www.uksmallbusinessdirectory.co.uk/,United Kingdom,Medium (UK SMEs),UK SME Directory,Submit verified website & service category,Medium,P3,Free / Optional upgrade
+Marketing Tech News UK,https://www.marketingtechnews.net/,United Kingdom,High (Industry publication),Guest Contribution,Pitch data-backed SEO/paid media article via editorial desk,High Authority,P2,Free (editorial)
+Australian Marketing Institute,https://ami.org.au/,Australia,High (AU industry body),Community / Partner,Explore partner/member directory & editorial articles,High Authority,P2,Membership fee varies
+Hotfrog Australia,https://www.hotfrog.com.au/,Australia,Medium (AU directory),Business Directory,Submit remote Australian service listing,Medium,P3,Free
+TrueLocal Australia,https://www.truelocal.com.au/,Australia,Medium-High (AU business),Business Directory,Check eligibility for national service listing,High Authority,P3,Free
+Startups.com.au / Startup Daily,https://www.startupdaily.net/,Australia,High (AU startup media),Editorial Pitch,Pitch founder insight on lean remote marketing,High Authority,P2,Free (editorial)
+DigitalMarketer Community,https://www.digitalmarketer.com/,United States,High (Marketing community),Guest / Partner,Pitch actionable case-study breakdown,High Authority,P2,Free (editorial)
+Search Engine Land (Contrib Pitch),https://searchengineland.com/,United States / Global,Very High (SEO media),Editorial Pitch,Submit original technical SEO analysis pitch,Very High Authority,P3,Free (editorial)
+Indie Hackers,https://www.indiehackers.com/,United States / Global,High (Startup founders),Community Case Study,Share transparent growth & technical build post,High Authority,P2,Free
+NZ Business Directory,https://www.nzbusinessdirectory.co.nz/,New Zealand,Medium (NZ business),Directory Check,Submit only if non-physical remote listings permitted,Medium,P3,Free
+Hotfrog NZ,https://www.hotfrog.co.nz/,New Zealand,Medium (NZ citation),Business Directory,Submit remote NZ service listing (no fake address),Medium,P3,Free
+Cylex NZ,https://www.cylex.co.nz/,New Zealand,Medium (NZ citation),Business Directory,Submit remote NZ digital marketing listing,Medium,P3,Free
+Brownbook,https://www.brownbook.net/,Global / NZ / AU / UK,Medium (Global citation),Business Directory,Register global remote studio profile,Medium,P3,Free
+Kompass,https://www.kompass.com/,Global / UAE / UK,High (International B2B),B2B Directory,Submit international digital agency profile,High Authority,P2,Free basic
+Clutch UAE Agencies Hub,https://clutch.co/ae/agencies/digital-marketing,UAE,High (Dubai B2B buyers),Regional Directory,Enable UAE service region inside verified Clutch profile,High Authority,P1,Free
+Gulf Business (Editorial Pitch),https://gulfbusiness.com/,UAE / GCC,High (GCC business media),Editorial Pitch,Pitch insights on Dubai digital lead generation,High Authority,P3,Free (editorial)
+Dubai SME / Startup Communities,https://www.wamda.com/,UAE / MENA,High (MENA startups),Editorial / Community,Pitch MENA digital growth case study or commentary,High Authority,P2,Free (editorial)
+Arab News Business (Contrib/PR),https://www.arabnews.com/,Saudi Arabia / GCC,High (KSA business press),PR / Commentary,Share expert commentary on KSA digital brand growth,High Authority,P3,Free (editorial)
+Muscat Daily Business Desk,https://www.muscatdaily.com/,Oman,Medium-High (Oman press),Editorial Commentary,Pitch SME digital transformation commentary for Oman,Medium-High,P3,Free (editorial)
+Awwwards (Studio Profile),https://www.awwwards.com/,Global,High (Creative studio),Studio Profile,Create monochrome studio profile (optional paid submission),High Authority,P3,Free profile / paid nom
+CSS Design Awards,https://www.cssdesignawards.com/,Global,High (Web design studio),Studio Profile,Register studio profile & showcase web builds,High Authority,P3,Free profile / paid nom
+One Page Love,https://onepagelove.com/,Global,High (Minimalist web showcase),Design Showcase,Submit clean monochrome web design showcase,High Authority,P2,Free / Optional expedite
+DataWithDeepankar Collaboration,https://oriondigitalco.github.io/portfolio/datawithdeepankar.html,Global,High (Verified client proof),Client Case Study Link,Request reciprocal portfolio/credit mention from client,High Relevance,P1,Free
+Workingment Collaboration,https://oriondigitalco.github.io/portfolio/workingment.html,Global,High (Verified client proof),Client Case Study Link,Request reciprocal studio credit link on partner site,High Relevance,P1,Free
