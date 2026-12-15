@@ -136,7 +136,6 @@ function layout({
       </nav>
 
       <div class="nav-actions">
-        <select class="currency-select" data-currency-selector aria-label="Select currency"></select>
         <a class="btn btn--sm btn--primary-light btn-magnetic btn--desktop-only" href="${prefix}contact.html">BOOK A FREE CONSULTATION</a>
         <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
