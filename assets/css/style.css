@@ -339,41 +339,6 @@ p {
   gap: 0.65rem;
 }
 
-.currency-select,
-[data-currency-selector] {
-  appearance: none;
-  -webkit-appearance: none;
-  background-color: #000000;
-  color: #ffffff;
-  border: 1px solid var(--border-strong);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  min-height: 36px;
-  padding: 0 0.65rem;
-  cursor: pointer;
-  border-radius: 0;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.currency-select:hover,
-.currency-select:focus-visible,
-[data-currency-selector]:hover,
-[data-currency-selector]:focus-visible {
-  border-color: #ffffff;
-  outline: none;
-}
-
-@media (max-width: 480px) {
-  .currency-select,
-  [data-currency-selector] {
-    min-height: 34px;
-    padding: 0 0.45rem;
-    font-size: 0.65rem;
-  }
-}
-
 .nav-toggle {
   display: none;
   align-items: center;
