@@ -146,6 +146,16 @@
           </div>
 
           <div class="form-field">
+            <label class="form-label" for="enquiry-website">Business Website URL</label>
+            <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.co.nz" autocomplete="url">
+          </div>
+
+          <div hidden aria-hidden="true">
+            <label for="enquiry-honeypot">Leave this empty</label>
+            <input id="enquiry-honeypot" type="text" name="company_url" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-field">
             <label class="form-label" for="enquiry-country">City / Country *</label>
             <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., New Zealand (Auckland, Wellington, Christchurch)" required aria-describedby="enquiry-country-error">
             <span id="enquiry-country-error" class="form-error" role="alert"></span>

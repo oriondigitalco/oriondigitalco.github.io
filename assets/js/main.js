@@ -339,11 +339,26 @@
       if (err) err.textContent = message || "";
     }
 
+    var formStarted = false;
+    form.addEventListener("focusin", function () {
+      if (!formStarted) {
+        formStarted = true;
+        trackEvent("form_start", { form_id: "enquiry-form" });
+      }
+    });
+
+    var leadTrackedForBrief = false;
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      var hp = document.getElementById("enquiry-honeypot");
+      if (hp && hp.value.trim().length > 0) return;
+
       var name = document.getElementById("enquiry-name").value.trim();
       var email = document.getElementById("enquiry-email").value.trim();
       var business = document.getElementById("enquiry-business").value.trim();
+      var websiteEl = document.getElementById("enquiry-website");
+      var website = websiteEl ? websiteEl.value.trim() : "";
       var country = document.getElementById("enquiry-country").value.trim();
       var service = document.getElementById("enquiry-service").value.trim();
       var pkg = document.getElementById("enquiry-package").value.trim();
@@ -384,20 +399,30 @@
         return;
       }
 
+      var curCode = window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().code : "NZD";
       var formattedMessage = [
         "ORION.DIGITAL — New Strategy & Service Enquiry",
         "----------------------------------------",
         "Name: " + name,
         "Email: " + email,
         "Business Name: " + (business || "Not provided"),
-        "Country: " + country,
+        "Website URL: " + (website || "Not provided"),
+        "City / Country: " + country,
         "Required Service: " + service,
         "Selected Package: " + (pkg || "Undecided"),
-        "Estimated Budget (" + (window.ORION_CURRENCY ? window.ORION_CURRENCY.getState().code : "NZD") + "): " + (budget || "To be discussed"),
+        "Estimated Budget (" + curCode + "): " + (budget || "To be discussed"),
         "",
         "Project Description:",
         desc,
       ].join("\n");
+
+      leadTrackedForBrief = false;
+      trackEvent("form_submit", {
+        service: service,
+        package: pkg || "Undecided",
+        currency: curCode,
+        country: country,
+      });
 
       var outputBox = document.getElementById("enquiry-output");
       var preview = document.getElementById("enquiry-preview");
@@ -419,6 +444,13 @@
             "&body=" +
             encodeURIComponent(formattedMessage);
           emailBtn.removeAttribute("aria-disabled");
+          emailBtn.onclick = function () {
+            trackEvent("email_click", { service: service });
+            if (!leadTrackedForBrief) {
+              leadTrackedForBrief = true;
+              trackEvent("generate_lead", { method: "email", service: service, currency: curCode });
+            }
+          };
         } else {
           emailBtn.hidden = true;
         }
@@ -432,6 +464,13 @@
           waBtn.target = "_blank";
           waBtn.rel = "noopener noreferrer";
           waBtn.removeAttribute("aria-disabled");
+          waBtn.onclick = function () {
+            trackEvent("whatsapp_click", { service: service });
+            if (!leadTrackedForBrief) {
+              leadTrackedForBrief = true;
+              trackEvent("generate_lead", { method: "whatsapp", service: service, currency: curCode });
+            }
+          };
         } else {
           waBtn.hidden = true;
         }
@@ -441,7 +480,7 @@
         dispatchNote.textContent =
           hasEmail || hasWa
             ? "Your project brief is ready below. Choose Email or WhatsApp to send directly, or copy it in one click."
-            : "Your project brief is ready below. Copy it in one click to share with our studio team.";
+            : "Your project brief is formatted below. Copy it in one click to share with our studio team (no automated server transmission is performed from this static page).";
       }
 
       if (copyBtn) {
@@ -449,6 +488,10 @@
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(formattedMessage).then(function () {
               copyBtn.textContent = "Copied to Clipboard";
+              if (!leadTrackedForBrief) {
+                leadTrackedForBrief = true;
+                trackEvent("generate_lead", { method: "clipboard", service: service, currency: curCode });
+              }
               setTimeout(function () {
                 copyBtn.textContent = "Copy Formatted Enquiry";
               }, 2200);
@@ -460,6 +503,47 @@
       if (outputBox) {
         outputBox.hidden = false;
         outputBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+  }
+
+  function trackEvent(eventName, params) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", eventName, params || {});
+    }
+  }
+
+  function initAnalyticsEvents() {
+    var path = (window.location && window.location.pathname) || "";
+    if (/\/services\/[^/]+\.html$/i.test(path)) {
+      var h1 = document.querySelector("h1");
+      trackEvent("service_view", {
+        service_name: h1 ? h1.textContent.trim() : path,
+        page_path: path,
+      });
+    } else if (/\/portfolio\/[^/]+\.html$/i.test(path)) {
+      var ph1 = document.querySelector("h1");
+      trackEvent("portfolio_view", {
+        project_name: ph1 ? ph1.textContent.trim() : path,
+        page_path: path,
+      });
+    }
+
+    document.addEventListener("click", function (e) {
+      var cta = e.target.closest('a[href*="contact.html"], a[href="#contact"], [data-track-cta]');
+      if (cta) {
+        trackEvent("consultation_click", {
+          cta_text: (cta.textContent || "").trim().slice(0, 80),
+          cta_location: cta.getAttribute("data-track-cta") || path || "/",
+        });
+      }
+      var edTrigger = e.target.closest(".editorial-service-trigger");
+      if (edTrigger && edTrigger.getAttribute("aria-expanded") !== "true") {
+        var titleEl = edTrigger.querySelector(".editorial-service-title");
+        trackEvent("service_view", {
+          service_name: titleEl ? titleEl.textContent.trim() : "Service",
+          page_path: path || "/",
+        });
       }
     });
   }
@@ -478,6 +562,7 @@
     initAccordions();
     initPackageModal();
     initContactForm();
+    initAnalyticsEvents();
     initYear();
   });
 })();

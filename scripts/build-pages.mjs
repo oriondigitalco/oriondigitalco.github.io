@@ -380,7 +380,26 @@ fs.writeFileSync(
           <div id="service-filters" class="filter-pills" role="group" aria-label="Filter services by category"></div>
         </div>
 
-        <div id="services-grid" class="services-grid"></div>
+        <h2 class="sr-only">All 15 Digital Marketing &amp; Creative Services</h2>
+        <div id="services-grid" class="services-grid">
+          ${SERVICES.map(
+            (s) => `
+          <article class="service-card">
+            <div class="service-card__media"><img src="./${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL New Zealand Service" width="800" height="500" loading="lazy"></div>
+            <div class="service-card__body">
+              <div class="service-card__meta"><span>${esc(s.category)}</span><span>${esc(s.deliveryTime)}</span></div>
+              <h3 class="service-card__title">${esc(s.title)}</h3>
+              <p class="service-card__desc">${esc(s.shortDescription)}</p>
+              <div class="service-card__price-row"><span class="eyebrow">Starting at</span><span class="service-card__price" data-price-nzd="${s.startingPrice}" data-price-suffix="*">NZ$${s.startingPrice}*</span></div>
+              <div class="service-card__actions">
+                <a class="btn btn--sm btn--outline-light" href="./services/${s.slug}.html">View Details</a>
+                <button class="btn btn--sm btn--outline-light" type="button" data-open-packages="${esc(s.slug)}">View Packages</button>
+                <a class="btn btn--sm btn--primary-light btn--full" href="./contact.html?service=${encodeURIComponent(s.title)}">Order / Enquire</a>
+              </div>
+            </div>
+          </article>`
+          ).join("")}
+        </div>
         <div id="services-empty" class="empty-state" hidden>No services match your current search or category filter.</div>
         <p class="metrics-footnote" data-pricing-footnote>
           * Starting rates are in New Zealand Dollars (NZ$). USD billing is available on request for international clients. Custom scopes are confirmed in writing prior to kickoff. Advertising spend, hosting, domains, and third-party tools are billed separately.
@@ -538,6 +557,16 @@ fs.writeFileSync(
           <div class="form-field">
             <label class="form-label" for="enquiry-business">Business Name</label>
             <input id="enquiry-business" class="form-control" type="text" name="business" autocomplete="organization">
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="enquiry-website">Business Website URL</label>
+            <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.co.nz" autocomplete="url">
+          </div>
+
+          <div hidden aria-hidden="true">
+            <label for="enquiry-honeypot">Leave this empty</label>
+            <input id="enquiry-honeypot" type="text" name="company_url" tabindex="-1" autocomplete="off">
           </div>
 
           <div class="form-field">
@@ -1118,6 +1147,50 @@ const SILO_HUBS = [
       { q: "Do I receive editable vector source files?", a: "Yes. Every logo package includes clean SVG vector exports alongside high-resolution transparent PNGs." },
       { q: "Can branding be paired with website development?", a: "Yes. Many New Zealand startups bundle Logo & Brand Identity with Website Design & Development for a cohesive launch." }
     ]
+  },
+  {
+    slug: "local-seo-new-zealand",
+    eyebrow: "SILO 06 // LOCAL SEARCH & GOOGLE MAPS NZ",
+    title: "Local SEO Services New Zealand | ORION.DIGITAL",
+    h1: "Local SEO &amp; Google Business Profile Optimisation for NZ.",
+    description: "Attract more local customers in Auckland, Wellington, Christchurch & across New Zealand with compliant Google Business Profile & local SEO.",
+    lead: "Help nearby New Zealand customers find and trust your business on Google Search and Google Maps—without fake addresses or spammy citations.",
+    serviceSlugs: ["google-business-profile-optimization", "seo-optimization", "website-design-development"],
+    siblings: [
+      { slug: "seo-services-new-zealand", label: "SEO Services New Zealand" },
+      { slug: "digital-marketing-small-business-nz", label: "Digital Marketing for Small Businesses NZ" },
+    ],
+    triples: [
+      "ORION.DIGITAL structures your Google Business Profile categories, service descriptions, and Q&As for New Zealand local search.",
+      "We pair local landing-page metadata and schema markup with fast mobile pages that convert Maps visitors into phone calls and enquiries.",
+      "All local SEO work follows strict Google Business Profile compliance—business verification always remains in the client's control."
+    ],
+    faqs: [
+      { q: "Can a remote studio help with New Zealand Local SEO?", a: "Yes. We optimise your website's local schema, city-targeted service copy, and Google Business Profile structure remotely while you retain full ownership and verification." },
+      { q: "How much does Local SEO setup cost?", a: "Google Business Profile Optimisation starts at NZ$79 and Technical/Local On-Page SEO starts at NZ$149." }
+    ]
+  },
+  {
+    slug: "digital-marketing-small-business-nz",
+    eyebrow: "SILO 07 // NZ SMALL BUSINESS PACKAGES",
+    title: "Digital Marketing for Small Businesses NZ | ORION.DIGITAL",
+    h1: "Affordable Digital Marketing for New Zealand Small Businesses.",
+    description: "Flexible, transparent digital marketing packages for New Zealand SMEs. SEO, Google & Meta Ads, social media, and websites without bloated retainers.",
+    lead: "Get agency-calibre SEO, paid ads, content, and web development sized for New Zealand small business budgets—starting from NZ$45 with zero lock-in.",
+    serviceSlugs: ["social-media-management", "seo-optimization", "google-ads-management", "website-design-development"],
+    siblings: [
+      { slug: "local-seo-new-zealand", label: "Local SEO New Zealand" },
+      { slug: "seo-services-new-zealand", label: "SEO Services New Zealand" },
+    ],
+    triples: [
+      "ORION.DIGITAL eliminates bloated agency account-management overheads so NZ small businesses pay for execution, not layers of meetings.",
+      "Every package offers clear Basic, Standard, and Premium deliverables in NZD with automatic local currency conversion.",
+      "Small businesses keep 100% ownership of ad accounts, websites, domains, and creative source files."
+    ],
+    faqs: [
+      { q: "Are there long-term lock-in contracts for NZ small businesses?", a: "No. You can start with a fixed-scope package or monthly cycle with clear deliverables confirmed in writing upfront." },
+      { q: "Which service should a small NZ business start with?", a: "If you have active search demand, start with Technical/Local SEO or Google Ads; if your website is slow or outdated, start with Website Design & Development." }
+    ]
   }
 ];
 
@@ -1266,6 +1339,368 @@ for (const hub of SILO_HUBS) {
   );
 }
 
+// 9C. Industry-Specific Client Acquisition Pages (NZ & International)
+const INDUSTRIES = [
+  {
+    slug: "builders-trades-nz",
+    eyebrow: "INDUSTRY 01 // TRADES & CONSTRUCTION NZ",
+    title: "Digital Marketing for Builders & Trades NZ | ORION.DIGITAL",
+    h1: "Lead Generation &amp; Websites for Builders, Plumbers &amp; Trades in NZ.",
+    description: "Get consistent local job enquiries across Auckland, Wellington & Christchurch with tradie SEO, Google Ads, and fast websites built for NZ builders.",
+    lead: "Homeowners and commercial clients search Google first when hiring builders, carpenters, plumbers, and electricians. We structure your search presence so qualified local jobs land directly in your inbox.",
+    problems: [
+      "Relying 100% on word-of-mouth or expensive lead-reseller platforms that send the same quote to 5 competitors.",
+      "Outdated or slow websites that fail to showcase finished workmanship on mobile phones.",
+      "Incomplete Google Business Profiles missing service suburbs, categories, and clear quote CTAs."
+    ],
+    recommended: [
+      { slug: "google-business-profile-optimization", reason: "Capture local suburb searches on Google Maps." },
+      { slug: "google-ads-management", reason: "Appear immediately when NZ homeowners search emergency or renovation terms." },
+      { slug: "website-design-development", reason: "Fast, mobile-first project showcase with instant quote request forms." }
+    ],
+    guideLink: { href: "../../insights/digital-marketing-builders-trades-nz.html", label: "Read: Digital Marketing Guide for NZ Builders & Tradespeople" }
+  },
+  {
+    slug: "real-estate-marketing",
+    eyebrow: "INDUSTRY 02 // REAL ESTATE & PROPERTY",
+    title: "Real Estate Digital Marketing Agency | ORION.DIGITAL",
+    h1: "Qualified Buyer &amp; Off-Plan Leads for Real Estate Brokerages.",
+    description: "High-intent Google & Meta Ads, 9:16 property walkthrough Reels, and SEO landing pages for real estate agencies in New Zealand, Dubai & globally.",
+    lead: "Stand out in competitive property markets with high-converting off-plan project funnels, short-form video property tours, and investor-focused search campaigns.",
+    problems: [
+      "High cost-per-lead on generic property portal ads with low buyer qualification.",
+      "Raw listing walkthrough videos lacking crisp pacing, hooks, and burned-in captions.",
+      "Slow developer landing pages losing international investor traffic on mobile."
+    ],
+    recommended: [
+      { slug: "meta-ads-management", reason: "Prospecting & retargeting funnels tailored for investor and luxury buyer segments." },
+      { slug: "reels-short-video-editing", reason: "Turn raw property walkthroughs into scroll-stopping 9:16 Reels & Shorts." },
+      { slug: "google-ads-management", reason: "Capture active search intent for off-plan launches and community names." }
+    ],
+    guideLink: { href: "../../insights/google-ads-vs-meta-ads-nz.html", label: "Read: Google Ads vs Meta Ads for High-Ticket Lead Generation" }
+  },
+  {
+    slug: "ecommerce-brands-nz",
+    eyebrow: "INDUSTRY 03 // E-COMMERCE & RETAIL NZ",
+    title: "E-Commerce Digital Marketing Agency NZ | ORION.DIGITAL",
+    h1: "Scale Online Store Sales Without Bloated Agency Retainers.",
+    description: "Product SEO, Meta Ads retargeting funnels, and conversion-focused creative assets for New Zealand & international e-commerce brands.",
+    lead: "Turn browsers into repeat buyers with cohesive product creatives, structured category SEO, and disciplined paid acquisition.",
+    problems: [
+      "Rising Meta CPMs paired with unoptimised static product ads and weak hooks.",
+      "Category and product pages missing semantic metadata, alt text, and search intent alignment.",
+      "Inconsistent visual identity across storefront banners, emails, and Instagram feeds."
+    ],
+    recommended: [
+      { slug: "meta-ads-management", reason: "Structured prospecting + dynamic retargeting funnels with creative testing." },
+      { slug: "seo-optimization", reason: "Technical & category-page SEO to capture non-branded organic buyer demand." },
+      { slug: "graphic-design", reason: "Clean promotional carousels, product comparison graphics & storefront banners." }
+    ],
+    guideLink: { href: "../../insights/seo-cost-new-zealand.html", label: "Read: How Much Does SEO Cost in New Zealand?" }
+  },
+  {
+    slug: "hospitality-local-services-nz",
+    eyebrow: "INDUSTRY 04 // HOSPITALITY & LOCAL SERVICES NZ",
+    title: "Hospitality &amp; Local Business Marketing NZ | ORION.DIGITAL",
+    h1: "More Bookings &amp; Foot Traffic for NZ Hospitality &amp; Local Services.",
+    description: "Google Maps visibility, short-form Reels storytelling, and clean websites for New Zealand restaurants, cafés, cleaning firms & local services.",
+    lead: "Ensure locals and travellers searching nearby find your menu, services, and booking link first—backed by cohesive social visuals.",
+    problems: [
+      "Invisible on Google Maps 'near me' searches due to unoptimised categories and sparse listings.",
+      "Irregular social posting without a repeatable content calendar or Reels format.",
+      "Outdated PDF menus or slow mobile pages hurting direct table/service bookings."
+    ],
+    recommended: [
+      { slug: "google-business-profile-optimization", reason: "Compliant local profile structuring for Google Search & Maps." },
+      { slug: "social-media-management", reason: "Consistent monthly calendar, posts, and local engagement." },
+      { slug: "website-design-development", reason: "Fast mobile-first site built for direct bookings and enquiries." }
+    ],
+    guideLink: { href: "../../insights/website-design-cost-nz.html", label: "Read: How Much Does Website Design Cost in New Zealand?" }
+  }
+];
+
+for (const ind of INDUSTRIES) {
+  const indDir = path.join(rootDir, "industries", ind.slug);
+  fs.mkdirSync(indDir, { recursive: true });
+  const indPagePath = `industries/${ind.slug}/`;
+  const indServices = SERVICES.filter((s) => ind.recommended.some((r) => r.slug === s.slug));
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: ind.title.replace(" | ORION.DIGITAL", ""),
+        description: ind.description,
+        url: `${SITE_URL}/${indPagePath}`,
+        inLanguage: "en-NZ",
+        provider: { "@type": "ProfessionalService", name: "ORION.DIGITAL", url: `${SITE_URL}/` }
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: ind.title.replace(" | ORION.DIGITAL", ""), item: `${SITE_URL}/${indPagePath}` }
+        ]
+      }
+    ]
+  };
+
+  fs.writeFileSync(
+    path.join(indDir, "index.html"),
+    layout({
+      prefix: "../../",
+      pagePath: indPagePath,
+      title: ind.title,
+      description: ind.description,
+      activeNav: "services",
+      schemaJson: schema,
+      bodyHtml: `
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../../">Home</a> <span aria-hidden="true">/</span> <span>${esc(ind.title.replace(" | ORION.DIGITAL", ""))}</span>
+          </nav>
+          <span class="eyebrow">${esc(ind.eyebrow)}</span>
+          <h1 class="section-title" style="margin-top: 0.75rem;">${ind.h1}</h1>
+          <p class="section-lead" style="margin-top: 1rem;">${esc(ind.lead)}</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
+            <a class="btn btn--primary-light" href="../../contact.html">Get a Free Growth Strategy</a>
+            <a class="btn btn--outline-light" href="${ind.guideLink.href}">${esc(ind.guideLink.label)}</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">CHALLENGES WE SOLVE</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Common growth bottlenecks in this sector.</h2>
+          <div class="pillar-grid">
+            ${ind.problems.map((pr, i) => `
+            <div class="pillar-card">
+              <span class="eyebrow">0${i + 1} // CHALLENGE</span>
+              <p style="margin-top: 0.5rem; color: var(--fg-muted);">${esc(pr)}</p>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <span class="eyebrow">RECOMMENDED SERVICES</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">High-ROI deliverables for your industry.</h2>
+          <div class="services-grid">
+            ${indServices.map((s) => {
+              const rec = ind.recommended.find((r) => r.slug === s.slug);
+              return `
+            <article class="service-card">
+              <div class="service-card__media"><img src="../../${s.thumbnail}" alt="${esc(s.title)} — ORION.DIGITAL" width="800" height="500" loading="lazy"></div>
+              <div class="service-card__body">
+                <div class="service-card__meta"><span>${esc(s.category)}</span><span data-price-nzd="${s.startingPrice}" data-price-prefix="From " data-price-suffix="*">From NZ$${s.startingPrice}*</span></div>
+                <h3 class="service-card__title">${esc(s.title)}</h3>
+                <p class="service-card__desc">${esc(rec ? rec.reason : s.shortDescription)}</p>
+                <div class="service-card__actions">
+                  <a class="btn btn--sm btn--primary-light" href="../../services/${s.slug}.html">View Service</a>
+                  <a class="btn btn--sm btn--outline-light" href="../../contact.html?service=${encodeURIComponent(s.title)}">Enquire</a>
+                </div>
+              </div>
+            </article>`;
+            }).join("")}
+          </div>
+        </div>
+      </section>
+      `,
+    })
+  );
+}
+
+// 9D. Topical Authority Content Hub (/insights/)
+const INSIGHTS = [
+  {
+    slug: "seo-cost-new-zealand",
+    title: "How Much Does SEO Cost in New Zealand? (NZD Guide)",
+    metaTitle: "How Much Does SEO Cost in New Zealand? | ORION.DIGITAL",
+    description: "Realistic New Zealand SEO pricing in NZD: compare freelance, local NZ agency retainers, fixed-price audits & lean remote options for SMEs.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "SEO Optimisation",
+    ctaHref: "../seo-services-new-zealand/",
+    ctaLabel: "Explore NZ SEO Services",
+    sections: [
+      { h2: "Typical New Zealand SEO Pricing Benchmarks (NZD)", p: "Across New Zealand, ongoing monthly SEO retainers from Auckland, Wellington, and Christchurch agencies typically range from NZ$750 to NZ$1,000+ per month (+ GST) for entry-level local plans, and NZ$1,200 to NZ$2,500+ per month (+ GST) for competitive national growth campaigns. One-off technical SEO setups and audits commonly range between NZ$1,000 and NZ$2,500." },
+      { h2: "Why Agency Retainers Often Feel Expensive for SMEs", p: "Traditional brick-and-mortar agencies carry city-centre office leases and layered account management costs. When you work with a lean remote digital studio like ORION.DIGITAL, your budget goes directly into technical audits, schema engineering, keyword mapping, and on-page execution—with modular starting packages from NZ$149." },
+      { h2: "What Should Be Included Before You Pay", p: "Before committing to any SEO provider, verify four essentials: 1) Full ownership of Google Search Console and GA4, 2) Clear keyword mapping per landing page without cannibalisation, 3) Valid JSON-LD structured data and Core Web Vitals checks, and 4) Honest reporting with zero fake '#1 ranking guarantees'." }
+    ]
+  },
+  {
+    slug: "website-design-cost-nz",
+    title: "How Much Does Website Design Cost in New Zealand?",
+    metaTitle: "How Much Does Website Design Cost in NZ? | ORION.DIGITAL",
+    description: "Compare New Zealand small business website design costs in NZD—freelancers, agencies, and high-speed static builds with zero vendor lock-in.",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    ctaService: "Website Design and Development",
+    ctaHref: "../web-development-design/",
+    ctaLabel: "Explore Web Design & Dev",
+    sections: [
+      { h2: "New Zealand Website Design Price Ranges", p: "In New Zealand, a custom 5-to-10 page small business website typically costs NZ$1,500 to NZ$5,000 + GST with an independent designer, or NZ$3,000 to NZ$10,000 + GST with a mid-sized agency. Entry-level single-page landing sites start lower when built with clean, modular code." },
+      { h2: "Hidden Costs to Watch Out For", p: "Many low-upfront website offers lock you into proprietary monthly hosting fees or withhold domain ownership. At ORION.DIGITAL, domains and hosting are always registered in your own name, and packages start transparently from NZ$299 for a fast landing page up to NZ$1,299 for a full multi-page business site." },
+      { h2: "Speed & SEO Architecture Built In From Day One", p: "A website only pays for itself if Google can crawl it and visitors do not bounce. Every ORION.DIGITAL build includes semantic HTML5, responsive mobile-first layouts across 320px–1920px, metadata, schema markup, and fast load performance." }
+    ]
+  },
+  {
+    slug: "google-ads-vs-meta-ads-nz",
+    title: "Google Ads vs Meta Ads for New Zealand Businesses",
+    metaTitle: "Google Ads vs Meta Ads for NZ Businesses | ORION.DIGITAL",
+    description: "Should your NZ business invest in Google Search Ads or Facebook & Instagram Meta Ads? Compare buyer intent, CPL, and funnel fit.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "Google Ads Management",
+    ctaHref: "../google-meta-ads-management/",
+    ctaLabel: "Explore Google & Meta Ads",
+    sections: [
+      { h2: "When Google Search Ads Win in New Zealand", p: "Google Ads captures active, high-intent buyers searching right now—such as 'Auckland plumber', 'SEO services NZ', or 'office fitout Wellington'. If people already search for your service when they have an urgent need, Google Search delivers the fastest path to qualified enquiries." },
+      { h2: "When Meta Ads (Facebook & Instagram) Win", p: "Meta Ads excels at visual discovery, lifestyle products, e-commerce, hospitality, and high-ticket real estate retargeting. Even when buyers aren't searching yet, strong creative hooks and 9:16 Reels build demand and bring visitors back via retargeting." },
+      { h2: "Budgeting & Ownership Rule", p: "Whichever channel you choose, always pay Google and Meta directly from your own billing account so you retain 100% ownership of your pixel data and campaign history. Use our homepage ROI & Ad-Spend Calculator to model expected clicks and ROAS before launching." }
+    ]
+  },
+  {
+    slug: "digital-marketing-builders-trades-nz",
+    title: "Digital Marketing for Builders and Tradespeople in NZ",
+    metaTitle: "Builders & Trades Digital Marketing Guide NZ | ORION.DIGITAL",
+    description: "A practical lead-generation playbook for New Zealand builders, plumbers, electricians & carpenters: Google Business Profile, local SEO & fast websites.",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    ctaService: "Google Business Profile Optimisation",
+    ctaHref: "../industries/builders-trades-nz/",
+    ctaLabel: "View NZ Trades Marketing Solutions",
+    sections: [
+      { h2: "Step 1: Own Local Suburb Searches on Google Maps", p: "Before spending heavily on ads, ensure your Google Business Profile lists accurate primary and secondary trade categories, service suburbs (e.g., North Shore, East Auckland, Lower Hutt, Riccarton), and real photos of completed jobs." },
+      { h2: "Step 2: Replace Slow Brochure Sites with Fast Quote Funnels", p: "Homeowners browsing on mobile decide in seconds whether a builder looks trustworthy. Show real project photos, clear areas served, licensing/credentials, and a short 4-field quote request form." },
+      { h2: "Step 3: Layer High-Intent Search Ads During Quiet Months", p: "Combine organic local SEO with targeted Google Search campaigns focused strictly on high-margin jobs (renovations, extensions, new builds) while excluding irrelevant DIY search terms via negative keywords." }
+    ]
+  }
+];
+
+const insightsDir = path.join(rootDir, "insights");
+fs.mkdirSync(insightsDir, { recursive: true });
+
+fs.writeFileSync(
+  path.join(insightsDir, "index.html"),
+  layout({
+    prefix: "../",
+    pagePath: "insights/",
+    title: "NZ Digital Marketing & SEO Insights | ORION.DIGITAL",
+    description: "Practical, research-backed guides on SEO costs, website pricing, Google Ads vs Meta Ads, and local lead generation for New Zealand businesses.",
+    activeNav: "services",
+    schemaJson: {
+      "@context": "https://schema.org",
+      "@graph": [
+        { "@type": "CollectionPage", name: "ORION.DIGITAL Insights", url: `${SITE_URL}/insights/`, inLanguage: "en-NZ" },
+        { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` }, { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE_URL}/insights/` }] }
+      ]
+    },
+    bodyHtml: `
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../">Home</a> <span aria-hidden="true">/</span> <span>Insights</span>
+        </nav>
+        <span class="eyebrow">TOPICAL AUTHORITY HUB // NEW ZEALAND</span>
+        <h1 class="section-title" style="margin-top: 0.75rem;">Digital Marketing &amp; SEO Guides for NZ Businesses.</h1>
+        <p class="section-lead" style="margin-top: 1rem;">
+          Transparent cost breakdowns, strategy comparisons, and practical growth playbooks written for New Zealand founders and marketing teams.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="silo-links-grid">
+          ${INSIGHTS.map((a) => `
+          <article class="silo-link-card">
+            <span class="eyebrow">${esc(a.date)} &middot; ${esc(a.readTime)}</span>
+            <h2 style="font-size: 1.25rem; margin-top: 0.35rem;"><a href="./${a.slug}.html">${esc(a.title)}</a></h2>
+            <p style="color: var(--fg-muted); font-size: 0.9rem;">${esc(a.description)}</p>
+            <a class="btn btn--sm btn--outline-light" style="margin-top: auto; align-self: flex-start;" href="./${a.slug}.html">Read Guide</a>
+          </article>`).join("")}
+        </div>
+      </div>
+    </section>
+    `,
+  })
+);
+
+for (const art of INSIGHTS) {
+  const artPath = `insights/${art.slug}.html`;
+  const artSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: art.title,
+        description: art.description,
+        datePublished: art.date,
+        dateModified: art.date,
+        inLanguage: "en-NZ",
+        mainEntityOfPage: `${SITE_URL}/${artPath}`,
+        author: { "@type": "Person", name: "Saqlain", jobTitle: "Founder & Digital Strategist", worksFor: { "@type": "Organization", name: "ORION.DIGITAL", url: `${SITE_URL}/` } },
+        publisher: { "@type": "Organization", name: "ORION.DIGITAL", url: `${SITE_URL}/`, logo: { "@type": "ImageObject", url: `${SITE_URL}/assets/images/logo/orion-logo.jpg` } }
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Insights", item: `${SITE_URL}/insights/` },
+          { "@type": "ListItem", position: 3, name: art.title, item: `${SITE_URL}/${artPath}` }
+        ]
+      }
+    ]
+  };
+
+  fs.writeFileSync(
+    path.join(insightsDir, `${art.slug}.html`),
+    layout({
+      prefix: "../",
+      pagePath: artPath,
+      title: art.metaTitle,
+      description: art.description,
+      activeNav: "services",
+      schemaJson: artSchema,
+      bodyHtml: `
+      <section class="page-hero">
+        <div class="container" style="max-width: 76ch;">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../">Home</a> <span>/</span> <a href="./">Insights</a> <span>/</span> <span>Guide</span>
+          </nav>
+          <span class="eyebrow">PUBLISHED ${esc(art.date)} &middot; BY SAQLAIN (FOUNDER, ORION.DIGITAL) &middot; ${esc(art.readTime)}</span>
+          <h1 class="section-title" style="margin-top: 0.75rem;">${esc(art.title)}</h1>
+          <p class="section-lead" style="margin-top: 1rem;">${esc(art.description)}</p>
+        </div>
+      </section>
+
+      <article class="section">
+        <div class="container" style="max-width: 76ch;">
+          ${art.sections.map((sec) => `
+          <h2 style="font-size: 1.5rem; margin-bottom: 0.75rem;">${esc(sec.h2)}</h2>
+          <p style="margin-bottom: 1.75rem; color: var(--fg-muted);">${esc(sec.p)}</p>`).join("")}
+
+          <div class="pillar-card" style="margin-top: 2rem;">
+            <span class="eyebrow">NEXT STEP</span>
+            <h3 style="margin-top: 0.4rem;">Ready to apply this for your business?</h3>
+            <p style="margin: 0.5rem 0 1.25rem; color: var(--fg-muted);">Explore our transparent packages or request a free digital growth consultation tailored to your goals.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a class="btn btn--sm btn--primary-light" href="../contact.html?service=${encodeURIComponent(art.ctaService)}">Book a Free Consultation</a>
+              <a class="btn btn--sm btn--outline-light" href="${art.ctaHref}">${esc(art.ctaLabel)}</a>
+              <a class="btn btn--sm btn--outline-light" href="./">All NZ Insights</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      `,
+    })
+  );
+}
+
 // 10. robots.txt & sitemap.xml
 fs.writeFileSync(
   path.join(rootDir, "robots.txt"),
@@ -1276,6 +1711,9 @@ fs.writeFileSync(
 const allPages = [
   { path: "", changefreq: "weekly", priority: "1.0" },
   ...SILO_HUBS.map((h) => ({ path: `${h.slug}/`, changefreq: "weekly", priority: "0.95" })),
+  ...INDUSTRIES.map((i) => ({ path: `industries/${i.slug}/`, changefreq: "monthly", priority: "0.9" })),
+  { path: "insights/", changefreq: "weekly", priority: "0.9" },
+  ...INSIGHTS.map((a) => ({ path: `insights/${a.slug}.html`, changefreq: "monthly", priority: "0.85" })),
   { path: "about.html", changefreq: "monthly", priority: "0.9" },
   { path: "services.html", changefreq: "weekly", priority: "0.9" },
   { path: "portfolio.html", changefreq: "weekly", priority: "0.9" },
@@ -1289,9 +1727,9 @@ const allPages = [
 fs.writeFileSync(
   path.join(rootDir, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allPages
-    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-10</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
+    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-15</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
     .join("\n")}\n</urlset>\n`,
   "utf8"
 );
 
-console.log(`Generated 7 root subpages, ${SILO_HUBS.length} silo hubs, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, and sitemap.xml.`);
+console.log(`Generated 7 root subpages, ${SILO_HUBS.length} silo hubs, ${INDUSTRIES.length} industry pages, ${INSIGHTS.length + 1} insights pages, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, and sitemap.xml.`);
