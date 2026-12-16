@@ -22,7 +22,7 @@
     social: {
       instagram: "https://www.instagram.com/oriondigital.co/",
       fiverr: "",
-      linkedin: "",
+      linkedin: "https://www.linkedin.com/in/orion-digital/",
       github: "",
     },
     fiverrGigs: {

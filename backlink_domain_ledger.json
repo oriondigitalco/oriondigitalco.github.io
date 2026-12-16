@@ -44,6 +44,33 @@
       "verified_via_gmail": false,
       "note": "ORION case study links to the DataWithDeepankar Instagram profile. No public email exists; reciprocal credit request must be sent via Instagram DM @datawithdeepankar or YouTube @deepankarpathak983.",
       "timestamp": "2026-12-16T00:00:00+05:30"
+    },
+    {
+      "domain": "medium.com",
+      "live_url": "https://medium.com/@connectwithoriondigital/why-most-small-businesses-waste-40-of-their-google-ads-budget-and-how-to-fix-it-c13b851eeb93",
+      "profile_url": "https://medium.com/@connectwithoriondigital",
+      "anchor_type": "editorial_article_contextual_link",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-17T02:03:00+05:30"
+    },
+    {
+      "domain": "behance.net",
+      "live_url": "https://www.behance.net/oriondigital6",
+      "project_url": "https://www.behance.net/gallery/260077653/ORIONDIGITAL-Global-Creative-Digital-Studio",
+      "anchor_type": "creative_studio_profile_and_project",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-17T02:26:00+05:30"
+    },
+    {
+      "domain": "linkedin.com",
+      "live_url": "https://www.linkedin.com/in/orion-digital/",
+      "anchor_type": "brand_profile_website_and_about",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "note": "LinkedIn profile completed with vanity URL /in/orion-digital/, OD logo, banner, headline, About, and https://oriondigitalco.github.io/ website link.",
+      "timestamp": "2026-12-17T02:30:00+05:30"
     }
   ]
 }
