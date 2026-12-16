@@ -4,6 +4,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
 const SITE_URL = "https://oriondigitalco.github.io";
 const OG_IMAGE = `${SITE_URL}/assets/images/og-cover.png`;
 
@@ -2422,7 +2423,7 @@ const allPages = [
 fs.writeFileSync(
   path.join(rootDir, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allPages
-    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>2026-12-15</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
+    .map((p) => `  <url><loc>${SITE_URL}/${p.path}</loc><lastmod>${BUILD_DATE}</lastmod><changefreq>${p.changefreq}</changefreq><priority>${p.priority}</priority></url>`)
     .join("\n")}\n</urlset>\n`,
   "utf8"
 );

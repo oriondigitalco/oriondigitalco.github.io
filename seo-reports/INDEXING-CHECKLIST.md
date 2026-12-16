@@ -1,5 +1,18 @@
 # ORION.DIGITAL — Search Engine Indexing Checklist
 
+**Status as of `2026-12-16` — multi-engine submission completed:**
+
+| Engine | Channel | Result |
+| :--- | :--- | :--- |
+| **Bing** | IndexNow (`api.indexnow.org`) | **All 60 URLs submitted — HTTP 200** |
+| **Microsoft** (Bing/Copilot/Edge) | IndexNow — same endpoint, served by Microsoft Edge infrastructure | **All 60 URLs submitted — HTTP 200** |
+| **Yandex** | IndexNow + `yandex.com/ping?sitemap=` | **HTTP 200** |
+| **Google** | GSC URL Inspection + sitemap | Verification tag live; **URL inspection pending a signed-in session** |
+| **Google (legacy)** | `google.com/ping?sitemap=` | **Retired — returns 404, do not retry** |
+| **Bing (legacy)** | `bing.com/ping?sitemap=` | **Retired — returns 410, do not retry** |
+
+All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, and carry a self-referencing canonical. `sitemap.xml` `lastmod` is now generated from the build date (`2026-12-16`).
+
 ## 1. Google Search Console (`https://search.google.com`)
 - **Verified Indexed (`URL is on Google`):**
   - [x] `https://oriondigitalco.github.io/`
@@ -29,9 +42,10 @@
 - **Remaining After This Batch:** `15` of `60` sitemap URLs still need a first GSC submission (the other `45` are covered by the indexed + queued lists above).
 
 ## 2. Bing Webmaster Tools & IndexNow
-- **Action Required by Owner:** Sign in to `https://www.bing.com/webmasters` in the browser pane (`accounts.google.com` auth required), verify `https://oriondigitalco.github.io/` (can import directly from Google Search Console), and submit `https://oriondigitalco.github.io/sitemap.xml`.
-- [x] **IndexNow key file live** (`2026-12-16`): `oriondigitalco.txt` (key `oriondigitalco`) is committed and deployed — verified HTTP `200` at `https://oriondigitalco.github.io/oriondigitalco.txt`. The endpoint `https://api.indexnow.org/indexnow` was verified live and returns HTTP `202` (accepted).
-- [ ] **IndexNow auto-ping workflow — committed locally, push blocked:** `.github/workflows/indexnow.yml` reads the live `sitemap.xml`, builds an IndexNow payload for every URL, and POSTs it on every push to `main`. It is committed to `main` as commit `78cdfac` but **cannot be pushed from this session** — GitHub refuses to create workflow files without the `workflow` OAuth scope, and the current `gh` token only has `gist`, `read:org`, `repo`. **To publish it**, run the following once in a terminal (it opens a browser for approval), then push:
+- [x] **All 60 URLs submitted to IndexNow** (`2026-12-16`): a single payload covering every URL in the live `sitemap.xml` was POSTed to `https://api.indexnow.org/indexnow` and returned **HTTP 200**. Response headers confirm the endpoint is served from Microsoft Edge infrastructure (`x-msedge-ref`, `BOM01EDGE0819`) — this is the genuine Microsoft/Bing IndexNow pipeline. The key file `oriondigitalco.txt` resolves publicly at HTTP `200`, so the key validates for every recipient.
+- [x] **Yandex sitemap ping** (`2026-12-16`): `https://yandex.com/ping?sitemap=...` returned HTTP `200`.
+- [ ] **Bing Webmaster Tools property setup (recommended, owner action):** sign in at `https://www.bing.com/webmasters`, add `https://oriondigitalco.github.io/` (it can be imported directly from Google Search Console), and submit `https://oriondigitalco.github.io/sitemap.xml`. Verification is done by placing a generated token in one of two files at the site root — **`BingSiteAuth.xml`** (XML containing a `<User>` value) or **`msvalidate.01.txt`** (the 32-character token as plain text). Either is a one-file commit. Until the property exists, the token cannot be generated, so it cannot be pre-created.
+- [ ] **IndexNow auto-ping workflow — committed locally, push blocked:** `.github/workflows/indexnow.yml` reads the live `sitemap.xml`, builds an IndexNow payload for every URL, and POSTs it on every push to `main`. It is committed on the local branch `indexnow-workflow` (commit `78cdfac`) but **cannot be pushed from this session** — GitHub refuses to create workflow files without the `workflow` OAuth scope, and the current `gh` token only has `gist`, `read:org`, `repo`. **To publish it**, run the following once in a terminal (it opens a browser for approval), then push:
   ```powershell
   gh auth refresh -h github.com -s workflow
   cd "C:\Users\Lenovo\Downloads\New Project\orion-digital"
@@ -41,9 +55,9 @@
 
 ## 3. Blocked Pending an Authenticated Google Session
 The following need a signed-in Google account and could not be automated from this session (no reusable Google session was present in any local browser profile):
-- **GSC URL Inspection + "Request Indexing"** for the 10 pending URLs above.
+- **GSC URL Inspection + "Request Indexing"** for the 15 URLs still awaiting a first submission. The property is already verified — the tag `SXlWFpTgsWYyiMwQF1o4yowxIzICVfzBjNR3PacFa1w` is live on every page — so this is only a sign-in step.
 - **Reading client replies** in `connectwithoriondigital@gmail.com` (no Gmail plugin or IMAP/SMTP credential is configured on this machine).
-- **Verifying `https://oriondigitalco.github.io/` in Bing Webmaster Tools.**
+- **Bing Webmaster Tools property creation** (see section 2) — needs a Microsoft account to generate the verification token.
 - **Granting the `workflow` scope** so the IndexNow auto-ping workflow can be pushed (see section 2).
 
 
