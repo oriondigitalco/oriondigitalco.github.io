@@ -9,3 +9,7 @@ test-results/
 credentials_vault.json
 dubai_real_estate_prospects.csv
 dubai_outreach_templates.md
+
+# Claude Code local tooling (never commit)
+.claude/
+seo-reports/outreach-send-log.json
