@@ -1,7 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const rootDir = path.resolve("c:/Users/Lenovo/Downloads/New Project/orion-digital");
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const files = [
   "index.html",
   "about.html",

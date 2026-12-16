@@ -26,6 +26,24 @@
       "status": "LIVE",
       "verified_via_gmail": true,
       "timestamp": "2026-12-11T14:40:30+05:30"
+    },
+    {
+      "domain": "workingment.com",
+      "live_url": "https://oriondigitalco.github.io/portfolio/workingment.html",
+      "anchor_type": "client_case_study_outbound_link",
+      "status": "OUTBOUND_LIVE",
+      "verified_via_gmail": false,
+      "note": "ORION case study links to workingment.com. Reciprocal credit requested via email to admin@workingment.com on 2026-12-16 (footer credit + YouTube links shelf + LinkedIn company page).",
+      "timestamp": "2026-12-16T00:00:00+05:30"
+    },
+    {
+      "domain": "instagram.com/datawithdeepankar",
+      "live_url": "https://oriondigitalco.github.io/portfolio/datawithdeepankar.html",
+      "anchor_type": "client_case_study_outbound_link",
+      "status": "OUTBOUND_LIVE",
+      "verified_via_gmail": false,
+      "note": "ORION case study links to the DataWithDeepankar Instagram profile. No public email exists; reciprocal credit request must be sent via Instagram DM @datawithdeepankar or YouTube @deepankarpathak983.",
+      "timestamp": "2026-12-16T00:00:00+05:30"
     }
   ]
 }

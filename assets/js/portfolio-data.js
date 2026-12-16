@@ -24,6 +24,8 @@
         { value: "60 → 7,000+", label: "Organic Follower Growth (Client-Reported)" },
         { value: "2.5M+", label: "Total Campaign Reach (Client-Reported)" }
       ],
+      clientUrl: "https://www.instagram.com/datawithdeepankar/",
+      clientUrlLabel: "Follow DataWithDeepankar",
       galleryNote: "Monochrome editorial case study showcase highlighting strategy, content structure, and execution."
     },
     {
@@ -45,6 +47,8 @@
         { value: "18,000+", label: "Managed Community Followers (Client-Reported)" },
         { value: "2M+", label: "Total Campaign Reach (Client-Reported)" }
       ],
+      clientUrl: "https://workingment.com/",
+      clientUrlLabel: "Visit Workingment",
       galleryNote: "Monochrome editorial case study showcase highlighting strategy, content structure, and execution."
     },
     {

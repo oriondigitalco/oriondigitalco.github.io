@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import { fileURLToPath } from "node:url";
 
-const rootDir = path.resolve("c:/Users/Lenovo/Downloads/New Project/orion-digital");
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE_URL = "https://oriondigitalco.github.io";
 const OG_IMAGE = `${SITE_URL}/assets/images/og-cover.png`;
 
@@ -1096,7 +1097,16 @@ for (const p of PORTFOLIO) {
               <div class="pillar-card">
                 <h3>Project Gallery</h3>
                 <p style="margin-top: 0.5rem; color: var(--fg-muted);">${esc(p.galleryNote)}</p>
-              </div>
+              </div>${
+                p.clientUrl
+                  ? `
+              <div class="pillar-card">
+                <h3>Client</h3>
+                <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Visit ${esc(p.title)} directly to see the live brand and platform this engagement supports.</p>
+                <a class="btn btn--sm btn--outline-light" href="${esc(p.clientUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.clientUrlLabel || "Visit Client Site")} &nearr;</a>
+              </div>`
+                  : ""
+              }
               <div class="pillar-card">
                 <h3>Start a Similar Project</h3>
                 <p style="margin-top: 0.5rem; margin-bottom: 1rem; color: var(--fg-muted);">Looking for similar results for your business? Explore our full service catalogue or book a free consultation.</p>

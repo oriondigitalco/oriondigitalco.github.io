@@ -2,8 +2,9 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
+import { fileURLToPath } from "node:url";
 
-const rootDir = path.resolve("c:/Users/Lenovo/Downloads/New Project/orion-digital");
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const screenshotsDir = path.join(rootDir, "screenshots");
 fs.mkdirSync(screenshotsDir, { recursive: true });
 
