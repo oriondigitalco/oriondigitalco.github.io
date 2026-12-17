@@ -122,23 +122,52 @@ async function getAccessToken() {
 
 function buildRawMessage({ to, subject, body }) {
   const messageId = `<${Date.now()}.${Math.random().toString(36).slice(2, 10)}@oriondigitalco.github.io>`;
+
+  // RFC 2047 encode the Subject so non-ASCII characters (em-dashes, curly
+  // quotes) in a subject line survive. Pure-ASCII subjects stay readable.
+  const subjectHeader = /[^\x00-\x7F]/.test(subject)
+    ? `Subject: =?UTF-8?B?${Buffer.from(subject, "utf8").toString("base64")}?=`
+    : `Subject: ${subject}`;
+
   const headers = [
     `From: "${SENDER_NAME}" <${SENDER}>`,
     `To: ${to}`,
-    `Subject: ${subject}`,
+    subjectHeader,
     `Date: ${new Date().toUTCString()}`,
     `Message-ID: ${messageId}`,
     "MIME-Version: 1.0",
     'Content-Type: text/plain; charset="UTF-8"',
-    "Content-Transfer-Encoding: 8bit",
+    "Content-Transfer-Encoding: base64",
     `Reply-To: ${SENDER}`,
   ];
-  const raw = headers.join("\r\n") + "\r\n\r\n" + body.replace(/\r?\n/g, "\r\n");
+
+  // Base64 the body rather than sending 8-bit bytes: Gmail rejects raw
+  // non-ASCII bytes in the header block, and base64 keeps every line of the
+  // raw message 7-bit clean.
+  const bodyB64 = Buffer.from(body.replace(/\r?\n/g, "\r\n"), "utf8").toString("base64");
+  const raw = headers.join("\r\n") + "\r\n\r\n" + bodyB64;
   return Buffer.from(raw, "utf8").toString("base64url");
 }
 
 async function sendEmail(token, prospect) {
-  const raw = buildRawMessage(prospect);
+  // The prospect record uses `email`; buildRawMessage expects `to`.
+  const to = prospect.email;
+  if (typeof to !== "string" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) {
+    throw new Error(`refusing to send: invalid or missing recipient address (${JSON.stringify(to)})`);
+  }
+  const raw = buildRawMessage({
+    to,
+    subject: prospect.subject,
+    body: prospect.body,
+  });
+
+  // Verify the composed header before hitting the API. A malformed "To:"
+  // otherwise fails only after the request is sent, which is slow to debug.
+  const header = Buffer.from(raw, "base64url").toString("utf8").split("\r\n\r\n")[0];
+  if (!new RegExp(`^To: ${to.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`, "m").test(header)) {
+    throw new Error(`refusing to send: composed To header does not match ${to}`);
+  }
+
   return post(
     "https://gmail.googleapis.com",
     "/gmail/v1/users/me/messages/send",
