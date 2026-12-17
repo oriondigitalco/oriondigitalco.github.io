@@ -735,3 +735,53 @@ Founder, ORION.DIGITAL
 **Bounced (mailbox does not exist — address still published on their site):** `info@teilmann.ae` (#52), `admin@workingment.com` (#60). Correct addresses being researched.
 **Also previously bounced (batch 4):** `info@helpmeclean.ae` (#36) — their MX is Google Workspace but that mailbox no longer exists; their site still lists it.
 **Not emailed — no public email exists:** #61 DataWithDeepankar (Instagram DM script only, see the section above).
+
+
+### Bounced Address Recovery — Workingment (#60) & Teilmann Properties (#52)
+
+Both businesses still publish only the address that bounced. Verified by crawling every page of both sites: Workingment lists `admin@workingment.com` on the home, about, contact and privacy pages; Teilmann lists `info@teilmann.ae` on every page including `/contact`. Neither has a second email, a contact form for enquiries, or an email in their social profiles. Their live channels are:
+
+| Business | Live channel | Detail |
+| :--- | :--- | :--- |
+| Workingment | **WhatsApp** | `+44 7454 451020` (linked as `wa.me/447454451020` on their own site; verified HTTP 200) |
+| Workingment | Instagram | `@workingment_` (18.7K followers, verified) |
+| Teilmann Properties | **Phone / WhatsApp** | `+971 58 528 1571` — their `/contact` page is labelled "Phone / WhatsApp:" (verified HTTP 200 on `wa.me/971585281571`) |
+| Teilmann Properties | Instagram / LinkedIn | `@teilmannproperties` · `linkedin.com/company/teilmann-properties` |
+| Teilmann Properties | Facebook / X / YouTube | `/teilmannproperties` · `@TeilmannAE` · `@teilmannproperties` |
+
+**Workingment — WhatsApp message:**
+```text
+Hi Workingment team — Saqlain here from ORION.DIGITAL.
+
+We've been handling your social media management, educational content campaigns and reels for a while now, and the 2M+ organic views across your YouTube and Instagram came out of that work together.
+
+Two small things I'd like to ask for:
+
+1. A line in your website footer crediting the studio behind your content — something like "Social media content by ORION.DIGITAL" linking to https://oriondigitalco.github.io/. It would sit alongside the existing "Powered by Beetle Dynamics" credit.
+
+2. If you'd like to add us, your YouTube channel's links shelf and your LinkedIn company page both have a slot we could use for a studio credit too.
+
+Neither is urgent, and we're happy to start with just the footer line. Would that be alright?
+
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/portfolio/workingment.html
+```
+
+**Teilmann Properties — WhatsApp message:**
+```text
+Hi Henrik / Teilmann team — Saqlain here from ORION.DIGITAL.
+
+I came across teilmann.ae and your positioning — independent, data-driven, never volume-driven — is a refreshing position in Dubai's off-plan market.
+
+That philosophy is usually undermined by generic ad accounts that chase volume anyway. We build community-level Meta and Google campaigns that target off-plan buyers by area and project, so the reporting reflects your actual positioning instead of a volume dashboard. Market reports and investor material make strong short-form Reels too, and perform well without needing a "high volume" look.
+
+ORION.DIGITAL (https://oriondigitalco.github.io/uae/) runs everything on transparent modular tiers with 100% account ownership. Would you be open to a brief look at how we would structure a community-level campaign for you?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/real-estate-marketing/
+```
+
+**Note on the third bounce:** `info@helpmeclean.ae` (#36, batch 4) — their MX is Google Workspace but that mailbox no longer exists, and their site still lists it. Their contact page shows a phone `+971 56 939 9609`. A working email address for them needs to come from the owner, since every published route on their site resolves to a dead mailbox.
