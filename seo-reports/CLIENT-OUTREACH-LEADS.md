@@ -702,3 +702,36 @@ Founder, ORION.DIGITAL
 
 ---
 
+---
+
+## Batch 5 Sent Log (`2026-12-17`, Sender: `connectwithoriondigital@gmail.com`)
+
+**21 emails sent · 19 delivered · 2 bounced.** Every address below was read directly from the company's own website before sending. Sends were paced 45 seconds apart via the Gmail API.
+
+| # | Business | Email | Status | Message ID |
+| :--- | :--- | :--- | :--- | :--- |
+| 40 | CleanGreat | `hello@cleangreat.co.uk` | Sent | `1a284e71cbe1e9be` |
+| 41 | Kidd's Clean | `enquiries@kiddsclean.co.uk` | Sent | `1a284e7d5e8f7147` |
+| 42 | Step Three Construction | `sarah@step3construction.co.uk` | Sent | `1a284e886d6142e6` |
+| 43 | Bristol Plumbing & Heating | `info@bristol-plumbing.com` | Sent | `1a284e93bfe228d1` |
+| 44 | Kōwhai Cleaning | `ryan@kowhaicleaning.co.nz` | Sent | `1a284e9ec4945edc` |
+| 45 | Rise Residential | `ben@riseresidential.co.nz` | Sent | `1a284eaa1eb3feb7` |
+| 46 | House Cleaners Wellington | `info@housecleanerswellington.co.nz` | Sent | `1a284eb564e5a0ef` |
+| 47 | Adelaide Property Renovations | `build@aproperty.net.au` | Sent | `1a284ec085d97013` |
+| 48 | Enter Constructions | `nick@enterconstructions.com.au` | Sent | `1a284ecbcec3a4fe` |
+| 49 | Gold Coast Cleans | `info@goldcoastcleans.com.au` | Sent | `1a284ed6e64d0fd9` |
+| 50 | MENE Real Estate | `contact@menerealestate.com` | Sent | `1a284ee23451f141` |
+| 51 | Realty Force Real Estate Brokers | `admin@realty-force.com` | Sent | `1a284eed6546e6d9` |
+| 52 | Teilmann Properties | `info@teilmann.ae` | Bounced — mailbox does not exist | `1a284ef8a34f50ce` |
+| 53 | Rady Interior | `info@radyinterior.ae` | Sent | `1a284f03c2ab024e` |
+| 54 | JAR Tech Interiors | `info@jartech.ae` | Sent | `1a284f10528f8f67` |
+| 55 | Roots Reno | `info@rootsreno.com` | Sent | `1a284f1bb6843563` |
+| 56 | Alama Realty | `info@aalama.com` | Sent | `1a284f26c47e373f` |
+| 57 | YOF Contracting Group | `info@yof.sa` | Sent | `1a284f31e1c3ab6c` |
+| 58 | MMT Cleaning Services | `info@mmt-om.com` | Sent | `1a284f3d2fa6ebd1` |
+| 59 | Gracia Projects LLC | `business@graciaoman.com` | Sent | `1a284f487460c50e` |
+| 60 | Workingment | `admin@workingment.com` | Bounced — mailbox does not exist | `1a284f5419d18bb7` |
+
+**Bounced (mailbox does not exist — address still published on their site):** `info@teilmann.ae` (#52), `admin@workingment.com` (#60). Correct addresses being researched.
+**Also previously bounced (batch 4):** `info@helpmeclean.ae` (#36) — their MX is Google Workspace but that mailbox no longer exists; their site still lists it.
+**Not emailed — no public email exists:** #61 DataWithDeepankar (Instagram DM script only, see the section above).
