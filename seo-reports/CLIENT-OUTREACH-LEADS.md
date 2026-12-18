@@ -785,3 +785,574 @@ https://oriondigitalco.github.io/industries/real-estate-marketing/
 ```
 
 **Note on the third bounce:** `info@helpmeclean.ae` (#36, batch 4) — their MX is Google Workspace but that mailbox no longer exists, and their site still lists it. Their contact page shows a phone `+971 56 939 9609`. A working email address for them needs to come from the owner, since every published route on their site resolves to a dead mailbox.
+
+---
+
+## Inbox Check (`2026-12-18`, `connectwithoriondigital@gmail.com`)
+
+- Inbox: `22` messages. **No client replies.**
+- Bounces: `admin@workingment.com` (#60), `info@teilmann.ae` (#52), `info@helpmeclean.ae` (#36) — all already logged above.
+- Delivery delay notice: `info@bristol-plumbing.com` (#43) — temporary problem, Gmail retries for 67 more hours.
+- The rest are platform notifications (Medium, Google, Behance, Adobe) and the Gmail test send.
+
+---
+
+## Batch 6 — Short Outreach (`2026-12-18`, Sender: `connectwithoriondigital@gmail.com`)
+
+**29 verified businesses** (UK / NZ / AU / UAE). Every email was read directly from the company's own website and re-checked by fetching the page on `2026-12-18`. None overlaps with prospects #1–#61. Each email is 3–4 lines.
+
+### Batch 6 Index
+
+| # | Business | Market | Website | Contact Email |
+| :--- | :--- | :--- | :--- | :--- |
+| 62 | Quest Clean Ltd | Manchester, UK | `questclean.co.uk` | `info@questclean.co.uk` |
+| 63 | Adelivia Cleaning Services | Manchester, UK | `adelivia.co.uk` | `info@adelivia.co.uk` |
+| 64 | Renew & Restore Bristol | Bristol, UK | `rrbristol.com` | `info@rrbristol.com` |
+| 65 | Cube Side Ltd | Glasgow, UK | `cubeside.co.uk` | `info@cubeside.co.uk` |
+| 66 | Neart Construction | Cardiff, UK | `neartconstruction.co.uk` | `info@neartconstruction.co.uk` |
+| 67 | The Domestic Cleaning Company | Nottingham, UK | `domesticcleaningcompany.co.uk` | `info@domesticcleaningcompany.co.uk` |
+| 68 | Tidy Touch Cleaning and Organising Co. Ltd | Southampton, UK | `tidytouch-cleaning.co.uk` | `info@tidytouch-cleaning.co.uk` |
+| 69 | Birmingham Heating Ltd | Birmingham, UK | `birminghamheatingltd.co.uk` | `info@birminghamheatingltd.co.uk` |
+| 70 | AGJ Construction | Auckland, NZ | `agjconstruction.co.nz` | `abhi@agjconstruction.co.nz` |
+| 71 | G Donaldson Builders | Auckland, NZ | `gdbuilders.co.nz` | `gary@gdbuilders.co.nz` |
+| 72 | DT Plumbing | Wellington, NZ | `dtplumbing.co.nz` | `derek@dtplumbing.co.nz` |
+| 73 | Flush & Flow | Christchurch, NZ | `flushandflow.co.nz` | `jorden@flushandflow.co.nz` |
+| 74 | Swift Builders & Contractors | Christchurch, NZ | `swiftbuilders.co.nz` | `sbc@swiftbuilders.co.nz` |
+| 75 | The Kitchen Zone | Tauranga, NZ | `thekitchenzone.co.nz` | `design@thekitchenzone.co.nz` |
+| 76 | Chrome Electrical | Dunedin, NZ | `chromeelectrical.co.nz` | `info@chromeelectrical.co.nz` |
+| 77 | Honest Electrical | Dunedin, NZ | `honestelectrical.co.nz` | `tim@honestelectrical.co.nz` |
+| 78 | HK Elite Building Group | Sydney, AU | `hkelitebuildinggroup.com.au` | `hello@hkelitebuildinggroup.com.au` |
+| 79 | Monte Build | Sydney, AU | `montebuild.com.au` | `info@montebuild.com.au` |
+| 80 | Brisbane Metro Builders Clean | Brisbane, AU | `bmbclean.com.au` | `admin@bmbclean.com.au` |
+| 81 | Dani Louis Design | Brisbane, AU | `danilouisdesign.com.au` | `info@danilouisdesign.com.au` |
+| 82 | CIER Group | Perth, AU | `ciergroup.com.au` | `info@ciergroup.com.au` |
+| 83 | Simms Services | Adelaide, AU | `simmsservices.com.au` | `info@simmsservices.com.au` |
+| 84 | Bradley Trade Services | Adelaide, AU | `bradleytradeservices.com.au` | `info@bradleytradeservices.com.au` |
+| 85 | Houzon Real Estate Broker LLC | Dubai, UAE | `houzon.com` | `info@houzon.com` |
+| 86 | Iznik Properties | Dubai, UAE | `iznikproperties.com` | `info@iznikproperties.com` |
+| 87 | KKA Cleaning Services | Dubai, UAE | `kkacleaningservices.com` | `info@kkacleaningservices.com` |
+| 88 | Sayed Abbas Technical Services | Dubai, UAE | `satservices.ae` | `info@satservices.ae` |
+| 89 | Zale Interior | Dubai, UAE | `zaleinterior.com` | `info@zaleinterior.com` |
+| 90 | EFC Fitout Contracting | Dubai, UAE | `efcfitout.ae` | `info@efcfitout.ae` |
+
+### 62. Quest Clean Ltd (`info@questclean.co.uk`)
+**Subject:** More direct Manchester cleaning bookings for Quest Clean
+```text
+Hi Quest Clean team,
+
+I came across questclean.co.uk and your office, end-of-tenancy and after-builders cleaning across Bolton, Bury, Rochdale and Cheadle.
+
+"After builders cleaning Manchester" is a high-value search, and one page per service and town usually turns it into direct bookings without aggregator fees.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we build that on modular packages with full account ownership. Would a quick local visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 63. Adelivia Cleaning Services (`info@adelivia.co.uk`)
+**Subject:** Suburb pages for Adelivia's Salford and Bolton coverage
+```text
+Hi Adelivia team,
+
+I visited adelivia.co.uk and saw your domestic and commercial cleaning across Walkden, Worsley, Swinton, Eccles, Bolton and Salford.
+
+Each of those areas is its own search ("cleaners Worsley", "end of tenancy cleaning Salford"), and a dedicated page per area with Google Ads pointed at it is usually the fastest way to win direct bookings.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we set this up on transparent modular packages with 100% account ownership. Happy to send a quick visibility check for your top areas.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 64. Renew & Restore Bristol (`info@rrbristol.com`)
+**Subject:** Bristol extension enquiries for Renew & Restore
+```text
+Hi Renew & Restore team,
+
+I came across rrbristol.com and your extensions, full-house renovations and structural alterations, including foundations up to three metres deep.
+
+Homeowners searching "house extension Bristol" or "structural alterations Bristol" are ready to talk — a focused landing page per service with Google Ads on those exact terms usually brings direct enquiries instead of portal leads.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we handle the pages and the ads on modular packages with full account ownership. Would a short visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 65. Cube Side Ltd (`info@cubeside.co.uk`)
+**Subject:** Bathroom and kitchen refurbishment leads for Cube Side
+```text
+Hi Cube Side team,
+
+I visited cubeside.co.uk and saw your bathrooms, kitchens and full refurbishments across Clydebank and Glasgow, plus joinery and groundworks.
+
+"Bathroom refurbishment Glasgow" is a busy search where before-and-after photos and short video decide who gets the call — a focused page per service plus Google Ads on those terms is usually the quickest win.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we build both on transparent modular tiers with full account ownership. Happy to share a quick 3-point check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 66. Neart Construction (`info@neartconstruction.co.uk`)
+**Subject:** Loft conversion and extension searches across Cardiff and Newport
+```text
+Hi Neart Construction team,
+
+I came across neartconstruction.co.uk and your extensions, loft conversions, renovations and bespoke joinery across Cardiff, Penarth, Barry, Newport and Bridgend.
+
+"Loft conversion Cardiff" and "house extension Newport" are separate searches with separate intent, and a town page for each with matching Google Ads usually beats one broad campaign.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we set this up on modular packages with 100% account ownership. Would a quick visibility check for your main towns be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 67. The Domestic Cleaning Company (`info@domesticcleaningcompany.co.uk`)
+**Subject:** End-of-tenancy and builders clean leads for Nottingham
+```text
+Hi Domestic Cleaning Company team,
+
+I visited domesticcleaningcompany.co.uk and saw you have run since 2007, covering end-of-tenancy, builders', extreme cleaning and carpet and upholstery work in Nottingham.
+
+Those are the highest-value cleaning searches in the city, and dedicated pages for each service with Google Ads on exact terms usually fill the calendar without lead-reseller fees.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we build this on transparent modular packages with full account ownership. Happy to send a quick local visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 68. Tidy Touch Cleaning and Organising Co. Ltd (`info@tidytouch-cleaning.co.uk`)
+**Subject:** Airbnb and post-refurbishment cleaning leads in Southampton
+```text
+Hi Tidy Touch team,
+
+I came across tidytouch-cleaning.co.uk and your work across homes, Airbnb properties, offices, restaurants and hospitals in Southampton.
+
+Airbnb turnover and post-refurbishment cleaning are two searches with steady demand and less competition than general domestic cleaning — separate pages and Google Ads for each usually bring direct repeat bookings.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we handle the pages and campaigns on modular tiers with full account ownership. Would a short visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 69. Birmingham Heating Ltd (`info@birminghamheatingltd.co.uk`)
+**Subject:** Boiler and central heating leads for Birmingham Heating
+```text
+Hi Birmingham Heating team,
+
+I visited birminghamheatingltd.co.uk and saw your central heating, gas and plumbing work, with Gas Safe registration and Blue Flame and City & Guilds accreditation.
+
+When a boiler breaks, homeowners search "boiler repair Birmingham" and call the first credible result — a fast service page per job type plus tightly targeted Google Ads is usually what wins that call.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/united-kingdom/) we set this up on transparent modular packages with 100% account ownership. Happy to share a quick 3-point check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/united-kingdom/
+connectwithoriondigital@gmail.com
+```
+
+### 70. AGJ Construction (`abhi@agjconstruction.co.nz`)
+**Subject:** North Shore renovation and recladding enquiries for AGJ
+```text
+Hi AGJ Construction team,
+
+I came across agjconstruction.co.nz and your renovations, extensions, recladding, new homes and decks across Birkenhead, Chatswood, Takapuna and Albany.
+
+Recladding and extension searches on the North Shore are suburb-led, so a page per service and suburb with Google Ads on those terms usually brings direct enquiries rather than builder-marketplace leads.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we build this on modular packages with 100% account ownership. Would a quick local visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 71. G Donaldson Builders (`gary@gdbuilders.co.nz`)
+**Subject:** Architectural build enquiries in Howick, Whitford and Maraetai
+```text
+Hi Gary and team,
+
+I visited gdbuilders.co.nz and saw your four-builder team in Beachlands, with architectural builds, new builds and renovations across Howick, Whitford, Maraetai and Clevedon.
+
+Architectural builds are high-value and searched by area — a page per suburb with project photos and Google Ads on "architectural builder Auckland" style terms usually brings better-fit enquiries.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we set this up on transparent modular tiers with full account ownership. Happy to send a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 72. DT Plumbing (`derek@dtplumbing.co.nz`)
+**Subject:** Plumbing and pre-purchase inspection leads across Wellington
+```text
+Hi Derek,
+
+I came across dtplumbing.co.nz and your plumbing, gasfitting and drainlaying work from Porirua through Wellington City to Pukerua Bay and Upper Hutt, including hot water and pre-purchase inspections.
+
+Pre-purchase plumbing inspections and hot-water repairs are searched by suburb and often go to whoever ranks first in Maps and Search — a page per service and suburb plus a tuned Google Business Profile usually lifts those calls.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we handle this on modular packages with 100% account ownership. Would a short visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/new-zealand/
+connectwithoriondigital@gmail.com
+```
+
+### 73. Flush & Flow (`jorden@flushandflow.co.nz`)
+**Subject:** Christchurch plumbing leads for Flush & Flow
+```text
+Hi Jorden,
+
+I visited flushandflow.co.nz and saw your family-owned plumbing and gasfitting work across Opawa, Cashmere, Sumner and Rolleston.
+
+Plumbing searches are urgent and local — "plumber Cashmere" or "gasfitter Rolleston" — so a page per suburb with Google Ads on those exact terms is usually the fastest way to turn searches into calls.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we build this on transparent modular packages with full account ownership. Happy to send a quick local visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/new-zealand/
+connectwithoriondigital@gmail.com
+```
+
+### 74. Swift Builders & Contractors (`sbc@swiftbuilders.co.nz`)
+**Subject:** House levelling and renovation enquiries in Christchurch
+```text
+Hi Swift Builders team,
+
+I came across swiftbuilders.co.nz and your 35+ years of renovations, house levelling, project management and carpentry across New Brighton, Parklands, Sumner and Cashmere.
+
+House levelling is a specialist search with little competition and high job value — a focused page for it, plus suburb pages and Google Ads on exact terms, usually brings enquiries that are ready to book.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we set this up on modular tiers with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 75. The Kitchen Zone (`design@thekitchenzone.co.nz`)
+**Subject:** Kitchen design enquiries across Tauranga and Papamoa
+```text
+Hi Kitchen Zone team,
+
+I visited thekitchenzone.co.nz and saw your kitchen, laundry and vanity design and install work across Tauranga, Papamoa and Mount Maunganui since 1993.
+
+Kitchen buyers search by area and style — "kitchen design Tauranga", "kitchen renovation Papamoa" — and a page per area with project photos and Google Ads on those terms usually fills the design calendar.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we build this on transparent modular packages with full account ownership. Happy to send a quick local visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 76. Chrome Electrical (`info@chromeelectrical.co.nz`)
+**Subject:** EV charger and rewire leads for Chrome Electrical Dunedin
+```text
+Hi Chrome Electrical team,
+
+I came across chromeelectrical.co.nz and your residential work across Dunedin — renovations, EV charging and rewires — plus light-commercial Test & Tag.
+
+EV charger installation and rewires are growing searches with high job value, and a dedicated page for each with Google Ads on exact terms usually brings direct enquiries.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we set this up on modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/new-zealand/
+connectwithoriondigital@gmail.com
+```
+
+### 77. Honest Electrical (`tim@honestelectrical.co.nz`)
+**Subject:** New build and heat pump leads across Otago for Honest Electrical
+```text
+Hi Tim,
+
+I visited honestelectrical.co.nz and saw your new builds, renovations, heating and ventilation work, EV charger installation and safety inspections across Dunedin and wider Otago.
+
+Heat pump and ventilation searches peak by season and by suburb, so a page per service with Google Ads on those terms usually keeps the calendar full between new-build jobs.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/new-zealand/) we handle this on transparent modular tiers with full account ownership. Happy to send a quick local visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/new-zealand/
+connectwithoriondigital@gmail.com
+```
+
+### 78. HK Elite Building Group (`hello@hkelitebuildinggroup.com.au`)
+**Subject:** Bathroom and extension leads across St George and Sutherland Shire
+```text
+Hi HK Elite team,
+
+I came across hkelitebuildinggroup.com.au and your bathrooms, kitchens, home extensions, pergolas and decking across Ramsgate, St George, Sutherland Shire and the Eastern Suburbs.
+
+Bathroom and extension searches in Sydney are suburb-led and expensive to waste — a page per service and area with Google Ads on exact terms usually lowers cost per enquiry.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we build this on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 79. Monte Build (`info@montebuild.com.au`)
+**Subject:** Renovation enquiries for Monte Build across Sydney
+```text
+Hi Monte Build team,
+
+I visited montebuild.com.au and saw your 22+ years of renovations, extensions, decks and commercial maintenance from the Lower North Shore to Sutherland Shire.
+
+Renovation buyers compare two or three builders, so ranking for "renovation builder" in your suburbs with a fast project page and Google Ads on exact terms is usually what gets you on that shortlist.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we set this up on modular tiers with 100% account ownership. Happy to send a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 80. Brisbane Metro Builders Clean (`admin@bmbclean.com.au`)
+**Subject:** Builder clean leads from Caboolture to the Gold Coast
+```text
+Hi BMB Clean team,
+
+I came across bmbclean.com.au and saw your builders cleans, insurance-repair cleaning and office cleaning from Caboolture to the Gold Coast since 2016.
+
+Builders cleans and insurance-repair work are searched by area and by trade — a page per region with Google Ads on "builders clean Brisbane" style terms usually brings steady work from builders and insurers directly.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we build this on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 81. Dani Louis Design (`info@danilouisdesign.com.au`)
+**Subject:** Interior design enquiries in Teneriffe and Kangaroo Point
+```text
+Hi Dani,
+
+I visited danilouisdesign.com.au and saw your interior design and styling work from single rooms to full residential fit-outs across Teneriffe, Kangaroo Point and Auchenflower.
+
+Interior design clients search by suburb and by service ("interior designer Brisbane", "home styling Brisbane"), so a page per service with your best project photos and Google Ads on those terms usually brings better-fit enquiries.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we handle this on modular tiers with 100% account ownership. Happy to send a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 82. CIER Group (`info@ciergroup.com.au`)
+**Subject:** Structural repair and extension leads for CIER Group in Perth
+```text
+Hi CIER Group team,
+
+I came across ciergroup.com.au and saw your renovations, extensions, structural repairs and load-bearing wall removal across Perth, with engineering and permits arranged.
+
+Structural repairs and wall removal are specialist searches with high job value — a focused page for each service plus Google Ads on exact terms usually brings enquiries that are ready to quote.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we set this up on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 83. Simms Services (`info@simmsservices.com.au`)
+**Subject:** Builders clean and strata cleaning leads in northern Adelaide
+```text
+Hi Simms Services team,
+
+I visited simmsservices.com.au and saw your cleaning and property maintenance work — builders cleans, strata cleaning, pressure washing and minor repairs — across Salisbury, Mawson Lakes and Modbury.
+
+Combining cleaning with maintenance is a strong offer, and a page per service and northern suburb with Google Ads on exact terms usually turns it into direct bookings from builders and strata managers.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we build this on modular packages with 100% account ownership. Happy to send a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 84. Bradley Trade Services (`info@bradleytradeservices.com.au`)
+**Subject:** Renovation and maintenance leads for Bradley Trade Services
+```text
+Hi Bradley Trade Services team,
+
+I came across bradleytradeservices.com.au and saw your residential and commercial building, renovation, painting and maintenance work from your St Marys showroom.
+
+Having a showroom is a real advantage online — pairing it with service pages for renovation, painting and maintenance plus Google Ads on exact terms usually brings direct enquiries instead of marketplace leads.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we set this up on transparent modular tiers with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+### 85. Houzon Real Estate Broker LLC (`info@houzon.com`)
+**Subject:** Community-level buyer leads for Houzon Real Estate
+```text
+Hi Houzon team,
+
+I came across houzon.com and saw your sales, rentals, off-plan and property management work across Dubai Creek Harbour, Dubai Hills Estate and Downtown Dubai.
+
+Dubai buyers search by community, so one Google Search campaign per community with a matching landing page and short 9:16 walkthrough Reels usually produces cleaner buyer enquiries than one broad campaign.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we build this on transparent modular packages with 100% account ownership. Would a 10-minute look at a community-level plan be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/real-estate-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 86. Iznik Properties (`info@iznikproperties.com`)
+**Subject:** Per-community campaigns for Iznik Properties
+```text
+Hi Iznik Properties team,
+
+I visited iznikproperties.com and saw your buying, selling, leasing and investment advisory work across Downtown, Dubai Marina, JVC, Palm Jumeirah, Business Bay and Arabian Ranches.
+
+Each of those communities is a separate search with its own buyer intent — running one ad group per community with a matching page and short Reels usually lowers cost per qualified enquiry.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we handle this on modular tiers with full account ownership. Happy to share a short 3-point visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/real-estate-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 87. KKA Cleaning Services (`info@kkacleaningservices.com`)
+**Subject:** Villa and deep clean leads across Dubai communities
+```text
+Hi KKA Cleaning team,
+
+I came across kkacleaningservices.com and saw your home, villa, office and commercial cleaning, including move-in and deep cleans, across JVC, Business Bay, Dubai Marina and Arabian Ranches.
+
+"Villa cleaning Dubai Marina" and "deep cleaning JVC" are separate searches — a page per community with Google Ads on those terms and before/after Reels usually brings direct bookings without aggregator fees.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we set this up on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/cleaning-services-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 88. Sayed Abbas Technical Services (`info@satservices.ae`)
+**Subject:** Fit-out and cleaning leads for Sayed Abbas Technical Services
+```text
+Hi Sayed Abbas team,
+
+I visited satservices.ae and saw your 25+ years in the UAE across cleaning, maintenance, fit-out and interior design, with clients including Dubai Customs, DHA and DP World.
+
+That client list is strong proof for commercial buyers — turning it into a dedicated fit-out page and LinkedIn/Google campaigns aimed at facilities managers usually brings larger contracts than general cleaning ads.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we handle this on modular tiers with 100% account ownership. Happy to share a short visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/uae/
+connectwithoriondigital@gmail.com
+```
+
+### 89. Zale Interior (`info@zaleinterior.com`)
+**Subject:** Turning Zale Interior's fit-out projects into steady enquiries
+```text
+Hi Zale Interior team,
+
+I came across zaleinterior.com and saw your turnkey and office fit-outs, villa renovations, flooring and custom joinery across Dubai, Sharjah and Ajman.
+
+Your villa fit-out in Sharjah and salon fit-out in Dubai are exactly the projects buyers want to see — short 9:16 before-and-after Reels plus Google Ads on "office fit-out Dubai" style terms usually turn that work into enquiries.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we build this on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 90. EFC Fitout Contracting (`info@efcfitout.ae`)
+**Subject:** Fit-out leads for EFC across Dubai and Abu Dhabi
+```text
+Hi EFC Fitout team,
+
+I visited efcfitout.ae and saw your residential, retail, F&B and office fit-outs with in-house joinery, including Jebel Ali Free Zone offices, City Walk 2 and AlBnyan Tower.
+
+In-house joinery is a real differentiator for fit-out buyers, and pairing project Reels with Google Ads on "office fit-out Dubai" and "retail fit-out Abu Dhabi" style terms usually brings better-qualified briefs.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we set this up on modular tiers with 100% account ownership. Happy to share a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
+connectwithoriondigital@gmail.com
+```
