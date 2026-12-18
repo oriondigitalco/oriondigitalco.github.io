@@ -1448,3 +1448,4 @@ connectwithoriondigital@gmail.com
 - **Cube Side Ltd (#65)** — `info@cubeside.co.uk` is the only address on the site. Its MX points to Namecheap forwarding (`eforward1-5.registrar-servers.com`) and the bounce says the remote server is misconfigured. Alternate route: WhatsApp `+44 7459 105842` (`wa.me/447459105842`).
 - **HK Elite Building Group (#78)** — `hello@hkelitebuildinggroup.com.au` is the only address on the site. The domain uses Google Workspace MX but the mailbox does not exist. Alternate route: phone `+61 420 555 002`.
 - **Tarmeem (`tarmeem.om`)** — the domain does not resolve (no DNS). Not sent.
+- **FDS Middle East (#91)** — `hello@fds-me.com` bounced (remote server misconfigured). Recovery sent `2026-12-18` to `info@fds-me.com` (message id `1a289bbebc57ccf2`). Alternate addresses also published: `sales@fds-me.com`. WhatsApp `+971 4 269 1080` (`wa.me/97142691080`).
