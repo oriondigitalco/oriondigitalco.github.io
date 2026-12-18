@@ -35,6 +35,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 ## 2. Bing Webmaster Tools & IndexNow
 - [x] **All 60 URLs submitted to IndexNow** (`2026-12-16`): a single payload covering every URL in the live `sitemap.xml` was POSTed to `https://api.indexnow.org/indexnow` and returned **HTTP 200**. Response headers confirm the endpoint is served from Microsoft Edge infrastructure (`x-msedge-ref`, `BOM01EDGE0819`) — this is the genuine Microsoft/Bing IndexNow pipeline. The key file `oriondigitalco.txt` resolves publicly at HTTP `200`, so the key validates for every recipient.
 - [x] **Yandex sitemap ping** (`2026-12-18`): `https://yandex.com/ping?sitemap=...` returned HTTP `200`.
+- [x] **IndexNow re-ping** (`2026-12-18`): `11` updated URLs (3 new guides + homepage + 7 country pages) POSTed to `https://api.indexnow.org/indexnow` — HTTP `200`.
 - [ ] **Bing Webmaster Tools property setup (recommended, owner action):** sign in at `https://www.bing.com/webmasters`, add `https://oriondigitalco.github.io/` (it can be imported directly from Google Search Console), and submit `https://oriondigitalco.github.io/sitemap.xml`. Verification is done by placing a generated token in one of two files at the site root — **`BingSiteAuth.xml`** (XML containing a `<User>` value) or **`msvalidate.01.txt`** (the 32-character token as plain text). Either is a one-file commit. Until the property exists, the token cannot be generated, so it cannot be pre-created.
 - [ ] **IndexNow auto-ping workflow — committed locally, push blocked:** `.github/workflows/indexnow.yml` reads the live `sitemap.xml`, builds an IndexNow payload for every URL, and POSTs it on every push to `main`. It is committed on the local branch `indexnow-workflow` (commit `78cdfac`) but **cannot be pushed from this session** — GitHub refuses to create workflow files without the `workflow` OAuth scope, and the current `gh` token only has `gist`, `read:org`, `repo`. **To publish it**, run the following once in a terminal (it opens a browser for approval), then push:
   ```powershell
@@ -57,7 +58,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 | medium.com | Editorial Article | LIVE | https://medium.com/@connectwithoriondigital/... | editorial_article_contextual_link |
 | behance.net | Creative Studio Profile + Project | LIVE | https://www.behance.net/oriondigital6 | creative_studio_profile_and_project |
 | linkedin.com | Brand Profile | LIVE | https://www.linkedin.com/in/orion-digital/ | brand_profile_website_and_about |
-| dev.to | Developer Profile | LIVE | https://dev.to/oriondigitalco | developer_profile_website_link |
+| dev.to | Developer Profile + Published Article | LIVE | https://dev.to/oriondigitalco/why-static-html-websites-cost-less-to-own-than-cheap-cms-builds-38gl | editorial_article_contextual_link |
 
 **Total Live Verified Domains:** 9  
 **Rule:** STRICT ONE-DOMAIN-ONE-BACKLINK (zero domain repetition)
@@ -72,7 +73,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 | Sortlist | https://www.sortlist.com/agency/signup | PENDING | P1 | Create studio profile |
 | DesignRush | https://www.designrush.com/agency/submit | PENDING | P1 | Find correct submit URL |
 | Agency Spotter | https://www.agencyspotter.com/ | PENDING | P1 | Claim studio profile |
-| Dev.to | https://dev.to/oriondigitalco | LIVE | P1 | ✅ Profile created + website link live (`2026-12-18`) |
+| Dev.to | https://dev.to/oriondigitalco | LIVE | P1 | ✅ Profile + contextual article live (`2026-12-18`) |
 | Hashnode | hashnode.com/@oriondigitalco | PENDING | P1 | Create profile + publish |
 | Medium | medium.com/@connectwithoriondigital | LIVE | P1 | ✅ Published 1 article |
 | Behance | behance.net/oriondigitalco | PENDING | P1 | Create profile + publish portfolio |

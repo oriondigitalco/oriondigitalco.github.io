@@ -65,12 +65,13 @@
     },
     {
       "domain": "dev.to",
-      "live_url": "https://dev.to/oriondigitalco",
-      "anchor_type": "developer_profile_website_link",
+      "live_url": "https://dev.to/oriondigitalco/why-static-html-websites-cost-less-to-own-than-cheap-cms-builds-38gl",
+      "profile_url": "https://dev.to/oriondigitalco",
+      "anchor_type": "editorial_article_contextual_link",
       "status": "LIVE",
       "verified_via_gmail": true,
-      "note": "DEV Community profile created via Google sign-in; Website URL field and bio link to https://oriondigitalco.github.io/ (verified on the live profile page).",
-      "timestamp": "2026-12-18T16:58:00+05:30"
+      "note": "DEV Community profile (Website URL + bio link to https://oriondigitalco.github.io/) plus article 'Why static HTML websites cost less to own than cheap CMS builds' with contextual link to https://oriondigitalco.github.io/insights/small-business-website-cost.html (verified HTTP 200 on 2026-12-18). One entry for dev.to only.",
+      "timestamp": "2026-12-18T18:05:00+05:30"
     },
     {
       "domain": "linkedin.com",
