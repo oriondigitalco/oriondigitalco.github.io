@@ -1915,6 +1915,91 @@ const INSIGHTS = [
       { h2: "2. Dedicated Service + Location Clarity", p: "Ensure your website clearly states what you do, which cities or suburbs you serve, and how visitors can request a quote on mobile in under two taps." },
       { h2: "3. Clean Technical Foundations", p: "Verify HTTPS, fast mobile LCP, descriptive image alt text, valid Breadcrumb and Service structured data, and a clean XML sitemap submitted to Google Search Console." }
     ]
+  },
+  {
+    slug: "small-business-website-cost",
+    lang: "en",
+    title: "How Much Does a Small Business Website Cost?",
+    metaTitle: "Small Business Website Cost Guide | ORION.DIGITAL",
+    description: "A clear breakdown of small business website costs: freelancer vs agency pricing, page counts, hidden fees, and what a fast static build includes.",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    ctaService: "Website Design and Development",
+    ctaHref: "../services/website-design-development.html",
+    ctaLabel: "Explore Website Design Packages",
+    sections: [
+      { h2: "Typical Small Business Website Price Ranges", p: "Pricing for a business website spans a wide range. A simple template build with a freelancer often sits at the lower end, a custom 5-to-10 page site with an independent studio sits in the middle, and a multi-page agency project with copywriting and integrations sits at the top. The right budget depends on how many pages you need, how much custom design is required, and who writes the content." },
+      { h2: "What Actually Drives the Price", p: "Page count matters, but five factors move the price more: custom design versus a premium template, original copywriting, technical SEO setup (metadata, schema, sitemaps, redirects), integrations such as booking forms or payment tools, and migration of existing content. Ask every provider to price these items separately so you can compare quotes fairly." },
+      { h2: "Hidden Costs That Hurt Small Businesses", p: "Watch for hosting lock-in, domain names registered in the agency's name, paid plugin or theme renewals, and maintenance plans that charge extra for security updates. A low build price with a high monthly lock-in often costs more over three years than a clean, well-built static website." },
+      { h2: "Why Fast Static Websites Cost Less to Own", p: "Clean semantic HTML5 websites load quickly, need no plugin updates, and carry low hosting costs. They also pass Core Web Vitals more easily, which helps both search visibility and conversion. ORION.DIGITAL publishes website design packages starting from US$99, with domains and hosting held in your own name." },
+      { h2: "A Practical Checklist Before You Hire", p: "Before you pay a deposit, confirm five points: 1) you own the domain, hosting and source files, 2) the page list and deliverables are in writing, 3) the build includes metadata, schema and mobile checks, 4) revisions are defined, and 5) the handover includes analytics and Search Console access." }
+    ],
+    relatedLinks: [
+      { href: "../services/website-design-development.html", label: "Website Design and Development Packages" },
+      { href: "../insights/website-design-cost-nz.html", label: "Website Design Cost in New Zealand (NZD Guide)" },
+      { href: "../insights/seo-vs-google-ads-small-business.html", label: "SEO vs Google Ads for Small Businesses" },
+      { href: "../united-kingdom/", label: "Digital Marketing for UK Businesses" },
+      { href: "../australia/", label: "Digital Marketing for Australian Businesses" },
+      { href: "../usa/", label: "Digital Marketing for US Businesses" }
+    ]
+  },
+  {
+    slug: "builders-generate-leads-online",
+    lang: "en",
+    title: "How Builders Can Generate More Leads Online",
+    metaTitle: "How Builders Generate More Leads Online | ORION.DIGITAL",
+    description: "A practical lead-generation guide for builders, plumbers and trade businesses: Google Business Profile, local SEO, quote forms and high-intent ads.",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    ctaService: "Google Business Profile Optimisation",
+    ctaHref: "../industries/builders-trades-nz/",
+    ctaLabel: "View Trades Marketing Solutions",
+    sections: [
+      { h2: "Step 1: Win the Local Map Pack First", p: "Most homeowners start with a Google search such as 'builder near me' or 'plumber Auckland'. Before you spend on ads, claim and structure your Google Business Profile: accurate primary and secondary categories, genuine service areas, real project photos, and clear hours. Verification and ownership stay in your name." },
+      { h2: "Step 2: Turn Your Website Into a Quote Funnel", p: "A trade website should answer three questions in seconds: what you build, where you work, and how to get a quote. Show large photos of finished projects, list the suburbs or cities you cover, mention licensing and insurance, and keep the quote form to four fields. Fast mobile pages matter because most visitors arrive from a phone." },
+      { h2: "Step 3: Prove Your Work With Project Pages", p: "Each completed renovation, extension or new build can become a short case study: the brief, three or four photos, the timeline and a client quote. These pages rank for specific searches such as 'kitchen renovation North Shore' and give buyers confidence before they call." },
+      { h2: "Step 4: Use Search Ads for Urgent and High-Value Jobs", p: "When your calendar has gaps, Google Search Ads put your business in front of active buyers within days. Target high-margin jobs such as extensions, re-roofing or commercial fitouts, add negative keywords for DIY and job-seeker searches, and send every ad to a focused landing page with a quote form." },
+      { h2: "Step 5: Track Enquiries, Not Clicks", p: "Measure how many calls and quote requests each channel produces each month. Keep ad budgets in your own Google Ads account, ask new customers how they found you, and review your search terms report every fortnight so budget moves toward jobs that actually convert." }
+    ],
+    relatedLinks: [
+      { href: "../industries/builders-trades-nz/", label: "Trades & Home Services Marketing" },
+      { href: "../insights/digital-marketing-builders-trades-nz.html", label: "Digital Marketing for Builders and Tradespeople in NZ" },
+      { href: "../services/google-ads-management.html", label: "Google Ads Management" },
+      { href: "../services/website-design-development.html", label: "Website Design and Development" },
+      { href: "../new-zealand/", label: "Digital Marketing for New Zealand Businesses" },
+      { href: "../australia/", label: "Digital Marketing for Australian Businesses" },
+      { href: "../united-kingdom/", label: "Digital Marketing for UK Businesses" }
+    ]
+  },
+  {
+    slug: "choose-digital-marketing-agency",
+    lang: "en",
+    title: "How to Choose a Digital Marketing Agency Without Lock-In",
+    metaTitle: "How to Choose a Marketing Agency Without Lock-In | ORION.DIGITAL",
+    description: "A buyer's checklist for choosing a digital marketing agency: ownership of accounts and data, clear scope, honest reporting, pricing and exit terms.",
+    date: "2026-12-18",
+    readTime: "5 min read",
+    ctaService: "SEO Optimisation",
+    ctaHref: "../about.html",
+    ctaLabel: "Learn About ORION.DIGITAL",
+    sections: [
+      { h2: "1. Who Owns the Accounts, Data and Files?", p: "Before any contract, ask who owns the Google Ads account, Meta Business Manager, Google Analytics, Search Console, domain, hosting and design source files. The safest answer is simple: you own everything, and the agency works inside your accounts with agreed access. If an agency insists on holding accounts in its own name, negotiating leverage disappears at renewal time." },
+      { h2: "2. Is the Scope Written Down Before You Pay?", p: "A clear proposal lists deliverables, number of pages or posts, revision rounds, delivery dates and what is excluded. Avoid open-ended monthly retainers with vague promises. Fixed-scope packages or monthly cycles with defined outputs make it easy to compare providers and to stop or scale work when priorities change." },
+      { h2: "3. Are the Reporting Metrics Real and Transparent?", p: "Ask for a sample report. Look for enquiries, phone calls, form submissions, keyword positions and cost per lead, not vanity metrics such as impressions alone. Treat guaranteed top-ranking claims or fixed lead counts with caution: nobody controls Google's algorithm. Honest partners explain what they measure and how." },
+      { h2: "4. What Do the Exit Terms Look Like?", p: "Check notice periods, handover rules and whether you keep campaign history when you leave. A fair agreement lets you cancel with reasonable notice and gives you admin access at the end. If exit terms are unclear, ask for them in writing before signing." },
+      { h2: "5. Questions to Ask Before You Sign", p: "Use this short list: Who will do the actual work? How do you measure success? Which tools or licenses are billed separately? What happens to my accounts if we part ways? Can I speak to a reference client? Compare two or three answers side by side and choose the partner that gives clear, direct answers." }
+    ],
+    relatedLinks: [
+      { href: "../about.html", label: "About ORION.DIGITAL" },
+      { href: "../services.html", label: "Compare All 15 Services" },
+      { href: "../portfolio.html", label: "Client Case Studies" },
+      { href: "../contact.html", label: "Book a Free Consultation" },
+      { href: "../united-kingdom/", label: "Digital Marketing for UK Businesses" },
+      { href: "../usa/", label: "Digital Marketing for US Businesses" },
+      { href: "../uae/", label: "Digital Marketing for Dubai & UAE Businesses" },
+      { href: "../saudi-arabia/", label: "Digital Marketing for Saudi Businesses" },
+      { href: "../oman/", label: "Digital Marketing for Omani Businesses" }
+    ]
   }
 ];
 
@@ -2024,6 +2109,13 @@ for (const art of INSIGHTS) {
           <h2 style="font-size: 1.5rem; margin-bottom: 0.75rem;">${esc(sec.h2)}</h2>
           <p style="margin-bottom: 1.75rem; color: var(--fg-muted);">${esc(sec.p)}</p>`).join("")}
 
+          ${Array.isArray(art.relatedLinks) && art.relatedLinks.length > 0
+            ? `<h2 style="font-size: 1.5rem; margin: 2.25rem 0 0.75rem;">Related services and country guides</h2>
+          <ul style="display: flex; flex-direction: column; gap: 0.55rem; margin-bottom: 2rem; color: var(--fg-muted);">
+            ${art.relatedLinks.map((rl) => `<li>&mdash; <a href="${rl.href}">${esc(rl.label)}</a></li>`).join("")}
+          </ul>`
+            : ""}
+
           <div class="pillar-card" style="margin-top: 2rem;">
             <span class="eyebrow">NEXT STEP</span>
             <h3 style="margin-top: 0.4rem;">Ready to apply this for your business?</h3>
@@ -2051,25 +2143,35 @@ const MARKETS = [
     currency: "NZD",
     geoRegion: "NZ",
     cities: ["Auckland", "Wellington", "Christchurch", "Hamilton", "Tauranga"],
-    title: "Digital Marketing Agency Serving New Zealand | ORION.DIGITAL",
+    title: "Digital Marketing Agency New Zealand | SEO & Google Ads",
     h1: "Digital Marketing, SEO &amp; Web Design for New Zealand Businesses.",
-    description: "Remote-first SEO, Google & Meta Ads, social media management, and fast websites for ambitious businesses across Auckland, Wellington, Christchurch & NZ.",
+    description: "Remote-first SEO, Google & Meta Ads, social media and fast websites for Auckland, Wellington & Christchurch businesses. Transparent NZD pricing.",
     lead: "Partner with an independent creative and digital marketing studio delivering senior execution for Aotearoa businesses—without city-centre agency overheads.",
     challenges: [
-      { h: "High Agency Retainers vs. SME Budgets", p: "Many New Zealand SMEs face NZ$1,500–$3,000+ monthly minimums before seeing measurable results. Our modular packages let you start focused and scale." },
-      { h: "Regional & Suburb Map Visibility", p: "From Auckland suburbs to Wellington CBD and Christchurch trade corridors, structured Google Business Profiles and clean local SEO capture high-intent searches." },
+      { h: "High Agency Retainers vs. SME Budgets", p: "Many New Zealand SMEs face NZ$1,500–$3,000+ monthly minimums before seeing measurable results. Our modular NZ packages let you start focused and scale." },
+      { h: "Auckland, Wellington & Christchurch Map Visibility", p: "From Auckland suburbs to Wellington CBD and Christchurch trade corridors, structured Google Business Profiles and clean local SEO capture high-intent searches." },
       { h: "Full Asset & Ad Account Ownership", p: "Your domain, website code, Google Ads account, and Meta Pixel remain 100% in your business name." }
     ],
     regionalLinks: [
       { href: "../seo-services-new-zealand/", label: "SEO Services New Zealand" },
       { href: "../local-seo-new-zealand/", label: "Local SEO New Zealand" },
+      { href: "../digital-marketing-small-business-nz/", label: "NZ Small Business Marketing" },
       { href: "../industries/builders-trades-nz/", label: "Builders & Trades" },
       { href: "../industries/cleaning-services-marketing/", label: "Cleaning Services" },
-      { href: "../insights/seo-cost-new-zealand.html", label: "NZ SEO Cost Guide" }
+      { href: "../insights/seo-cost-new-zealand.html", label: "NZ SEO Cost Guide" },
+      { href: "../insights/website-design-cost-nz.html", label: "NZ Website Cost Guide" }
+    ],
+    localLinks: [
+      { href: "../industries/builders-trades-nz/", label: "Builders & Trades", note: "Suburb-level search, quote forms and Google Maps visibility for NZ construction and home service firms." },
+      { href: "../industries/hospitality-local-services-nz/", label: "Hospitality & Local Services", note: "Map pack visibility, Reels storytelling and fast booking pages for NZ cafés, restaurants and clinics." },
+      { href: "../insights/digital-marketing-builders-trades-nz.html", label: "NZ Builders Marketing Guide", note: "Step-by-step local SEO, website and Google Ads playbook for New Zealand trades." },
+      { href: "../insights/google-ads-vs-meta-ads-nz.html", label: "Google Ads vs Meta Ads NZ", note: "Which paid channel fits New Zealand buyer intent and budgets." }
     ],
     faqs: [
       { q: "Do you have a physical office in New Zealand?", a: "No. ORION.DIGITAL operates as a 100% remote digital studio serving businesses across New Zealand and internationally via structured online collaboration." },
-      { q: "Are prices available in New Zealand Dollars (NZD)?", a: "Yes. Indicative pricing converts cleanly into NZD on this page, with final scope and deliverables confirmed in writing prior to kickoff." }
+      { q: "Are prices available in New Zealand Dollars (NZD)?", a: "Yes. This page defaults to NZD display pricing converted from our transparent USD base rates, with final scope and deliverables confirmed in writing before kickoff." },
+      { q: "Which New Zealand industries do you work with?", a: "We support NZ builders and trades, cleaning companies, hospitality venues, e-commerce stores and education brands, supported by dedicated industry guides." },
+      { q: "How quickly can a New Zealand project start?", a: "Most NZ packages start within 2 to 5 business days of written scope approval, with delivery windows from 2 to 21 days depending on the service." }
     ]
   },
   {
@@ -2079,25 +2181,35 @@ const MARKETS = [
     ogLocale: "en_AU",
     currency: "AUD",
     geoRegion: "AU",
-    cities: ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide"],
-    title: "Digital Marketing Agency Serving Australia | ORION.DIGITAL",
+    cities: ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Gold Coast"],
+    title: "Digital Marketing Agency Australia | SEO & Google Ads",
     h1: "Performance SEO, Paid Ads &amp; Creative Systems for Australian Brands.",
-    description: "Remote digital marketing, technical SEO, Google & Meta Ads, and custom web builds for growing businesses across Sydney, Melbourne, Brisbane & Australia.",
-    lead: "From competitive metro search markets in Sydney and Melbourne to fast-growing regional brands, we build lean acquisition and creative systems built for commercial ROI.",
+    description: "Remote digital marketing, technical SEO, Google & Meta Ads and fast websites for Sydney, Melbourne, Brisbane & Perth businesses. AUD pricing.",
+    lead: "From competitive metro search markets in Sydney and Melbourne to fast-growing regional brands in Brisbane and Perth, we build lean acquisition and creative systems for commercial ROI.",
     challenges: [
-      { h: "Rising CPCs in Metro Search Auctions", p: "Competitive clicks in Sydney and Melbourne demand disciplined negative keyword lists, tightly themed ad groups, and fast conversion landing pages." },
+      { h: "Rising CPCs in Sydney & Melbourne Search", p: "Competitive clicks in Sydney and Melbourne demand disciplined negative keyword lists, tightly themed ad groups, and fast conversion landing pages." },
       { h: "Short-Form Social Consistency", p: "Australian consumer and B2B brands need regular vertical video and sharp carousel design to stay visible across Instagram, LinkedIn, and TikTok." },
-      { h: "Transparent Project Scope", p: "Clear Basic, Standard, and Premium deliverables in AUD without locked-in 12-month agency retainers." }
+      { h: "Transparent Scope Without Lock-In", p: "Clear Basic, Standard, and Premium deliverables in AUD without locked-in 12-month agency retainers." }
     ],
     regionalLinks: [
       { href: "../services/seo-optimization.html", label: "Technical & On-Page SEO" },
+      { href: "../services/google-ads-management.html", label: "Google Ads Management" },
       { href: "../google-meta-ads-management/", label: "Google & Meta Ads" },
+      { href: "../industries/ecommerce-brands-nz/", label: "E-Commerce & Retail" },
       { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Joinery" },
       { href: "../insights/digital-marketing-cost-australia.html", label: "Australian Marketing Costs" }
     ],
+    localLinks: [
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Interiors", note: "Lookbook creatives, product SEO and showroom funnels for Australian furniture makers and joinery studios." },
+      { href: "../industries/builders-trades-nz/", label: "Builders & Trades", note: "Local SEO and quote funnels for Australian construction, renovation and home service businesses." },
+      { href: "../industries/cleaning-services-marketing/", label: "Cleaning Services", note: "Map pack visibility and booking-focused websites for Australian commercial and domestic cleaners." },
+      { href: "../insights/local-seo-checklist-small-business.html", label: "Local SEO Checklist", note: "A practical checklist covering Maps categories, service pages, schema and mobile speed." }
+    ],
     faqs: [
-      { q: "How does ORION.DIGITAL collaborate with Australian businesses?", a: "We work remotely with teams in Sydney, Melbourne, Brisbane, and Perth using structured briefs, milestone check-ins, and direct Email or WhatsApp communication." },
-      { q: "Can we view package pricing in Australian Dollars (AUD)?", a: "Yes. This page defaults to AUD display pricing, and you can switch currencies anytime in the site header." }
+      { q: "How does ORION.DIGITAL collaborate with Australian businesses?", a: "We work remotely with teams in Sydney, Melbourne, Brisbane, and Perth using structured briefs, scheduled check-ins, and direct Email or WhatsApp communication." },
+      { q: "Can we view package pricing in Australian Dollars (AUD)?", a: "Yes. This page defaults to AUD display pricing converted from our transparent USD base rates, with final scope confirmed in writing before kickoff." },
+      { q: "Which services suit Australian small businesses best?", a: "Most Australian SMEs start with technical SEO, Google Ads, or a fast website build, then add Meta Ads and social content once enquiries are consistent." },
+      { q: "Do you work with Australian trades, retail and furniture brands?", a: "Yes. We support builders, furniture and joinery studios, e-commerce stores, cleaning companies and professional service firms across Australia." }
     ]
   },
   {
@@ -2108,24 +2220,34 @@ const MARKETS = [
     currency: "GBP",
     geoRegion: "GB",
     cities: ["London", "Manchester", "Birmingham", "Edinburgh", "Bristol"],
-    title: "Digital Marketing Agency Serving the UK | ORION.DIGITAL",
+    title: "Digital Marketing Agency UK | SEO, Ads & Web Design",
     h1: "Editorial Brand Design, SEO &amp; Paid Growth for UK Businesses.",
-    description: "Remote digital marketing studio delivering SEO, Google & Meta Ads, branding, and fast websites for businesses in London, Manchester & the UK.",
+    description: "Remote UK digital marketing studio: technical SEO, Google & Meta Ads, branding and fast websites for London, Manchester & Birmingham firms. GBP pricing.",
     lead: "Built with British English editorial precision and lean remote delivery—helping UK startups, service firms, and e-commerce brands stand out without London agency overheads.",
     challenges: [
-      { h: "Standing Out in Saturated UK Sectors", p: "Generic templates fail in competitive UK markets. Monochrome editorial craft paired with technical SEO creates immediate authority." },
+      { h: "Standing Out in Saturated UK Sectors", p: "Generic templates fail in competitive London, Manchester and Birmingham markets. Monochrome editorial craft paired with technical SEO creates immediate authority." },
       { h: "Paid Search Efficiency in GBP", p: "Structured campaign architecture and negative keyword hygiene reduce wasted ad spend across UK regional and national campaigns." },
       { h: "Core Web Vitals & Accessibility", p: "Clean semantic HTML5 websites engineered for mobile speed and clear user journeys." }
     ],
     regionalLinks: [
       { href: "../branding-identity-design/", label: "Branding & Visual Identity" },
       { href: "../services/seo-optimization.html", label: "Search Engine Optimisation" },
+      { href: "../services/google-ads-management.html", label: "Google Ads Management" },
       { href: "../industries/education-coaching-marketing/", label: "Education & Coaching" },
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Interiors" },
       { href: "../insights/social-media-management-cost-uk.html", label: "UK Social Media Cost Guide" }
+    ],
+    localLinks: [
+      { href: "../industries/education-coaching-marketing/", label: "Education & Coaching", note: "Trust-led content and enrolment funnels for UK educators, academies and course providers." },
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Interiors", note: "Editorial lookbooks and product SEO for UK furniture makers, joinery workshops and showrooms." },
+      { href: "../industries/cleaning-services-marketing/", label: "Cleaning Companies", note: "Map pack visibility and quote forms for commercial and domestic cleaning firms." },
+      { href: "../insights/social-media-management-cost-uk.html", label: "UK Social Media Cost Guide", note: "What UK agencies charge in GBP and what drives the monthly retainer." }
     ],
     faqs: [
       { q: "Do you write copy and metadata in British English?", a: "Yes. Our global and UK editorial copy follows British English conventions across websites, SEO metadata, and social campaigns." },
-      { q: "How are UK projects billed?", a: "Indicative rates display in GBP on this page; USD is our base billing currency with final scope confirmed in writing before work begins." }
+      { q: "How are UK projects billed?", a: "This page defaults to GBP display pricing; USD is our base billing currency with final scope confirmed in writing before work begins." },
+      { q: "Which UK industries do you work with most?", a: "We work with UK education and coaching brands, furniture and interiors studios, cleaning companies and professional service firms, plus e-commerce brands selling nationwide." },
+      { q: "Can you work alongside an in-house UK marketing team?", a: "Yes. We provide clear deliverables and shared documentation so in-house teams can run campaigns, content and reporting without duplication." }
     ]
   },
   {
@@ -2136,23 +2258,34 @@ const MARKETS = [
     currency: "USD",
     geoRegion: "US",
     cities: ["New York", "Austin", "Los Angeles", "Chicago", "Miami"],
-    title: "Digital Marketing Agency Serving USA | ORION.DIGITAL",
+    title: "Digital Marketing Agency USA | SEO, Google & Meta Ads",
     h1: "High-Velocity SEO, Paid Acquisition &amp; Web Design for US Brands.",
-    description: "Independent digital marketing studio delivering technical SEO, Google & Meta Ads, short-form video, and responsive web builds for US startups and B2B teams.",
+    description: "Independent US digital marketing studio for startups, SaaS and service firms: technical SEO, paid ads, short-form video and fast web builds. USD pricing.",
     lead: "Senior creative and growth execution priced transparently in USD—helping US founders, SaaS products, and service businesses ship faster without bloated agency layers.",
     challenges: [
-      { h: "High Cost-Per-Click in US Niches", p: "Intent-segmented Search campaigns and dedicated landing pages improve Quality Score and lower acquisition costs." },
+      { h: "High Cost-Per-Click in US Niches", p: "Intent-segmented Search campaigns and dedicated landing pages improve Quality Score and lower acquisition costs in New York, Austin and Chicago auctions." },
       { h: "Omnichannel Creative Velocity", p: "Pair static ad variations, 9:16 Reels edits, and LinkedIn carousels in a single cohesive sprint." },
       { h: "Fast Turnaround Without Lock-In", p: "Modular 2-to-21 day delivery cycles with full source-file and ad-account ownership." }
     ],
     regionalLinks: [
       { href: "../google-meta-ads-management/", label: "Google & Meta Ads" },
       { href: "../social-media-marketing-agency/", label: "Social Media Marketing" },
-      { href: "../web-development-design/", label: "Web Engineering" }
+      { href: "../web-development-design/", label: "Web Engineering" },
+      { href: "../services/seo-optimization.html", label: "SEO Optimisation" },
+      { href: "../industries/ecommerce-brands-nz/", label: "E-Commerce & Retail" },
+      { href: "../insights/seo-vs-google-ads-small-business.html", label: "SEO vs Google Ads" }
+    ],
+    localLinks: [
+      { href: "../industries/ecommerce-brands-nz/", label: "E-Commerce & Retail", note: "Product SEO, Meta retargeting and promotional creatives for US direct-to-consumer brands." },
+      { href: "../industries/real-estate-marketing/", label: "Real Estate Marketing", note: "Buyer and seller lead funnels, property Reels and local search for US brokerages." },
+      { href: "../insights/seo-vs-google-ads-small-business.html", label: "SEO vs Google Ads Guide", note: "Compare speed to pipeline, CPC economics and the practical small-business budget split." },
+      { href: "../insights/small-business-website-cost.html", label: "Website Cost Guide", note: "What a small business website costs in USD and which hidden fees to avoid." }
     ],
     faqs: [
       { q: "How do time-zone handoffs work for US clients?", a: "We run structured asynchronous updates alongside scheduled consultation calls aligned to US Eastern and Pacific mornings." },
-      { q: "Do US clients keep full ownership of Google Ads and Meta assets?", a: "Yes. Media spend goes directly to Google or Meta from your billing profile, and all creative source files belong to you." }
+      { q: "Do US clients keep full ownership of Google Ads and Meta assets?", a: "Yes. Media spend goes directly to Google or Meta from your billing profile, and all creative source files belong to you." },
+      { q: "Which US industries see the fastest return from your packages?", a: "B2B and SaaS teams, professional services, e-commerce brands and real estate marketers typically see the fastest early return from focused SEO, paid ads and web builds." },
+      { q: "How are US projects priced?", a: "Our base currency is USD, so US clients see exact published package rates. Every scope is confirmed in writing before work begins." }
     ]
   },
   {
@@ -2163,23 +2296,34 @@ const MARKETS = [
     currency: "AED",
     geoRegion: "AE",
     cities: ["Dubai", "Abu Dhabi", "Sharjah"],
-    title: "Digital Marketing Agency Serving Dubai & UAE | ORION.DIGITAL",
+    title: "Digital Marketing Agency Dubai & UAE | SEO, Ads, Reels",
     h1: "Performance Marketing, Real Estate Funnels &amp; Branding for UAE.",
-    description: "Remote digital marketing studio serving Dubai and Abu Dhabi businesses with Meta & Google Ads, luxury brand identity, property Reels, and SEO.",
+    description: "Remote marketing studio for Dubai, Abu Dhabi & Sharjah brokerages and B2B firms: Meta & Google Ads, property Reels, SEO and brand identity. AED pricing.",
     lead: "Supporting fast-moving UAE real estate brokerages, hospitality venues, and B2B enterprises with sharp visual identity, investor lead funnels, and search visibility.",
     challenges: [
-      { h: "Lead Quality in Dubai Property & B2B Ads", p: "Broad targeting drains budgets quickly. We structure qualifying landing copy, retargeting loops, and intent-focused Search terms." },
+      { h: "Lead Quality in Dubai Property & B2B Ads", p: "Broad targeting drains Dubai and Abu Dhabi budgets quickly. We structure qualifying landing copy, retargeting loops, and intent-focused Search terms." },
       { h: "Luxury Visual Positioning", p: "High-contrast editorial design, 9:16 property walkthrough Reels, and cohesive brand identity systems that build instant trust." },
       { h: "Multi-Market Investor Reach", p: "Reach local UAE buyers alongside UK, European, and GCC investors from one unified campaign strategy." }
     ],
     regionalLinks: [
       { href: "../industries/real-estate-marketing/", label: "Real Estate & Property Marketing" },
+      { href: "../services/meta-ads-management.html", label: "Meta Ads Management" },
+      { href: "../services/reels-short-video-editing.html", label: "Property & Brand Reels Editing" },
+      { href: "../services/seo-optimization.html", label: "SEO Optimisation" },
       { href: "../insights/b2b-lead-generation-uae-uk-usa.html", label: "Dubai & UK Lead Generation Guide" },
-      { href: "../services/reels-short-video-editing.html", label: "Property & Brand Reels Editing" }
+      { href: "../insights/international-digital-marketing-guide.html", label: "International Growth Guide" }
+    ],
+    localLinks: [
+      { href: "../industries/real-estate-marketing/", label: "Real Estate & Property", note: "Off-plan launch funnels, investor qualification and 9:16 walkthrough Reels for Dubai and Abu Dhabi brokerages." },
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Interiors", note: "Showroom lookbooks, fitout enquiries and Meta retargeting for UAE furniture and joinery brands." },
+      { href: "../services/logo-brand-identity.html", label: "Brand Identity Design", note: "Monochrome editorial identity systems for premium UAE service and property brands." },
+      { href: "../insights/b2b-lead-generation-uae-uk-usa.html", label: "UAE, UK & USA Lead Gen Guide", note: "Compare search intent and Meta retargeting for high-ticket property and B2B leads." }
     ],
     faqs: [
       { q: "Do you work with Dubai real estate brokerages and SMEs remotely?", a: "Yes. We collaborate remotely with UAE brokerages, hospitality brands, and service firms—handling creative production, ad architecture, and web builds." },
-      { q: "Are prices displayed in UAE Dirhams (AED)?", a: "Yes. Package pricing on this page converts automatically to AED for convenience, with scope confirmed in writing prior to kickoff." }
+      { q: "Are prices displayed in UAE Dirhams (AED)?", a: "Yes. Package pricing on this page converts automatically to AED from our transparent USD base rates, with scope confirmed in writing before kickoff." },
+      { q: "Which UAE industries do you specialise in?", a: "Our UAE work focuses on real estate brokerages and developers, hospitality venues, furniture and interiors showrooms, and B2B firms targeting regional and international buyers." },
+      { q: "Can you adapt campaigns for Arabic-speaking audiences?", a: "We deliver English-first brand systems and structured design files that your team can adapt for Arabic, alongside bilingual-ready web layouts." }
     ]
   },
   {
@@ -2190,23 +2334,34 @@ const MARKETS = [
     currency: "SAR",
     geoRegion: "SA",
     cities: ["Riyadh", "Jeddah", "Dammam", "Khobar"],
-    title: "Digital Marketing Agency Serving Saudi Arabia | ORION.DIGITAL",
+    title: "Digital Marketing Agency Saudi Arabia | SEO & Ads",
     h1: "Modern Brand Identity, SEO &amp; Paid Media for Saudi Businesses.",
-    description: "Remote creative and digital marketing partner for ambitious enterprises in Riyadh and Jeddah—offering SEO, paid ads, branding, and web design.",
+    description: "Remote creative and digital marketing partner for Saudi businesses in Riyadh, Jeddah & Dammam: brand identity, SEO, paid ads and fast websites. SAR pricing.",
     lead: "As Saudi Arabia's commercial landscape accelerates across Riyadh and Jeddah, ambitious companies need fast websites, crisp brand systems, and measurable paid acquisition.",
     challenges: [
       { h: "Enterprise-Grade Visual Credibility", p: "Clean typography, structured vector identity systems, and responsive web interfaces tailored for modern B2B and consumer brands." },
-      { h: "Search & Social Visibility", p: "Technical SEO architecture alongside Meta and Google Ads campaigns designed for commercial lead capture." },
+      { h: "Search & Social Visibility", p: "Technical SEO architecture alongside Meta and Google Ads campaigns designed for commercial lead capture in Riyadh, Jeddah and the Eastern Province." },
       { h: "Agile Remote Execution", p: "Modular deliverables shipped in days with transparent SAR indicative pricing." }
     ],
     regionalLinks: [
       { href: "../branding-identity-design/", label: "Brand Identity Design" },
       { href: "../web-development-design/", label: "Website Design & Development" },
-      { href: "../google-meta-ads-management/", label: "Paid Acquisition" }
+      { href: "../services/logo-brand-identity.html", label: "Logo & Brand Identity" },
+      { href: "../google-meta-ads-management/", label: "Paid Acquisition" },
+      { href: "../industries/real-estate-marketing/", label: "Real Estate Marketing" },
+      { href: "../insights/international-digital-marketing-guide.html", label: "International Growth Guide" }
+    ],
+    localLinks: [
+      { href: "../services/logo-brand-identity.html", label: "Logo & Brand Identity", note: "Vector logo systems and brand guidelines for Saudi enterprises and new ventures." },
+      { href: "../services/website-design-development.html", label: "Website Design & Development", note: "Fast, semantic websites with bilingual-ready layouts for KSA audiences." },
+      { href: "../industries/real-estate-marketing/", label: "Real Estate Marketing", note: "Project launch funnels and property Reels for Riyadh and Jeddah developers and brokerages." },
+      { href: "../insights/international-digital-marketing-guide.html", label: "International Growth Guide", note: "How to structure market pages, currency context and remote delivery across regions." }
     ],
     faqs: [
       { q: "Can ORION.DIGITAL support English-language and bilingual-ready web builds?", a: "Yes. We build clean semantic web foundations and creative systems for KSA businesses targeting domestic and international partners." },
-      { q: "Do you maintain a physical office in Riyadh?", a: "No—we operate strictly as a remote digital studio serving clients in Saudi Arabia and worldwide." }
+      { q: "Do you maintain a physical office in Riyadh?", a: "No—we operate strictly as a remote digital studio serving clients in Saudi Arabia and worldwide." },
+      { q: "Which services do Saudi enterprises start with?", a: "Most KSA clients start with a fast website and brand identity refresh, then add technical SEO and Google or Meta Ads to capture commercial demand." },
+      { q: "Are prices shown in Saudi Riyals (SAR)?", a: "Yes. This page defaults to SAR display pricing converted from our transparent USD base rates, with the final scope confirmed in writing before kickoff." }
     ]
   },
   {
@@ -2217,23 +2372,34 @@ const MARKETS = [
     currency: "OMR",
     geoRegion: "OM",
     cities: ["Muscat", "Salalah", "Sohar"],
-    title: "Digital Marketing Studio Serving Oman | ORION.DIGITAL",
+    title: "Digital Marketing Agency Oman | SEO & Web Design",
     h1: "SEO, Web Design &amp; Social Growth for Businesses in Oman.",
-    description: "Remote digital marketing, website development, social media management, and brand design for growing businesses in Muscat and across Oman.",
+    description: "Remote marketing studio for Muscat, Salalah & Sohar: website design, Google Business Profile SEO, social media and brand design. OMR pricing.",
     lead: "Helping Omani hospitality brands, service firms, and emerging ventures establish a standout digital presence, rank on Google, and convert online enquiries.",
     challenges: [
-      { h: "Google Maps & Local Search Presence", p: "Structured Google Business Profile setup and technical SEO help customers in Muscat and Salalah find your business first." },
+      { h: "Google Maps & Local Search Presence", p: "Structured Google Business Profile setup and technical SEO help customers in Muscat, Salalah and Sohar find your business first." },
       { h: "Consistent Social Storytelling", p: "Cohesive graphic design, Reels editing, and monthly content calendars that turn followers into direct enquiries." },
       { h: "Transparent OMR Pricing Context", p: "Indicative rates display clearly in Omani Rial (OMR) across every service package." }
     ],
     regionalLinks: [
       { href: "../services/google-business-profile-optimization.html", label: "Google Business Profile SEO" },
       { href: "../services/social-media-management.html", label: "Social Media Management" },
-      { href: "../services/website-design-development.html", label: "Website Design & Development" }
+      { href: "../services/website-design-development.html", label: "Website Design & Development" },
+      { href: "../industries/hospitality-local-services-nz/", label: "Hospitality & Local Business Marketing" },
+      { href: "../industries/cleaning-services-marketing/", label: "Cleaning Services Marketing" },
+      { href: "../insights/local-seo-checklist-small-business.html", label: "Local SEO Checklist" }
+    ],
+    localLinks: [
+      { href: "../industries/hospitality-local-services-nz/", label: "Hospitality & Local Services", note: "Google Maps visibility, booking pages and Reels storytelling for Muscat and Salalah venues." },
+      { href: "../services/google-business-profile-optimization.html", label: "Google Business Profile SEO", note: "Category, service and Q&A structuring for Omani local businesses—without fake addresses." },
+      { href: "../industries/furniture-interiors-marketing/", label: "Furniture & Interiors", note: "Showroom enquiries and lookbook creatives for Omani furniture makers and joinery workshops." },
+      { href: "../insights/local-seo-checklist-small-business.html", label: "Local SEO Checklist", note: "A practical checklist covering Maps categories, service pages, schema and mobile speed." }
     ],
     faqs: [
       { q: "How do businesses in Muscat start a project with ORION.DIGITAL?", a: "Submit a brief on our Contact page with your goals and timeline; we respond with a written scope and milestone plan." },
-      { q: "Are prices shown in Omani Rials (OMR)?", a: "Yes. This page defaults to OMR display pricing converted from our transparent USD base rates." }
+      { q: "Are prices shown in Omani Rials (OMR)?", a: "Yes. This page defaults to OMR display pricing converted from our transparent USD base rates, with the final scope confirmed in writing." },
+      { q: "Which Omani industries do you support most?", a: "We support hospitality venues, local service firms, cleaning companies, furniture and joinery businesses, and education brands across Oman." },
+      { q: "Can you set up our Google Business Profile for Muscat or Salalah?", a: "Yes. We structure categories, service descriptions, and Q&As for your profile while you keep ownership and verification of the listing." }
     ]
   }
 ];
@@ -2300,7 +2466,7 @@ for (const m of MARKETS) {
           <h1 class="section-title" style="margin-top: 0.75rem;">${m.h1}</h1>
           <p class="section-lead" style="margin-top: 1rem;">${esc(m.lead)}</p>
           <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem;">
-            <a class="btn btn--primary-light" href="../contact.html">Get a Free Growth Strategy</a>
+            <a class="btn btn--primary-light" href="../contact.html?country=${encodeURIComponent(m.country)}">Get a Free ${esc(m.country)} Growth Strategy</a>
             <a class="btn btn--outline-light" href="../services.html">Explore All 15 Services</a>
           </div>
         </div>
@@ -2352,8 +2518,23 @@ for (const m of MARKETS) {
 
       <section class="section">
         <div class="container">
+          <span class="eyebrow">LOCAL INDUSTRIES &amp; MARKET GUIDES // ${esc(m.country.toUpperCase())}</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Sector expertise and guides for ${esc(m.country)} businesses.</h2>
+          <div class="silo-links-grid">
+            ${m.localLinks.map((ll) => `
+            <a class="silo-link-card" href="${ll.href}">
+              <span class="eyebrow">LOCAL FOCUS</span>
+              <h3>${esc(ll.label)}</h3>
+              <p style="color: var(--fg-muted); font-size: 0.9rem;">${esc(ll.note)}</p>
+            </a>`).join("")}
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
           <span class="eyebrow">FREQUENTLY ASKED QUESTIONS // ${esc(m.country.toUpperCase())}</span>
-          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Remote Collaboration &amp; Billing.</h2>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Remote Collaboration, Pricing &amp; Local Support.</h2>
           <div class="faq-list">
             ${m.faqs.map((f, i) => `
             <div class="faq-item">

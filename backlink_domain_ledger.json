@@ -64,6 +64,15 @@
       "timestamp": "2026-12-17T02:26:00+05:30"
     },
     {
+      "domain": "dev.to",
+      "live_url": "https://dev.to/oriondigitalco",
+      "anchor_type": "developer_profile_website_link",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "note": "DEV Community profile created via Google sign-in; Website URL field and bio link to https://oriondigitalco.github.io/ (verified on the live profile page).",
+      "timestamp": "2026-12-18T16:58:00+05:30"
+    },
+    {
       "domain": "linkedin.com",
       "live_url": "https://www.linkedin.com/in/orion-digital/",
       "anchor_type": "brand_profile_website_and_about",

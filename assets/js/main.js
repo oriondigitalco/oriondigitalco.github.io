@@ -351,6 +351,11 @@
         if (prePackage.toUpperCase().indexOf(opt.value.toUpperCase()) !== -1) packageSelect.value = opt.value;
       });
     }
+    var preCountry = params.get("country");
+    var countryInput = document.getElementById("enquiry-country");
+    if (preCountry && countryInput && !countryInput.value.trim()) {
+      countryInput.value = preCountry.slice(0, 80);
+    }
 
     var contactCfg = cfg.contact || {};
     var hasEmail = typeof contactCfg.businessEmail === "string" && contactCfg.businessEmail.trim().length > 0;

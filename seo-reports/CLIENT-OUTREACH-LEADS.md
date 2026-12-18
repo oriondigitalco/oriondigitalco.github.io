@@ -1356,3 +1356,95 @@ Founder, ORION.DIGITAL
 https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
 connectwithoriondigital@gmail.com
 ```
+
+---
+
+## Batch 6 Sent Log (`2026-12-18`, Sender: `connectwithoriondigital@gmail.com`)
+
+**29 emails sent · 27 delivered · 2 bounced.** Sends were paced 45 seconds apart via the Gmail API. Script: `.outreach-tools/send-batch6.mjs`.
+
+| # | Business | Email | Status | Message ID |
+| :--- | :--- | :--- | :--- | :--- |
+| 62 | Quest Clean Ltd | `info@questclean.co.uk` | Sent | `1a288ad721673b3f` |
+| 63 | Adelivia Cleaning Services | `info@adelivia.co.uk` | Sent | `1a288ae25eded287` |
+| 64 | Renew & Restore Bristol | `info@rrbristol.com` | Sent | `1a288aed843148e3` |
+| 65 | Cube Side Ltd | `info@cubeside.co.uk` | Bounced — remote server misconfigured | `1a288af8bae73fdb` |
+| 66 | Neart Construction | `info@neartconstruction.co.uk` | Sent | `1a288b03d4919018` |
+| 67 | The Domestic Cleaning Company | `info@domesticcleaningcompany.co.uk` | Sent | `1a288b0ef857f3bb` |
+| 68 | Tidy Touch Cleaning and Organising Co. Ltd | `info@tidytouch-cleaning.co.uk` | Sent | `1a288b1a2263d28c` |
+| 69 | Birmingham Heating Ltd | `info@birminghamheatingltd.co.uk` | Sent | `1a288b255f8fd429` |
+| 70 | AGJ Construction | `abhi@agjconstruction.co.nz` | Sent | `1a288b307322c51d` |
+| 71 | G Donaldson Builders | `gary@gdbuilders.co.nz` | Sent | `1a288b3bb89ad76b` |
+| 72 | DT Plumbing | `derek@dtplumbing.co.nz` | Sent | `1a288b46f11a25c4` |
+| 73 | Flush & Flow | `jorden@flushandflow.co.nz` | Sent | `1a288b5223547f92` |
+| 74 | Swift Builders & Contractors | `sbc@swiftbuilders.co.nz` | Sent | `1a288b5d65246f36` |
+| 75 | The Kitchen Zone | `design@thekitchenzone.co.nz` | Sent | `1a288b6899f69ce9` |
+| 76 | Chrome Electrical | `info@chromeelectrical.co.nz` | Sent | `1a288b74b9febfd2` |
+| 77 | Honest Electrical | `tim@honestelectrical.co.nz` | Sent | `1a288b7fe279e5e2` |
+| 78 | HK Elite Building Group | `hello@hkelitebuildinggroup.com.au` | Bounced — address not found | `1a288b8b00283f24` |
+| 79 | Monte Build | `info@montebuild.com.au` | Sent | `1a288b9634cfe044` |
+| 80 | Brisbane Metro Builders Clean | `admin@bmbclean.com.au` | Sent | `1a288ba14156be01` |
+| 81 | Dani Louis Design | `info@danilouisdesign.com.au` | Sent | `1a288bac6390aba5` |
+| 82 | CIER Group | `info@ciergroup.com.au` | Sent | `1a288bb7d76b9224` |
+| 83 | Simms Services | `info@simmsservices.com.au` | Sent | `1a288bc2f658ac71` |
+| 84 | Bradley Trade Services | `info@bradleytradeservices.com.au` | Sent | `1a288bce35afba42` |
+| 85 | Houzon Real Estate Broker LLC | `info@houzon.com` | Sent | `1a288bd976381a3f` |
+| 86 | Iznik Properties | `info@iznikproperties.com` | Sent | `1a288be494fd028a` |
+| 87 | KKA Cleaning Services | `info@kkacleaningservices.com` | Sent | `1a288befa8cb641b` |
+| 88 | Sayed Abbas Technical Services | `info@satservices.ae` | Sent | `1a288bfac90f705f` |
+| 89 | Zale Interior | `info@zaleinterior.com` | Sent — auto-acknowledgement received | `1a288c06219c65c0` |
+| 90 | EFC Fitout Contracting | `info@efcfitout.ae` | Sent | `1a288c1143eaee0e` |
+
+**Bounced:** `info@cubeside.co.uk` (#65, remote server misconfigured) and `hello@hkelitebuildinggroup.com.au` (#78, address not found).
+
+**Recovery sends (`2026-12-18`):** #91 FDS Middle East — `hello@fds-me.com` — SENT (`1a288c5704dcc19f`); #92 Level 8 Building — `info@level8building.com.au` — SENT (`1a288c622293fdd0`).
+
+**Not sent (could not verify the published email on the live site):** Level 8 Building (`info@level8building.com.au`), FDS Middle East (`hello@fds-me.com`), Tarmeem (`info@tarmeem.om`).
+
+---
+
+## Batch 6 Recovery (`2026-12-18`)
+
+### 91. FDS Middle East (`hello@fds-me.com`)
+**Subject:** Fit-out leads for FDS across Dubai communities
+```text
+Hi FDS Middle East team,
+
+I came across fds-me.com and saw your fit-outs, flooring, kitchens, wardrobes and MEP work, including community approvals and NOCs with Nakheel, Emaar and Meraas.
+
+Most Dubai fit-out buyers do not know about NOC handling until it delays their project — leading with that on a dedicated page and Google Ads for "villa fit-out Dubai" style searches usually brings better-qualified enquiries.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/uae/) we build this on transparent modular packages with 100% account ownership. Would a quick visibility check be useful?
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/furniture-interiors-marketing/
+connectwithoriondigital@gmail.com
+```
+
+### 92. Level 8 Building (`info@level8building.com.au`)
+**Subject:** Kitchen and bathroom renovation leads in Bayside and Frankston
+```text
+Hi Level 8 Building team,
+
+I visited level8building.com.au and saw your kitchens, bathrooms, laundries, extensions, decking and carpentry across Bayside and the Mornington Peninsula.
+
+"Kitchen renovation Cheltenham" and "bathroom renovation Beaumaris" are separate searches, and a page per service and suburb with your project photos and Google Ads on exact terms usually wins those jobs before homeowners call anyone else.
+
+At ORION.DIGITAL (https://oriondigitalco.github.io/australia/) we set this up on transparent modular packages with full account ownership. Happy to send a quick visibility check.
+
+Best regards,
+Saqlain
+Founder, ORION.DIGITAL
+https://oriondigitalco.github.io/industries/builders-trades-nz/
+connectwithoriondigital@gmail.com
+```
+
+**Verification `2026-12-18`:** both addresses were confirmed on the live rendered pages (FDS Middle East footer `mailto:hello@fds-me.com`; Level 8 Building contact section `mailto:info@level8building.com.au`). Both domains have working MX records (`mail.fds-me.com`, `mx.zoho.com.au`).
+
+### Bounce Recovery Notes
+
+- **Cube Side Ltd (#65)** — `info@cubeside.co.uk` is the only address on the site. Its MX points to Namecheap forwarding (`eforward1-5.registrar-servers.com`) and the bounce says the remote server is misconfigured. Alternate route: WhatsApp `+44 7459 105842` (`wa.me/447459105842`).
+- **HK Elite Building Group (#78)** — `hello@hkelitebuildinggroup.com.au` is the only address on the site. The domain uses Google Workspace MX but the mailbox does not exist. Alternate route: phone `+61 420 555 002`.
+- **Tarmeem (`tarmeem.om`)** — the domain does not resolve (no DNS). Not sent.
