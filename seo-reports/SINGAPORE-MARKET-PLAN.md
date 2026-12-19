@@ -86,7 +86,7 @@ Commercial intent is high for all ten: each describes a paid service with a loca
 
 - [x] Push and confirm `/singapore/` returns HTTP 200 on GitHub Pages (checked 2026-12-19).
 - [x] Submit the new page to IndexNow (HTTP 200, `/singapore/` + homepage).
-- [ ] Request Indexing for `/singapore/` in Google Search Console when the daily quota resets.
+- [x] Request Indexing for `/singapore/` in Google Search Console (`2026-12-19`, accepted: "Indexing requested — URL was added to a priority crawl queue"). It still shows `URL is not on Google` and `No referring sitemaps detected`; re-check on 2026-12-22.
 - [ ] Send Batch 7 follow-ups on 21 Dec (skip `hello@esteller.com`).
 - [ ] Start P1 directory submissions (Yellow Pages SG, Streetdirectory, SGPBusiness, Clutch SG, GoodFirms, Sortlist, DesignRush, Semrush Agencies).
 - [ ] Pitch one Singapore data-led article to Marketing-Interactive or Branding in Asia.

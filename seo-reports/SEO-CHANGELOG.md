@@ -1,5 +1,13 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-19 — Indexing Window, Full-Site IndexNow Ping, Inbox & GSC Check
+- **GSC Request Indexing (`7` URLs accepted, new quota window):** `/singapore/`, `/insights/google-ads-vs-meta-ads-nz.html`, `/insights/digital-marketing-builders-trades-nz.html`, `/insights/international-digital-marketing-guide.html`, `/insights/b2b-lead-generation-uae-uk-usa.html` (now `Crawled - currently not indexed`), `/insights/builders-generate-leads-online.html`, `/insights/choose-digital-marketing-agency.html`. `/insights/small-business-website-cost.html` is now indexed (`URL is on Google`). Quota closed on `/about.html`.
+- **IndexNow:** all `64` sitemap URLs POSTed — HTTP `200`.
+- **Live checks:** `/singapore/`, `sitemap.xml` (64 URLs) and `robots.txt` return HTTP `200`.
+- **GSC Performance (Web, 8–17 Dec):** unchanged — `2` clicks, `31` impressions, `6.5%` CTR, average position `36`.
+- **Inbox:** no leads have replied yet. Auto-acknowledgements from Zale Interior and Gold Coast Cleans (holiday closure to 4 Jan 2027). Temporary delivery delays for `info@bristol-plumbing.com`, `info@jartech.ae`, `customerservice@novena.com.sg` (Gmail still retrying; not logged as bounces).
+- **Next:** Batch 7 follow-ups due 2026-12-21; next indexing window for `/about.html`, `/portfolio.html`, `/services.html`, `/contact.html`, legal pages, `14` service pages and `6` portfolio pages.
+
 ## 2026-12-19 — Singapore Market Integration (8th Market)
 - **New market page `/singapore/`:** `en-SG`, canonical self-reference, `areaServed` Country Singapore, FAQPage schema, 3 market challenges, 9 local market-note blocks mapped to the ten target keywords, 6 package cards, 4 industry cards and 7 regional service links. SGD default so the invisible Geo-IP system shows `S$`. No office claim: the page states there is no physical Singapore office.
 - **Site-wide integration:** homepage Global Reach card (Southeast Asia // SGD) + `areaServed` + `currenciesAccepted` + FAQ text; about, contact, all 15 service pages and all 7 industry pages link `/singapore/` and list Singapore in `areaServed`; `config.js` billing currencies include SGD; sitemap lists `/singapore/` at `0.95`.
