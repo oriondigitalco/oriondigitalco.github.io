@@ -1957,3 +1957,101 @@ connectwithoriondigital@gmail.com
 Totals: 24 sent, 0 failed, 1 bounced. Sends were paced 45 seconds apart via the Gmail API. Script: `.outreach-tools/send-batch7.mjs`.
 
 **Bounced:** `hello@esteller.com` (#102) — `550 5.4.1 Recipient address rejected: Access denied` (Outlook). Recovery sent `2026-12-19` to `hello@esteller.sg` (#118, message id `1a28d2b9b3b2efb0`), the second address published on esteller.sg.
+
+---
+
+## Follow-up Log (`2026-12-19`, Sender: `connectwithoriondigital@gmail.com`)
+
+First follow-up to every lead emailed once in batches 1-6. Sent as a reply in each lead's original Gmail thread (same subject with `Re:`), paced 30 seconds apart. Excluded: bounced addresses, Workingment (never contact), and Batch 7 (Singapore, emailed on `2026-12-19` - follow up later). Script: `.outreach-tools/send-followups.mjs`.
+
+| # | Business | Email | Status | Message ID |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | La Boutique Real Estate | `info@laboutiquerealestate.com` | Sent | `1a28d3654ba5ae19` |
+| 2 | The Property Boutique | `hello@thepropertyboutique.ae` | Sent | `1a28d36a3495573a` |
+| 3 | Elite Property DXB | `info@elitepropertydxb.com` | Sent | `1a28d371b2a04ace` |
+| 4 | Olive Branch Properties | `info@olivebranchdubai.com` | Sent | `1a28d379573a4f28` |
+| 5 | Tungsten Construction | `info@tungstenconstruction.co.nz` | Sent | `1a28d380e65a36e4` |
+| 6 | BuildME Construction | `info@builder.co.nz` | Sent | `1a28d388957df824` |
+| 7 | Hello Services | `info@helloservices.co.uk` | Sent | `1a28d3903e3e1118` |
+| 8 | Forever Cleaning | `info@forevercleaning.com.au` | Sent | `1a28d397b49846b4` |
+| 9 | Hello Cleaner | `info@hellocleaner.com.au` | Sent | `1a28d39f50c8aa4c` |
+| 10 | Binayah Real Estate | `info@binayah.com` | Sent | `1a28d3a6f2fe8351` |
+| 11 | Espace Real Estate | `info@espace.ae` | Sent | `1a28d3ae8f93d270` |
+| 12 | Middle East Real Estate | `info@middleeast.ae` | Sent | `1a28d3b61b0b3452` |
+| 13 | Awtad Real Estate | `leasing@awtadrealestate.com` | Sent | `1a28d3bdae368062` |
+| 14 | ChaoYi Construction | `info@chaoyi-construction.co.uk` | Sent | `1a28d3c5416eac55` |
+| 15 | Concept Construction Projects | `info@conceptcp.co.uk` | Sent | `1a28d3ccdfdf04c4` |
+| 16 | CBG Construction | `enquiries@cbg-construction.co.uk` | Sent | `1a28d3d47d5bfbad` |
+| 17 | Future Construction Group | `info@futureconstructiongroup.co.uk` | Sent | `1a28d3dc016ac915` |
+| 18 | Builders Ltd | `hello@buildersltd.co.uk` | Sent | `1a28d3e3ab1fe18b` |
+| 19 | Bespoke Interior Design | `info@bespokeinteriordesign.co.nz` | Sent | `1a28d3eb2a3e39ec` |
+| 20 | Dubai Immo | `contact@dubai-immo.com` | Sent | `1a28d3f2d3ef13fa` |
+| 21 | Ahyan Real Estate | `info@ahyanrealestate.com` | Sent | `1a28d3faa7c99387` |
+| 22 | DUR Real Estate | `info@dur-realestate.com` | Sent | `1a28d40257b65db0` |
+| 23 | XSITE Real Estate Brokers | `info@xsite.ae` | Sent | `1a28d409e96e74b2` |
+| 24 | EAM Real Estate | `info@eamrealestate.ae` | Sent | `1a28d4119086e979` |
+| 25 | Deluxe Plumbing & Gas | `info@deluxeplumbing.co.nz` | Sent | `1a28d41910fbc0fd` |
+| 26 | Davco Electrical Services | `admin@davcoelectrical.co.nz` | Sent | `1a28d420da861a64` |
+| 27 | Vision Engineering Services | `info@vesl.co.nz` | Sent | `1a28d42867889bb1` |
+| 28 | City Rewinds Limited | `info@cityrewinds.co.nz` | Sent | `1a28d430081cd9a3` |
+| 29 | Holmes Plumbing & Gas | `info@holmesplumbing.co.nz` | Sent | `1a28d437a7e38c41` |
+| 30 | VSG Property Group | `info@vsgpropertygroup.com.au` | Sent | `1a28d43f3cefe095` |
+| 31 | Naik's Renovations | `hello@naiksrenovations.com.au` | Sent | `1a28d446d6f1ae4b` |
+| 32 | Artistica Surfaces | `info@artisticasurfaces.com.au` | Sent | `1a28d44e6cd7dbaf` |
+| 33 | Beaufort Green | `hello@beaufortgreen.co.uk` | Sent | `1a28d45616d3df43` |
+| 34 | Parkside Estates | `info@parksideestates.co.uk` | Sent | `1a28d45dc3597b96` |
+| 35 | Rosewood Estates | `info@rosewoodestates.co.uk` | Sent | `1a28d46576bba373` |
+| 37 | Cleaning Pro Dubai | `hello@cleaningprodubai.com` | Sent | `1a28d46ce91e0b89` |
+| 38 | MELLS Property Care | `info@mells.ae` | Sent | `1a28d4749dc85a02` |
+| 39 | VR Cleaning Services | `info@vr-cleaning.com` | Sent | `1a28d47c4813c243` |
+| 40 | CleanGreat | `hello@cleangreat.co.uk` | Sent | `1a28d483e24c9376` |
+| 41 | Kidd's Clean | `enquiries@kiddsclean.co.uk` | Sent | `1a28d48b9501ec61` |
+| 42 | Step Three Construction | `sarah@step3construction.co.uk` | Sent | `1a28d493190a8a70` |
+| 43 | Bristol Plumbing & Heating | `info@bristol-plumbing.com` | Sent | `1a28d49adf995a79` |
+| 44 | Kōwhai Cleaning | `ryan@kowhaicleaning.co.nz` | Sent | `1a28d4a261860bda` |
+| 45 | Rise Residential | `ben@riseresidential.co.nz` | Sent | `1a28d4aa1040496c` |
+| 46 | House Cleaners Wellington | `info@housecleanerswellington.co.nz` | Sent | `1a28d4b18a675f25` |
+| 47 | Adelaide Property Renovations | `build@aproperty.net.au` | Sent | `1a28d4b93453fcc5` |
+| 48 | Enter Constructions | `nick@enterconstructions.com.au` | Sent | `1a28d4c0d2c201f5` |
+| 49 | Gold Coast Cleans | `info@goldcoastcleans.com.au` | Sent | `1a28d4c868d76a6e` |
+| 50 | MENE Real Estate | `contact@menerealestate.com` | Sent | `1a28d4cfe80bedbd` |
+| 51 | Realty Force Real Estate Brokers | `admin@realty-force.com` | Sent | `1a28d4d78c39dbc8` |
+| 53 | Rady Interior | `info@radyinterior.ae` | Sent | `1a28d4df2828a883` |
+| 54 | JAR Tech Interiors | `info@jartech.ae` | Sent | `1a28d4e6ce0ec75e` |
+| 55 | Roots Reno | `info@rootsreno.com` | Sent | `1a28d4ee463c415a` |
+| 56 | Alama Realty | `info@aalama.com` | Sent | `1a28d4f5f55b8df7` |
+| 57 | YOF Contracting Group | `info@yof.sa` | Sent | `1a28d4fd9cb58a16` |
+| 58 | MMT Cleaning Services | `info@mmt-om.com` | Sent | `1a28d50548e7745b` |
+| 59 | Gracia Projects LLC | `business@graciaoman.com` | Sent | `1a28d50cc48aff40` |
+| 62 | Quest Clean Ltd | `info@questclean.co.uk` | Sent | `1a28d51482c1b329` |
+| 63 | Adelivia Cleaning Services | `info@adelivia.co.uk` | Sent | `1a28d51c0ea36bd3` |
+| 64 | Renew & Restore Bristol | `info@rrbristol.com` | Sent | `1a28d523adb063bd` |
+| 66 | Neart Construction | `info@neartconstruction.co.uk` | Sent | `1a28d52b57da0135` |
+| 67 | The Domestic Cleaning Company | `info@domesticcleaningcompany.co.uk` | Sent | `1a28d532ec3b7a48` |
+| 68 | Tidy Touch Cleaning and Organising Co. Ltd | `info@tidytouch-cleaning.co.uk` | Sent | `1a28d53a9754b029` |
+| 69 | Birmingham Heating Ltd | `info@birminghamheatingltd.co.uk` | Sent | `1a28d5420076de63` |
+| 70 | AGJ Construction | `abhi@agjconstruction.co.nz` | Sent | `1a28d549ba8deaf6` |
+| 71 | G Donaldson Builders | `gary@gdbuilders.co.nz` | Sent | `1a28d5514da111ec` |
+| 72 | DT Plumbing | `derek@dtplumbing.co.nz` | Sent | `1a28d558e819c341` |
+| 73 | Flush & Flow | `jorden@flushandflow.co.nz` | Sent | `1a28d5609aa00c67` |
+| 74 | Swift Builders & Contractors | `sbc@swiftbuilders.co.nz` | Sent | `1a28d5680db49a49` |
+| 75 | The Kitchen Zone | `design@thekitchenzone.co.nz` | Sent | `1a28d56fb75ddca5` |
+| 76 | Chrome Electrical | `info@chromeelectrical.co.nz` | Sent | `1a28d577568ca11f` |
+| 77 | Honest Electrical | `tim@honestelectrical.co.nz` | Sent | `1a28d57efc75ab90` |
+| 79 | Monte Build | `info@montebuild.com.au` | Sent | `1a28d58694fee0f7` |
+| 80 | Brisbane Metro Builders Clean | `admin@bmbclean.com.au` | Sent | `1a28d58e38c49d74` |
+| 81 | Dani Louis Design | `info@danilouisdesign.com.au` | Sent | `1a28d595b3fcf71a` |
+| 82 | CIER Group | `info@ciergroup.com.au` | Sent | `1a28d59d4061e0f0` |
+| 83 | Simms Services | `info@simmsservices.com.au` | Sent | `1a28d5a4e2036674` |
+| 84 | Bradley Trade Services | `info@bradleytradeservices.com.au` | Sent | `1a28d5ac9dd46613` |
+| 85 | Houzon Real Estate Broker LLC | `info@houzon.com` | Sent | `1a28d5b43217fae0` |
+| 86 | Iznik Properties | `info@iznikproperties.com` | Sent | `1a28d5bbbfe7b60d` |
+| 87 | KKA Cleaning Services | `info@kkacleaningservices.com` | Sent | `1a28d5c340556372` |
+| 88 | Sayed Abbas Technical Services | `info@satservices.ae` | Sent | `1a28d5caf07aab45` |
+| 89 | Zale Interior | `info@zaleinterior.com` | Sent | `1a28d5d28e78db4a` |
+| 90 | EFC Fitout Contracting | `info@efcfitout.ae` | Sent | `1a28d5da2d0b4d31` |
+| 92 | Level 8 Building | `info@level8building.com.au` | Sent | `1a28d5e1d862e481` |
+
+Totals: 85 sent, 0 failed, 0 bounced, 0 skipped (lead already replied).
+
+**Auto-replies seen:** Gold Coast Cleans (`info@goldcoastcleans.com.au`, #49) — office closed from 19 Dec 2026 to 4 Jan 2027. Zale Interior (`info@zaleinterior.com`, #89) — standard acknowledgement. No real client replies yet.
