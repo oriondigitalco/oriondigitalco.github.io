@@ -110,7 +110,7 @@
 
 | Client | Website | Action Required | Status |
 |--------|---------|----------------|--------|
-| **Workingment** | workingment.com | Request footer credit + YouTube links shelf + LinkedIn company page link | SENT - AWAITING RESPONSE |
+| **Workingment** | workingment.com | Request footer credit + YouTube links shelf + LinkedIn company page link | DO NOT CONTACT — permanent (owner instruction 2026-12-19) |
 | **DataWithDeepankar** | Instagram @datawithdeepankar / YouTube @deepankarpathak983 | Instagram DM + YouTube About section link request | PENDING (no email found) |
 | **Beetle Dynamics** | beetledynamics.com | Request portfolio link from client | NOT CONTACTED |
 | **BoonToon** | boontoon.com | Request portfolio link from client | NOT CONTACTED |

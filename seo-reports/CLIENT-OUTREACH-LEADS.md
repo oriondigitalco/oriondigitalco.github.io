@@ -662,6 +662,8 @@ connectwithoriondigital@gmail.com
 These are the highest-relevance backlink opportunities in the CSV: both are **verified clients** whose own case studies live on ORION.DIGITAL's site. Neither client's site currently links back to ORION.DIGITAL, and ORION's case study pages currently contain **no outbound link to the client** either — so the relationship is one-directional in both directions. Adding the outbound client link to the ORION case study pages is a site change (safe, and verifiable); the reciprocal credit must be **requested, not assumed**.
 
 ### 60. Workingment (`admin@workingment.com`)
+**DO NOT CONTACT — PERMANENT (owner instruction, 2026-12-19).** Never email, WhatsApp, DM or follow up with Workingment again. This also applies to all future outreach batches. The draft below is kept only as a record.
+
 **Subject:** Small footer credit for the studio behind your social media content
 ```text
 Hi Workingment team,
@@ -738,6 +740,8 @@ Founder, ORION.DIGITAL
 
 
 ### Bounced Address Recovery — Workingment (#60) & Teilmann Properties (#52)
+
+**DO NOT CONTACT:** Do not send any recovery message to Workingment (WhatsApp, Instagram or email). The Workingment row and script below are kept only as a record.
 
 Both businesses still publish only the address that bounced. Verified by crawling every page of both sites: Workingment lists `admin@workingment.com` on the home, about, contact and privacy pages; Teilmann lists `info@teilmann.ae` on every page including `/contact`. Neither has a second email, a contact form for enquiries, or an email in their social profiles. Their live channels are:
 

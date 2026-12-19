@@ -92,7 +92,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 ### Client Reciprocal Links
 | Client | Website | Action | Status |
 | :--- | :--- | :--- | :--- |
-| Workingment | workingment.com | Footer credit + YouTube links + LinkedIn link | SENT - AWAITING RESPONSE |
+| Workingment | workingment.com | Footer credit + YouTube links + LinkedIn link | DO NOT CONTACT — permanent (owner instruction 2026-12-19) |
 | DataWithDeepankar | Instagram @datawithdeepankar / YouTube | DM + YouTube links shelf | PENDING (no email) |
 | Beetle Dynamics | beetledynamics.com | Portfolio link | NOT CONTACTED |
 | BoonToon | boontoon.com | Portfolio link | NOT CONTACTED |
