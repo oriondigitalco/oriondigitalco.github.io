@@ -1,5 +1,11 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-19 — Singapore Batch 8 Outreach (F&B, Tuition, Renovation, Clinics)
+- **Prospects:** `32` Singapore businesses added to `seo-reports/CLIENT-OUTREACH-LEADS.md` as Batch 8, numbered `119–150`: F&B `9` (Daily Ground, Atlas Coffeehouse, Keong Saik Bakery, Dona Manis, Group Therapy, Little Rogue, Bakeri, Thong Huat, Nassim Hill), tuition `8` (Brain Matter, Camden, Spring, Habitat, Focus, Gavin's, Alpha Grades, Mindlab), renovation `6` (Sin Siang Huat, PRDT, Hoong Fatt Heng, Dream Creations, PJ Designworks, King Hall), dental clinics `9` (Pang & Ng, DentalWorks, Ashford, Dental Forté, Dental People, Newlife, Dr Mike Teoh, Bright Dental, Toothsmith).
+- **Verification (`verify-batch8.mjs`):** every address found on the company's live page (HTTP 200) and the mail domain passed an MX check. Excluded: The Dessert Party, House of Hows, Home Reno (no email on page), Lionbuild and ARC Square (no MX record), B & F Dental (email not on live page).
+- **Sent:** `32` emails via Gmail API (`send-batch8.mjs`), `32` SENT, `0` FAILED, `0` bounced, 45 s apart. Logged in `seo-reports/outreach-send-log.json` and Batch 8 Sent Log table in `CLIENT-OUTREACH-LEADS.md`. Workingment not contacted.
+- **Next:** check inbox for replies/bounces; Batch 7 follow-ups due 2026-12-21; Batch 8 follow-ups after ~4 business days.
+
 ## 2026-12-19 — Indexing Window, Full-Site IndexNow Ping, Inbox & GSC Check
 - **GSC Request Indexing (`7` URLs accepted, new quota window):** `/singapore/`, `/insights/google-ads-vs-meta-ads-nz.html`, `/insights/digital-marketing-builders-trades-nz.html`, `/insights/international-digital-marketing-guide.html`, `/insights/b2b-lead-generation-uae-uk-usa.html` (now `Crawled - currently not indexed`), `/insights/builders-generate-leads-online.html`, `/insights/choose-digital-marketing-agency.html`. `/insights/small-business-website-cost.html` is now indexed (`URL is on Google`). Quota closed on `/about.html`.
 - **IndexNow:** all `64` sitemap URLs POSTed — HTTP `200`.
