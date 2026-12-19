@@ -1,5 +1,14 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-19 — Singapore Market Integration (8th Market)
+- **New market page `/singapore/`:** `en-SG`, canonical self-reference, `areaServed` Country Singapore, FAQPage schema, 3 market challenges, 9 local market-note blocks mapped to the ten target keywords, 6 package cards, 4 industry cards and 7 regional service links. SGD default so the invisible Geo-IP system shows `S$`. No office claim: the page states there is no physical Singapore office.
+- **Site-wide integration:** homepage Global Reach card (Southeast Asia // SGD) + `areaServed` + `currenciesAccepted` + FAQ text; about, contact, all 15 service pages and all 7 industry pages link `/singapore/` and list Singapore in `areaServed`; `config.js` billing currencies include SGD; sitemap lists `/singapore/` at `0.95`.
+- **Keyword validation:** live Google Singapore autocomplete on the ten target terms. Six terms return suggestions; three exact phrases (`affordable seo services singapore`, `google ads management singapore`, `digital marketing for singapore smes`) return none, so they stay as body phrases and the headings use the terms with real demand. No volumes are claimed.
+- **hreflang:** none added. Each market page has distinct content, not a translated duplicate, so an `en-SG` alternate cluster would be inaccurate. `lang="en-SG"` and `og:locale en_SG` are set.
+- **Singapore backlinks:** `seo-reports/SINGAPORE-BACKLINK-PROSPECTS.csv` with 34 reachability-checked prospects. Live Singapore backlinks: `0`.
+- **Tracking:** `seo-reports/SINGAPORE-MARKET-PLAN.md`, new row in `KEYWORD-MAP.csv`, Singapore section in `BACKLINK-ACTION-PLAN.md`, this checklist.
+- **Verification:** build clean; `tests/seo-audit.mjs` → 0 issues across 64 HTML files; `tests/e2e.mjs` → pass, 29 pages, no console errors, no overflow at 375–1920 px.
+
 ## 2026-12-19 — Query-Led Ranking Optimisation (GSC Web, 8–17 Dec)
 - **Fresh GSC performance read:** `2` clicks, `31` impressions, `6.5%` CTR, average position `36`. Queries with impressions and 0 clicks: `orion agency web` (4), `seo pricing nz` (3), `how much does seo cost nz` (2), `seo cost nz` (1), `seo costs` (1), `how much do seo services cost` (1), `clean creatives` (1), `orion marketing` (1), `local seo services` (1), `furniture digital marketing` (1). Pages: `/usa/` 1 click / 9 impr, `/` 1 / 4, `/insights/seo-cost-new-zealand.html` 0 / 9, `/uae/` 0 / 3, `/united-kingdom/` 0 / 2.
 - **SEO cost guide (`/insights/seo-cost-new-zealand.html`):** new keyword-first title `SEO Cost NZ: How Much Does SEO Cost in New Zealand?`, H1 `SEO Pricing NZ: How Much Does SEO Cost in New Zealand?`, rewritten meta description, expanded from 3 to 8 sections (monthly cost ranges, pricing by provider type, one-off audit costs, cost by business size, cheap vs proper SEO), 5 FAQs (FAQPage schema), and 5 internal related links.

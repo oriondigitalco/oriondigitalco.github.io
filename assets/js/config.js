@@ -10,7 +10,7 @@
     tagline: "Digital Solutions. Real Growth.",
     currency: "USD",
     currencySymbol: "$",
-    billingCurrencies: "USD, GBP, EUR, AUD, NZD, AED, SAR, OMR, INR, CAD",
+    billingCurrencies: "USD, GBP, EUR, AUD, NZD, AED, SAR, OMR, SGD, INR, CAD",
     websiteUrl: "https://oriondigitalco.github.io/",
     googleAnalyticsId: "G-R1SB0ET3B0",
     logoPath: "assets/images/logo/orion-logo.jpg",

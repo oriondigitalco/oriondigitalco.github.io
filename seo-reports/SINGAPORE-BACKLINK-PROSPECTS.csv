@@ -1,0 +1,39 @@
+Priority,Prospect,Type,URL,Submission Path,Live Check 2026-12-19,Backlink Status,Notes
+P1,Yellow Pages Singapore,Business directory,https://www.yellowpages.com.sg/,Free listing form for local businesses,HTTP 200,Prospect - not submitted,Searched daily by Singapore buyers; category match: Digital Marketing
+P1,Streetdirectory Business Directory,Business directory,https://www.streetdirectory.com/,Business listing signup,HTTP 200,Prospect - not submitted,Long-running SG map and directory site; listing includes website field
+P1,SGPBusiness,Business directory,https://www.sgpbusiness.com/,Add business form,HTTP 403 (bot block - open in browser),Prospect - not submitted,Crawler blocked our check; directory is live for browsers
+P1,Singapore Expats Business Directory,Expat directory,https://www.singaporeexpats.com/,Business directory submission,HTTP 200,Prospect - not submitted,Good referral traffic from expat business owners
+P1,SG Directory,Singapore directory,https://www.sgdirectory.com/,Free business listing,HTTP 200,Prospect - not submitted,Local category directory
+P1,Expat Living Singapore,Expat magazine + directory,https://expatliving.sg/,Business directory and story pitch,HTTP 200,Prospect - not submitted,Reaches expat SME owners; directory listing is free
+P1,The Finder Singapore,Lifestyle + business directory,https://www.thefinder.com.sg/,Directory listing or pitch,HTTP 200,Prospect - not submitted,Expat audience; useful for local service offers
+P1,Clutch Singapore,Agency directory,https://clutch.co/sg,Vendor profile,HTTP 403 (bot block - open in browser),Prospect - not submitted,Needs business email verification; brand disambiguation from oriondigital.in
+P1,GoodFirms Singapore,Agency directory,https://www.goodfirms.co/directory/country/singapore,Vendor profile,HTTP 403 (bot block - open in browser),Prospect - not submitted,Free profile; review collection is slow
+P1,Sortlist Singapore,Agency directory,https://www.sortlist.com/digital-marketing/singapore,Agency signup,HTTP 403 (bot block - open in browser),Prospect - not submitted,Lead-matching platform; free profile tier
+P1,DesignRush,Agency directory,https://www.designrush.com/agency/digital-marketing/sg,Agency submission,HTTP 403 (bot block - open in browser),Prospect - not submitted,Needs portfolio images and business email
+P1,Semrush Agency Directory,Agency directory,https://agencies.semrush.com/,Agency profile,HTTP 200,Prospect - not submitted,Free profile; strong brand signal for SEO buyers
+P1,Tech in Asia,Startup media,https://www.techinasia.com/,Company profile + contributed article,HTTP 200,Prospect - not submitted,Company profile is free; article pitches need a news hook
+P1,e27,Startup media and community,https://e27.co/,Company profile + contributor post,HTTP 403 (bot block - open in browser),Prospect - not submitted,Accepts contributor articles from founders
+P1,KrASIA,Tech media (APAC),https://kr-asia.com/,Contributed article pitch,HTTP 200,Prospect - not submitted,Startup and digital economy angle only
+P1,DealStreetAsia,Business media,https://www.dealstreetasia.com/,Pitch / partnership,HTTP 200,Prospect - not submitted,Editorial focus on funding and deals; low fit for service posts
+P1,TechNode Global,Tech media (APAC),https://www.technode.global/,Contributed article pitch,HTTP 403 (bot block - open in browser),Prospect - not submitted,Accepts guest analysis posts
+P1,Marketing-Interactive,Marketing publication (APAC),https://www.marketing-interactive.com/,Opinion / guest article pitch,HTTP 200,Prospect - not submitted,Highest relevance for a marketing agency; pitch with a Singapore data angle
+P1,Campaign Asia,Marketing publication (APAC),https://www.campaignasia.com/,Opinion pitch,HTTP 403 (bot block - open in browser),Prospect - not submitted,Editorial only; needs a named author and a strong argument
+P1,The Drum,Marketing publication,https://www.thedrum.com/,Opinion pitch,HTTP 403 (bot block - open in browser),Prospect - not submitted,APAC section accepts opinion pieces
+P1,Vulcan Post,Singapore startup media,https://vulcanpost.com/,Story pitch,HTTP 200,Prospect - not submitted,Covers SG SME and startup tools; case-study angle works
+P1,Singapore Business Review,Business media,https://sbr.com.sg/,Pitch / commentary,HTTP 200,Prospect - not submitted,B2B audience; no paid-link options - editorial only
+P1,Branding in Asia,Branding publication,https://www.brandinginasia.com/,Guest article pitch,HTTP 200,Prospect - not submitted,Accepts agency bylined articles and campaign write-ups
+P2,Rice Media,Singapore digital publication,https://www.ricemedia.co/,Story pitch,HTTP 200,Prospect - not submitted,Culture and business features; needs a local story
+P2,Singapore Business Federation,Chamber directory,https://www.sbf.org.sg/,Membership directory,HTTP 403 (bot block - open in browser),Prospect - not submitted,Membership required for the directory listing
+P2,SCCCI,Chamber of commerce,https://www.sccci.org.sg/,Membership directory,HTTP 200,Prospect - not submitted,Membership required; strong trust signal for local SMEs
+P2,SGTech,Industry association,https://www.sgtech.org.sg/,Member directory + events,HTTP 200,Prospect - not submitted,Tech sector membership; good for startup referrals
+P2,Marketing Institute of Singapore,Professional body,https://www.mis.org.sg/,Membership + article submission,HTTP 200,Prospect - not submitted,Marketing audience; accepts member content
+P2,DesignSingapore Council,Design body,https://designsingapore.org/,Directory / event listing,HTTP 200,Prospect - not submitted,Design-sector events and showcases
+P2,BLOCK71 (NUS Enterprise),Startup community,https://nusx.edu.sg/startups/b71,Community and event listings,HTTP 200,Prospect - not submitted,Events and startup network; no direct agency listing
+P2,Startup SG,Government startup hub,https://www.startupsg.gov.sg/,Ecosystem resources,HTTP 200,Resource only - no backlink,Useful for startup outreach context, not a link source
+P2,Singapore Global Network,Community platform,https://singaporeglobalnetwork.gov.sg/,Community / event listing,HTTP 200,Prospect - not submitted,Reaches overseas-linked Singaporeans; relevant for remote delivery trust
+P2,HardwareZone,Business and tech forum,https://www.hardwarezone.com.sg/,Forum participation,HTTP 200,Prospect - not submitted,Community posting only; follow each forum's self-promotion rules
+P2,Crunchbase,Company database,https://www.crunchbase.com/,Company profile,HTTP 200,Prospect - not submitted,Free profile; must stay factual about company size and location
+P2,Behance,Creative portfolio,https://www.behance.net/,Project uploads,HTTP 403 (bot block - open in browser),Prospect - not submitted,Portfolio link in project credits
+P2,Dribbble,Design community,https://dribbble.com/,Profile and shots,HTTP 202,Prospect - not submitted,Design credibility link
+P2,Hashnode,Developer blog,https://hashnode.com/,Technical articles,HTTP 200,Prospect - not submitted,Technical SEO and Core Web Vitals posts
+P2,Medium,Publishing platform,https://medium.com/,Company publication,HTTP 403 (bot block - open in browser),Prospect - not submitted,Low authority value; keeps brand consistency

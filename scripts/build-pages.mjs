@@ -258,6 +258,7 @@ fs.writeFileSync(
               { "@type": "Country", "name": "United Arab Emirates" },
               { "@type": "Country", "name": "Saudi Arabia" },
               { "@type": "Country", "name": "Oman" },
+              { "@type": "Country", "name": "Singapore" },
               { "@type": "Place", "name": "Worldwide" }
             ],
             "description": "Independent global creative and digital marketing studio with over 5 years of experience serving ambitious businesses worldwide with SEO, social media management, paid advertising, branding, and web development."
@@ -339,7 +340,7 @@ fs.writeFileSync(
           </div>
           <div class="pillar-card">
             <h3>International Delivery</h3>
-            <p style="color: var(--fg-muted); margin-bottom: 0.75rem;">Serving clients remotely across the <a href="./united-kingdom/">UK</a>, <a href="./usa/">USA</a>, <a href="./australia/">Australia</a>, <a href="./new-zealand/">New Zealand</a>, <a href="./uae/">UAE</a>, <a href="./saudi-arabia/">Saudi Arabia</a>, and <a href="./oman/">Oman</a>.</p>
+            <p style="color: var(--fg-muted); margin-bottom: 0.75rem;">Serving clients remotely across the <a href="./united-kingdom/">UK</a>, <a href="./usa/">USA</a>, <a href="./australia/">Australia</a>, <a href="./new-zealand/">New Zealand</a>, <a href="./singapore/">Singapore</a>, <a href="./uae/">UAE</a>, <a href="./saudi-arabia/">Saudi Arabia</a>, and <a href="./oman/">Oman</a>.</p>
             <a class="btn btn--sm btn--primary-light" href="./contact.html">Book Free Consultation</a>
           </div>
         </div>
@@ -571,7 +572,7 @@ fs.writeFileSync(
           <span class="eyebrow">DIRECT ENQUIRY WORKFLOW</span>
           <h2 class="section-title" style="margin-top: 0.75rem; margin-bottom: 1.25rem;">Send a project brief.</h2>
           <p class="section-lead" style="margin-bottom: 1.5rem;">
-            Partnering with ambitious businesses across the UK, USA, Australia, New Zealand, UAE, Saudi Arabia, Oman, and worldwide.
+            Partnering with ambitious businesses across the UK, USA, Australia, New Zealand, Singapore, UAE, Saudi Arabia, Oman, and worldwide.
           </p>
           <div class="pillar-card" style="margin-top: 1.5rem;">
             <h3>Transparent Billing &amp; Ownership</h3>
@@ -978,6 +979,7 @@ for (const s of SERVICES) {
             <a class="btn btn--sm btn--outline-light" href="../usa/">United States</a>
             <a class="btn btn--sm btn--outline-light" href="../australia/">Australia</a>
             <a class="btn btn--sm btn--outline-light" href="../new-zealand/">New Zealand</a>
+            <a class="btn btn--sm btn--outline-light" href="../singapore/">Singapore</a>
             <a class="btn btn--sm btn--outline-light" href="../uae/">UAE</a>
             <a class="btn btn--sm btn--outline-light" href="../saudi-arabia/">Saudi Arabia</a>
             <a class="btn btn--sm btn--outline-light" href="../oman/">Oman</a>
@@ -995,7 +997,7 @@ for (const s of SERVICES) {
               We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
             </p>
             <p style="color: var(--fg-muted);">
-              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../singapore/">Singapore</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
             </p>
           </div>
           <div class="pillar-card">
@@ -1133,7 +1135,7 @@ for (const p of PORTFOLIO) {
               We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
             </p>
             <p style="color: var(--fg-muted);">
-              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../singapore/">Singapore</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
             </p>
           </div>
           <div class="pillar-card">
@@ -1479,7 +1481,7 @@ for (const hub of SILO_HUBS) {
               We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
             </p>
             <p style="color: var(--fg-muted);">
-              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../singapore/">Singapore</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
             </p>
           </div>
           <div class="pillar-card">
@@ -1749,7 +1751,7 @@ for (const ind of INDUSTRIES) {
               We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
             </p>
             <p style="color: var(--fg-muted);">
-              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../singapore/">Singapore</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
             </p>
           </div>
           <div class="pillar-card">
@@ -2051,6 +2053,7 @@ const INSIGHTS = [
       { href: "../contact.html", label: "Book a Free Consultation" },
       { href: "../united-kingdom/", label: "Digital Marketing for UK Businesses" },
       { href: "../usa/", label: "Digital Marketing for US Businesses" },
+      { href: "../singapore/", label: "Digital Marketing for Singapore Businesses" },
       { href: "../uae/", label: "Digital Marketing for Dubai & UAE Businesses" },
       { href: "../saudi-arabia/", label: "Digital Marketing for Saudi Businesses" },
       { href: "../oman/", label: "Digital Marketing for Omani Businesses" }
@@ -2479,6 +2482,58 @@ const MARKETS = [
       { q: "Which Omani industries do you support most?", a: "We support hospitality venues, local service firms, cleaning companies, furniture and joinery businesses, and education brands across Oman." },
       { q: "Can you set up our Google Business Profile for Muscat or Salalah?", a: "Yes. We structure categories, service descriptions, and Q&As for your profile while you keep ownership and verification of the listing." }
     ]
+  },
+  {
+    slug: "singapore",
+    country: "Singapore",
+    lang: "en-SG",
+    ogLocale: "en_SG",
+    currency: "SGD",
+    geoRegion: "SG",
+    cities: ["Singapore"],
+    focusHeading: "Built for Singapore SMEs, startups and local service brands.",
+    title: "Digital Marketing Agency Singapore | SEO & Google Ads",
+    h1: "Affordable SEO, Paid Ads &amp; Website Design for Singapore SMEs.",
+    description: "Remote digital marketing studio for Singapore SMEs: SEO, Google and Meta Ads, social media and fast websites. Transparent SGD pricing.",
+    lead: "A remote-first studio for Singapore restaurants, tuition centres, property agencies, renovation firms, clinics, salons and tech startups—senior execution, clear scope and no long retainers.",
+    challenges: [
+      { h: "Retainer Costs vs. SME Budgets", p: "Many Singapore agencies quote a monthly retainer before any measurable result. Our modular packages start focused, then scale only when enquiries justify it." },
+      { h: "Crowded Search and Paid Auctions", p: "Property, finance, F&B and tuition keywords in Singapore are expensive. Intent-segmented Search campaigns, negative keyword hygiene and focused landing pages protect your budget." },
+      { h: "Mobile-First, WhatsApp-First Buyers", p: "Most Singapore enquiries start on a phone. Fast pages, clear click-to-call and WhatsApp paths, and short forms reduce lost leads." }
+    ],
+    guide: [
+      { h2: "Digital marketing agency Singapore: what local buyers compare", p: "Singapore buyers usually compare three things: a fixed deliverable list, the speed of the first reply, and proof of past work. Ask every shortlisted agency for the exact monthly outputs, who does the work, and whether you keep the ad accounts. A written scope is more useful than a long pitch deck." },
+      { h2: "SEO services Singapore: affordable scope, no wasted spend", p: "Affordable SEO in Singapore rarely means the cheapest quote. It means a narrow scope: fix crawl and indexation, write one clear service page per offer, structure your Google Business Profile, and track calls and forms. Small and medium businesses often see map and local search movement before broad national rankings." },
+      { h2: "Social media management Singapore: English first, Chinese ready", p: "Instagram, TikTok and LinkedIn carry most commercial social traffic in Singapore. Plan a monthly calendar with a clear English voice, then adapt key posts for Chinese-speaking customers where your audience needs it. Short vertical video and useful carousels usually outperform static posters." },
+      { h2: "Website design services Singapore: speed on a 4G phone", p: "A Singapore website is judged on a phone, often on mobile data. That means compressed images, no heavy sliders, readable type and a form or WhatsApp button above the fold. Test Core Web Vitals before launch, not after, and keep the design system in your own code." },
+      { h2: "Google Ads agency Singapore: control the auction", p: "Singapore Search auctions reward tight structure. Separate brand, competitor and generic terms; add negatives for jobs and free-template searches; and send each ad group to a page that matches the query. For clinics, property and renovation services, call tracking shows which keywords create real enquiries." },
+      { h2: "Meta Ads agency Singapore: lead forms and WhatsApp", p: "Meta works well for Singapore F&B, beauty, tuition and renovation offers. Use one clear offer per campaign, a short instant form or WhatsApp click-to-chat, and a follow-up sequence. Collect consent for marketing messages at the point of capture so your list stays usable under Singapore data rules." },
+      { h2: "Digital marketing for Singapore SMEs: start with one channel", p: "Choose the channel closest to your buyer's decision. Urgent services usually start with Google Search and a Google Business Profile. Visual products and impulse offers usually start with Meta and short video. Add the second channel only when the first produces consistent enquiries." },
+      { h2: "Lead generation services Singapore: quality over volume", p: "A cheap lead list is not lead generation. Qualify with three or four form fields, state your service area and price range, and reply fast: response time decides many Singapore deals. Some SMEs use Enterprise Singapore grant schemes for capability projects; we share documentation on request but do not promise grant approval." },
+      { h2: "Digital marketing packages Singapore: what sits inside", p: "Every package lists the number of pages, posts, ad builds or edits, the revision rounds and the delivery window. Prices on this page are indicative and shown in SGD for convenience; final scope, taxes and third-party ad budgets are confirmed in writing before work starts." }
+    ],
+    regionalLinks: [
+      { href: "../services/seo-optimization.html", label: "SEO Optimisation" },
+      { href: "../services/google-ads-management.html", label: "Google Ads Management" },
+      { href: "../services/meta-ads-management.html", label: "Meta Ads Management" },
+      { href: "../services/social-media-management.html", label: "Social Media Management" },
+      { href: "../services/website-design-development.html", label: "Website Design & Development" },
+      { href: "../web-development-design/", label: "Web Engineering Hub" },
+      { href: "../insights/international-digital-marketing-guide.html", label: "International Growth Guide" }
+    ],
+    localLinks: [
+      { href: "../industries/real-estate-marketing/", label: "Real Estate & Property", note: "Buyer and seller lead funnels, listing Reels and local search for Singapore property agencies." },
+      { href: "../industries/furniture-interiors-marketing/", label: "Interiors & Renovation", note: "Project lookbooks, quotation enquiries and Meta retargeting for renovation contractors and interior studios." },
+      { href: "../industries/education-coaching-marketing/", label: "Tuition & Education", note: "Enrolment funnels, class pages and trust content for tuition centres and course providers." },
+      { href: "../industries/hospitality-local-services-nz/", label: "F&B and Local Services", note: "Google Maps visibility, menu pages and Reels storytelling for cafés, restaurants, salons and clinics." }
+    ],
+    faqs: [
+      { q: "Do you have a physical office in Singapore?", a: "No. ORION.DIGITAL is a remote digital studio with no physical Singapore office. We work with Singapore businesses through scheduled calls, written briefs and shared documents." },
+      { q: "Are prices shown in Singapore Dollars (SGD)?", a: "Yes. This page defaults to SGD display pricing converted from our transparent USD base rates. Final scope, deliverables and any applicable taxes are confirmed in writing before kickoff." },
+      { q: "Which Singapore industries do you work with?", a: "We support F&B outlets, tuition centres, property agencies, renovation contractors and interior studios, dental and beauty clinics, e-commerce brands, technology startups and professional service firms." },
+      { q: "How do you handle Singapore data and marketing rules?", a: "We collect marketing consent at the point of capture, keep opt-out records, and check the Do Not Call Registry before any outbound call or message, in line with the PDPA and the DNC provisions." },
+      { q: "How quickly can a Singapore project start?", a: "Most projects start within 2 to 5 business days of written scope approval, with delivery windows from 2 to 21 days depending on the service." }
+    ]
   }
 ];
 
@@ -2553,7 +2608,7 @@ for (const m of MARKETS) {
       <section class="section">
         <div class="container">
           <span class="eyebrow">MARKET FOCUS // ${esc(m.country.toUpperCase())}</span>
-          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">Built for businesses in ${esc(m.cities.slice(0, 3).join(", "))} &amp; nationwide.</h2>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">${m.focusHeading || `Built for businesses in ${esc(m.cities.slice(0, 3).join(", "))} &amp; nationwide.`}</h2>
           <div class="pillar-grid">
             ${m.challenges.map((ch) => `
             <div class="pillar-card">
@@ -2563,6 +2618,21 @@ for (const m of MARKETS) {
           </div>
         </div>
       </section>
+
+      ${Array.isArray(m.guide) && m.guide.length > 0
+        ? `<section class="section">
+        <div class="container" style="max-width: 82ch;">
+          <span class="eyebrow">LOCAL MARKET NOTES // ${esc(m.country.toUpperCase())}</span>
+          <h2 class="section-title" style="margin-top: 0.5rem; margin-bottom: 1rem;">What ${esc(m.country)} buyers actually compare.</h2>
+          ${m.guide
+            .map(
+              (g) => `<h3 style="font-size: 1.2rem; margin: 1.65rem 0 0.5rem;">${esc(g.h2)}</h3>
+          <p style="color: var(--fg-muted);">${esc(g.p)}</p>`
+            )
+            .join("")}
+        </div>
+      </section>`
+        : ""}
 
       <section class="section">
         <div class="container">
@@ -2637,7 +2707,7 @@ for (const m of MARKETS) {
               We align high-intent search capture, clean landing architecture, and disciplined creative production so your budget targets buyers actively looking for your service—while you retain 100% ownership of your ad accounts, website code, and domains.
             </p>
             <p style="color: var(--fg-muted);">
-              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
+              Supported across our remote delivery markets: <a href="../../united-kingdom/">United Kingdom</a>, <a href="../../usa/">United States</a>, <a href="../../australia/">Australia</a>, <a href="../../new-zealand/">New Zealand</a>, <a href="../../singapore/">Singapore</a>, <a href="../../uae/">UAE</a>, <a href="../../saudi-arabia/">Saudi Arabia</a>, and <a href="../../oman/">Oman</a>.
             </p>
           </div>
           <div class="pillar-card">

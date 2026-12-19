@@ -201,6 +201,18 @@
 
 ---
 
+## SINGAPORE BACKLINK TRACK (2026-12-19)
+
+Singapore joined the target markets on 2026-12-19. A separate tracker holds 34 qualified Singapore prospects, each URL reachability-checked on that date.
+
+- **File:** `seo-reports/SINGAPORE-BACKLINK-PROSPECTS.csv`
+- **Groups:** local directories (Yellow Pages SG, Streetdirectory, SGPBusiness, Singapore Expats, SG Directory, Expat Living, The Finder), agency directories (Clutch, GoodFirms, Sortlist, DesignRush, Semrush Agencies), startup and tech media (Tech in Asia, e27, KrASIA, DealStreetAsia, TechNode, Vulcan Post), marketing and business publications (Marketing-Interactive, Campaign Asia, The Drum, Singapore Business Review, Branding in Asia, Rice Media), chambers (SBF, SCCCI, SGTech, Marketing Institute of Singapore), design and dev communities (DesignSingapore, BLOCK71, HardwareZone, Crunchbase, Behance, Dribbble, Hashnode, Medium).
+- **Status:** 0 live Singapore backlinks. Nothing has been submitted yet.
+- **Order:** start with the local directories and Semrush Agencies (free, fast). Agency directories need a business email check. Publications need a Singapore data-led pitch.
+- **Rule:** one backlink per domain. Add an entry to `backlink_domain_ledger.json` only after the live link is checked.
+
+---
+
 ## NEXT STEPS (This Week)
 
 1. **Today:** Submit to Clutch.co, GoodFirms, Sortlist, Agency Spotter
