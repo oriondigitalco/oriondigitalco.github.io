@@ -1267,8 +1267,8 @@ const SILO_HUBS = [
     slug: "local-seo-new-zealand",
     eyebrow: "SILO 06 // LOCAL SEARCH & GOOGLE MAPS NZ",
     title: "Local SEO Services New Zealand | ORION.DIGITAL",
-    h1: "Local SEO &amp; Google Business Profile Optimisation for NZ.",
-    description: "Attract more local customers in Auckland, Wellington, Christchurch & across New Zealand with compliant Google Business Profile & local SEO.",
+    h1: "Local SEO Services &amp; Google Business Profile Optimisation for NZ Businesses.",
+    description: "Local SEO services for New Zealand businesses: Google Business Profile setup, local schema, city service pages and better Google Maps visibility. From NZ$79.",
     lead: "Help nearby New Zealand customers find and trust your business on Google Search and Google Maps—without fake addresses or spammy citations.",
     serviceSlugs: ["google-business-profile-optimization", "seo-optimization", "website-design-development"],
     siblings: [
@@ -1282,7 +1282,10 @@ const SILO_HUBS = [
     ],
     faqs: [
       { q: "Can a remote studio help with New Zealand Local SEO?", a: "Yes. We optimise your website's local schema, city-targeted service copy, and Google Business Profile structure remotely while you retain full ownership and verification." },
-      { q: "How much does Local SEO setup cost?", a: "Google Business Profile Optimisation starts at NZ$79 and Technical/Local On-Page SEO starts at NZ$149." }
+      { q: "How much does Local SEO setup cost?", a: "Google Business Profile Optimisation starts at NZ$79 and Technical/Local On-Page SEO starts at NZ$149." },
+      { q: "What do local SEO services include?", a: "A local SEO service includes Google Business Profile optimisation, local keyword research, city and service page copy, local business schema, citation checks, review guidance and clear ranking reports." },
+      { q: "How long do local SEO services take to work?", a: "Profile and website fixes can improve Google Maps visibility within four to eight weeks. Competitive suburbs and city-centre keywords usually take three to six months of consistent work." },
+      { q: "Which New Zealand cities do you cover?", a: "We work with businesses in Auckland, Wellington, Christchurch, Hamilton, Tauranga, Dunedin and regional New Zealand. All work is delivered remotely and your Google Business Profile verification stays in your control." }
     ]
   },
   {
@@ -1594,9 +1597,9 @@ const INDUSTRIES = [
   {
     slug: "furniture-interiors-marketing",
     eyebrow: "INDUSTRY 06 // FURNITURE, JOINERY & INTERIORS",
-    title: "Marketing for Furniture & Joinery Brands | ORION.DIGITAL",
-    h1: "Showroom Traffic, Custom Enquiries &amp; Online Sales for Furniture Brands.",
-    description: "Editorial social creatives, product SEO, Meta Ads, and custom websites for bespoke furniture makers, joinery workshops & homeware brands.",
+    title: "Furniture Digital Marketing & Interior SEO | ORION.DIGITAL",
+    h1: "Furniture Digital Marketing for Showrooms, Makers &amp; Joinery Studios.",
+    description: "Furniture digital marketing for makers, showrooms and joinery studios: product SEO, Meta Ads, editorial creatives and websites that win enquiries.",
     lead: "High-consideration furniture and bespoke joinery buyers research craftsmanship online weeks before visiting a showroom or requesting a quote. Visual authority and search visibility turn browsers into qualified orders.",
     problems: [
       "Low-contrast smartphone photos failing to communicate timber quality, joinery, and craftsmanship.",
@@ -1607,6 +1610,12 @@ const INDUSTRIES = [
       { slug: "meta-ads-management", reason: "Visual prospecting and showroom/catalogue retargeting across Instagram and Facebook." },
       { slug: "graphic-design", reason: "Editorial lookbook carousels, dimension cards, and campaign creatives." },
       { slug: "seo-optimization", reason: "Structure collection and service pages for high-intent buyer searches." }
+    ],
+    faqs: [
+      { q: "What is furniture digital marketing?", a: "Furniture digital marketing covers the SEO, paid ads, social content and website work that help furniture makers, showrooms and joinery studios attract buyers and win quote requests online." },
+      { q: "How do furniture brands get more enquiries online?", a: "Publish clear product and service pages for each collection, show real craftsmanship photos and Reels, optimise your Google Business Profile for showroom visits, and retarget lookbook visitors with Meta Ads." },
+      { q: "Do you work with custom joinery and fit-out companies?", a: "Yes. We build campaigns for bespoke furniture makers, cabinetry workshops and commercial fit-out studios targeting homeowners, interior designers and developers." },
+      { q: "How long does furniture SEO take to show results?", a: "Collection and service pages usually start ranking within three to six months. Paid search and Meta campaigns can generate showroom and catalogue enquiries within the first month." }
     ],
     guideLink: { href: "../../insights/seo-vs-google-ads-small-business.html", label: "Read: SEO vs Google Ads for Small Businesses" }
   },
@@ -1656,6 +1665,16 @@ for (const ind of INDUSTRIES) {
       }
     ]
   };
+  if (Array.isArray(ind.faqs) && ind.faqs.length > 0) {
+    schema["@graph"].push({
+      "@type": "FAQPage",
+      mainEntity: ind.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a }
+      }))
+    });
+  }
 
   fs.writeFileSync(
     path.join(indDir, "index.html"),
@@ -1743,6 +1762,23 @@ for (const ind of INDUSTRIES) {
           </div>
         </div>
       </section>
+
+      ${Array.isArray(ind.faqs) && ind.faqs.length > 0
+        ? `<section class="section">
+        <div class="container">
+          <h2 style="font-size: 1.75rem; margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
+          <div class="faq-list">
+            ${ind.faqs.map((f, i) => `
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="ind-faq-${i}">
+                <span>${esc(f.q)}</span><span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="ind-faq-${i}" class="faq-panel" hidden>${esc(f.a)}</div>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>`
+        : ""}
       `,
     })
   );
@@ -1752,18 +1788,37 @@ for (const ind of INDUSTRIES) {
 const INSIGHTS = [
   {
     slug: "seo-cost-new-zealand",
-    title: "How Much Does SEO Cost in New Zealand? (NZD Guide)",
-    metaTitle: "How Much Does SEO Cost in New Zealand? | ORION.DIGITAL",
-    description: "Realistic New Zealand SEO pricing in NZD: compare freelance, local NZ agency retainers, fixed-price audits & lean remote options for SMEs.",
+    title: "SEO Pricing NZ: How Much Does SEO Cost in New Zealand?",
+    metaTitle: "SEO Cost NZ: How Much Does SEO Cost in New Zealand?",
+    description: "SEO pricing NZ explained: what SEO costs per month in NZD, freelance vs agency rates, one-off audits, and ORION.DIGITAL packages from NZ$149.",
     date: "2026-12-15",
-    readTime: "5 min read",
+    readTime: "7 min read",
     ctaService: "SEO Optimisation",
     ctaHref: "../seo-services-new-zealand/",
     ctaLabel: "Explore NZ SEO Services",
     sections: [
       { h2: "Typical New Zealand SEO Pricing Benchmarks (NZD)", p: "Across New Zealand, ongoing monthly SEO retainers from Auckland, Wellington, and Christchurch agencies typically range from NZ$750 to NZ$1,000+ per month (+ GST) for entry-level local plans, and NZ$1,200 to NZ$2,500+ per month (+ GST) for competitive national growth campaigns. One-off technical SEO setups and audits commonly range between NZ$1,000 and NZ$2,500." },
+      { h2: "How Much Does SEO Cost Per Month in New Zealand?", p: "Most New Zealand businesses pay between NZ$500 and NZ$2,500 + GST per month for ongoing SEO. Small local businesses usually spend NZ$500 to NZ$1,000 per month for one location or service area. Growing businesses that target several cities or national keywords usually spend NZ$1,000 to NZ$2,500 per month. E-commerce stores and competitive national campaigns often go above NZ$2,500 per month." },
+      { h2: "SEO Pricing NZ by Provider Type", p: "Freelancers in New Zealand typically charge NZ$60 to NZ$150 per hour or NZ$400 to NZ$1,200 per month. Boutique agencies charge NZ$750 to NZ$2,500 per month. Larger agencies commonly charge NZ$2,500 to NZ$6,000+ per month because of account managers and office overheads. A lean remote studio like ORION.DIGITAL sits lower because you pay for execution, not layers of management." },
+      { h2: "One-Off SEO Audits and Setup Costs", p: "Not every business needs a monthly retainer. A one-off technical SEO audit, keyword map and on-page fix list usually costs NZ$1,000 to NZ$2,500 with a New Zealand agency. Project work such as a site migration, schema markup or a set of new landing pages is often quoted as a fixed fee, so you know the cost before work starts. ORION.DIGITAL offers fixed-scope audits from NZ$149." },
+      { h2: "SEO Costs by Business Size", p: "A new local business needs a Google Business Profile, a fast website and a few service pages. A multi-location business needs city pages, internal links and local schema for each area. An online store needs category optimisation, product schema and technical fixes at scale. Scope grows with the number of pages, locations and keywords you target, not with a fixed package." },
       { h2: "Why Agency Retainers Often Feel Expensive for SMEs", p: "Traditional brick-and-mortar agencies carry city-centre office leases and layered account management costs. When you work with a lean remote digital studio like ORION.DIGITAL, your budget goes directly into technical audits, schema engineering, keyword mapping, and on-page execution—with modular starting packages from NZ$149." },
-      { h2: "What Should Be Included Before You Pay", p: "Before committing to any SEO provider, verify four essentials: 1) Full ownership of Google Search Console and GA4, 2) Clear keyword mapping per landing page without cannibalisation, 3) Valid JSON-LD structured data and Core Web Vitals checks, and 4) Honest reporting with zero fake '#1 ranking guarantees'." }
+      { h2: "What Should Be Included Before You Pay", p: "Before committing to any SEO provider, verify four essentials: 1) Full ownership of Google Search Console and GA4, 2) Clear keyword mapping per landing page without cannibalisation, 3) Valid JSON-LD structured data and Core Web Vitals checks, and 4) Honest reporting with zero fake '#1 ranking guarantees'." },
+      { h2: "Cheap SEO vs Proper SEO: What You Actually Pay For", p: "Low-cost SEO offers often deliver auto-generated articles, spammy directory links or no work at all. Proper SEO includes keyword research, clean site architecture, valid structured data, honest reporting and owner access to Search Console and Analytics. Ask every provider what they will change in the first 30 days and how they will report it." }
+    ],
+    faqs: [
+      { q: "How much does SEO cost per month in New Zealand?", a: "Most New Zealand small businesses pay NZ$500 to NZ$2,500 per month plus GST for ongoing SEO. Local single-area plans sit at the lower end; national and e-commerce campaigns sit at the higher end." },
+      { q: "How much does an SEO audit cost in NZ?", a: "A one-off technical SEO audit with a keyword map and action list typically costs NZ$1,000 to NZ$2,500 in New Zealand. ORION.DIGITAL offers fixed-scope audits from NZ$149 so you can see the priorities first." },
+      { q: "Is SEO cheaper with a remote studio?", a: "Yes. A remote studio has no city-centre office or account-management layers, so more of your budget goes into technical work, content and links. You keep full ownership of your accounts and website." },
+      { q: "How long does SEO take to show results?", a: "Local SEO fixes such as Google Business Profile updates can show in weeks. New content and competitive keywords usually take three to six months to gain stable rankings." },
+      { q: "Do your prices include GST or ad spend?", a: "No. Package prices exclude GST and paid advertising budgets. Google and Meta ad spend is paid directly by you from your own account." }
+    ],
+    relatedLinks: [
+      { href: "../seo-services-new-zealand/", label: "SEO Services New Zealand: packages and prices" },
+      { href: "../local-seo-new-zealand/", label: "Local SEO Services New Zealand" },
+      { href: "./website-design-cost-nz.html", label: "How Much Does Website Design Cost in NZ?" },
+      { href: "./seo-vs-google-ads-small-business.html", label: "SEO vs Google Ads for Small Businesses" },
+      { href: "./choose-digital-marketing-agency.html", label: "How to Choose a Digital Marketing Agency" }
     ]
   },
   {
@@ -2078,6 +2133,16 @@ for (const art of INSIGHTS) {
       }
     ]
   };
+  if (Array.isArray(art.faqs) && art.faqs.length > 0) {
+    artSchema["@graph"].push({
+      "@type": "FAQPage",
+      mainEntity: art.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a }
+      }))
+    });
+  }
 
   fs.writeFileSync(
     path.join(insightsDir, `${art.slug}.html`),
@@ -2108,6 +2173,19 @@ for (const art of INSIGHTS) {
           ${art.sections.map((sec) => `
           <h2 style="font-size: 1.5rem; margin-bottom: 0.75rem;">${esc(sec.h2)}</h2>
           <p style="margin-bottom: 1.75rem; color: var(--fg-muted);">${esc(sec.p)}</p>`).join("")}
+
+          ${Array.isArray(art.faqs) && art.faqs.length > 0
+            ? `<h2 style="font-size: 1.5rem; margin: 2.25rem 0 1rem;">Frequently Asked Questions</h2>
+          <div class="faq-list" style="margin-bottom: 2rem;">
+            ${art.faqs.map((f, i) => `
+            <div class="faq-item">
+              <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="art-faq-${i}">
+                <span>${esc(f.q)}</span><span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div id="art-faq-${i}" class="faq-panel" hidden>${esc(f.a)}</div>
+            </div>`).join("")}
+          </div>`
+            : ""}
 
           ${Array.isArray(art.relatedLinks) && art.relatedLinks.length > 0
             ? `<h2 style="font-size: 1.5rem; margin: 2.25rem 0 0.75rem;">Related services and country guides</h2>

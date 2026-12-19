@@ -15,11 +15,11 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 
 ## 1. Google Search Console (`https://search.google.com`)
 
-### 1A. Performance Intelligence (Web, 8–16 Dec 2026; last update 3 hours ago)
-- **Totals:** `1` click, `18` impressions, `5.6%` CTR, average position `20.8` (desktop `1` click / `15` impressions; mobile `0` / `3`).
-- **Top queries:** `orion agency web` (0 clicks, 2 impr, pos 10.0) · `clean creatives` (0/1, pos 4.0) · `seo pricing nz` (0/1, pos 86.0) · `local seo services` (0/1, pos 92.0) · `furniture digital marketing` (0/1, pos 95.0).
-- **Top pages:** `/` 1 click / 4 impr / 25% CTR / pos 1.5 · `/usa/` 0/5 / 0% / pos 7.8 · `/uae/` 0/3 / 0% / pos 6.7 · `/united-kingdom/` 0/2 / 0% / pos 11.5 · `/google-meta-ads-management/` 0/1 / pos 14.0 · `/insights/seo-cost-new-zealand.html` pos 86.0 · `/local-seo-new-zealand/` pos 92.0 · `/industries/furniture-interiors-marketing/` pos 95.0.
-- **Countries:** India 1/5 (pos 1.4) · United States 0/5 (pos 7.8) · United Kingdom 0/2 (pos 11.5) · New Zealand 0/2 (pos 89.0) · Turkey 0/1 (pos 9.0) · UAE 0/1 (pos 10.0) · Brazil 0/1 (pos 14.0) · Singapore 0/1 (pos 95.0).
+### 1A. Performance Intelligence (Web, 8–17 Dec 2026; last update 3.5 hours ago)
+- **Totals:** `2` clicks, `31` impressions, `6.5%` CTR, average position `36`.
+- **Top queries (10 of 11 shown):** `orion agency web` (0 clicks, 4 impr) · `seo pricing nz` (0/3) · `how much does seo cost nz` (0/2) · `clean creatives` (0/1) · `orion marketing` (0/1) · `seo cost nz` (0/1) · `seo costs` (0/1) · `how much do seo services cost` (0/1) · `local seo services` (0/1) · `furniture digital marketing` (0/1).
+- **Top pages:** `/usa/` 1 click / 9 impr · `/` 1/4 · `/insights/seo-cost-new-zealand.html` 0/9 · `/uae/` 0/3 · `/united-kingdom/` 0/2 · `/google-meta-ads-management/` 0/1 · `/australia/` 0/1 · `/local-seo-new-zealand/` 0/1 · `/industries/furniture-interiors-marketing/` 0/1.
+- **Query-led optimisation (2026-12-19):** rewrote titles, H1s, descriptions and added FAQs with FAQPage schema on `/insights/seo-cost-new-zealand.html` (now 8 sections + 5 FAQs), `/local-seo-new-zealand/` (5 FAQs) and `/industries/furniture-interiors-marketing/` (4 FAQs); homepage description now names ORION.DIGITAL as a global digital marketing and web agency. Build, seo-audit (0 issues) and e2e (pass) all clean.
 - **CTR action taken (`2026-12-18`):** `/usa/`, `/uae/` and `/united-kingdom/` sit on page 1–2 with 0 clicks, so all 7 country pages received sharper keyword-first titles, rewritten meta descriptions, 4 country FAQs each, local city/industry copy and contextual links to industries, services and guides.
 - **Pages report:** last updated `2026-12-14`: `9` known pages, `1` indexed, `8` crawled – currently not indexed. This report lags behind live URL Inspection.
 
