@@ -137,65 +137,60 @@
             <span id="enquiry-email-error" class="form-error" role="alert"></span>
           </div>
 
+          <div class="form-field">
+            <label class="form-label" for="enquiry-business">Business Name</label>
+            <input id="enquiry-business" class="form-control" type="text" name="business" autocomplete="organization">
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="enquiry-website">Business Website URL</label>
+            <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
+          </div>
+
           <div hidden aria-hidden="true">
             <label for="enquiry-honeypot">Leave this empty</label>
             <input id="enquiry-honeypot" type="text" name="company_url" tabindex="-1" autocomplete="off">
           </div>
 
-          <div class="form-field form-field--full">
-            <label class="form-label" for="enquiry-description">What do you need help with? *</label>
-            <textarea id="enquiry-description" class="form-control" name="description" rows="4" required placeholder="One or two lines is enough, for example: I need more local enquiries for my restaurant." aria-describedby="enquiry-description-error"></textarea>
-            <span id="enquiry-description-error" class="form-error" role="alert"></span>
+          <div class="form-field">
+            <label class="form-label" for="enquiry-country">City / Country *</label>
+            <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., London, UK / Dubai, UAE / Sydney, Australia" required aria-describedby="enquiry-country-error">
+            <span id="enquiry-country-error" class="form-error" role="alert"></span>
           </div>
 
-          <details class="form-extra">
-            <summary>Add more details (optional)</summary>
-            <div class="form-extra__body">
-              <div class="form-field">
-                <label class="form-label" for="enquiry-business">Business name</label>
-                <input id="enquiry-business" class="form-control" type="text" name="business" autocomplete="organization">
-              </div>
+          <div class="form-field">
+            <label class="form-label" for="enquiry-service">Required Service *</label>
+            <select id="enquiry-service" class="form-control" name="service" required aria-describedby="enquiry-service-error">
+              <option value="">Select a service...</option>
+            </select>
+            <span id="enquiry-service-error" class="form-error" role="alert"></span>
+          </div>
 
-              <div class="form-field">
-                <label class="form-label" for="enquiry-website">Website</label>
-                <input id="enquiry-website" class="form-control" type="url" name="website" placeholder="https://yourbusiness.com" autocomplete="url">
-              </div>
+          <div class="form-field">
+            <label class="form-label" for="enquiry-package">Selected Package</label>
+            <select id="enquiry-package" class="form-control" name="package">
+              <option value="Undecided">Undecided / Recommend for me</option>
+              <option value="BASIC">BASIC &mdash; Essential Solution</option>
+              <option value="STANDARD">STANDARD &mdash; Growth Solution</option>
+              <option value="PREMIUM">PREMIUM &mdash; Complete Solution</option>
+            </select>
+          </div>
 
-              <div class="form-field">
-                <label class="form-label" for="enquiry-country">City / Country</label>
-                <input id="enquiry-country" class="form-control" type="text" name="country" placeholder="e.g., London, UK / Dubai, UAE">
-                <span id="enquiry-country-error" class="form-error" role="alert"></span>
-              </div>
+          <div class="form-field form-field--full">
+            <label class="form-label" for="enquiry-budget">Estimated Project Budget</label>
+            <select id="enquiry-budget" class="form-control" name="budget">
+              <option value="Under $100">Under $100</option>
+              <option value="$100 - $300">$100 &ndash; $300</option>
+              <option value="$300 - $800">$300 &ndash; $800</option>
+              <option value="$800+">$800+</option>
+            </select>
+          </div>
 
-              <div class="form-field">
-                <label class="form-label" for="enquiry-service">Service</label>
-                <select id="enquiry-service" class="form-control" name="service">
-                  <option value="">Not sure yet</option>
-                </select>
-                <span id="enquiry-service-error" class="form-error" role="alert"></span>
-              </div>
-
-              <div class="form-field">
-                <label class="form-label" for="enquiry-package">Package</label>
-                <select id="enquiry-package" class="form-control" name="package">
-                  <option value="Undecided">Undecided / Recommend for me</option>
-                  <option value="BASIC">BASIC &mdash; Essential Solution</option>
-                  <option value="STANDARD">STANDARD &mdash; Growth Solution</option>
-                  <option value="PREMIUM">PREMIUM &mdash; Complete Solution</option>
-                </select>
-              </div>
-
-              <div class="form-field">
-                <label class="form-label" for="enquiry-budget">Budget</label>
-                <select id="enquiry-budget" class="form-control" name="budget">
-                  <option value="Under $100">Under $100</option>
-                  <option value="$100 - $300">$100 &ndash; $300</option>
-                  <option value="$300 - $800">$300 &ndash; $800</option>
-                  <option value="$800+">$800+</option>
-                </select>
-              </div>
-            </div>
-          </details>
+          <div class="form-field form-field--full">
+            <label class="form-label" for="enquiry-description">Project Description *</label>
+            <textarea id="enquiry-description" class="form-control" name="description" required placeholder="Tell us about your brand, goals, timeline, and links..." aria-describedby="enquiry-description-error"></textarea>
+            <span id="enquiry-description-error" class="form-error" role="alert"></span>
+          </div>
 
           <div class="form-field form-field--full">
             <button class="btn btn--primary-light btn-magnetic" type="submit">Send Project Enquiry</button>

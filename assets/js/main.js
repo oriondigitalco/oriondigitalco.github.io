@@ -409,9 +409,16 @@
         setError("enquiry-email", "Please enter a valid email address.");
         hasErrors = true;
       }
-      
-      if (desc.length < 10) {
-        setError("enquiry-description", "Please add one short line about what you need.");
+      if (country.length < 2) {
+        setError("enquiry-country", "Please specify your country or region.");
+        hasErrors = true;
+      }
+      if (!service) {
+        setError("enquiry-service", "Please select the service you need.");
+        hasErrors = true;
+      }
+      if (desc.length < 15) {
+        setError("enquiry-description", "Please share a brief project description (at least 15 characters).");
         hasErrors = true;
       }
 
@@ -469,13 +476,13 @@
         packet.append("email", email);
         packet.append("business", business || "Not provided");
         packet.append("website", website || "Not provided");
-        packet.append("country", country || "Not provided");
-        packet.append("service", service || "Not specified");
+        packet.append("country", country);
+        packet.append("service", service);
         packet.append("package", pkg || "Undecided");
         packet.append("budget", budget || "To be discussed");
         packet.append("currency", curCode);
         packet.append("description", desc);
-        packet.append("_subject", "ORION.DIGITAL Enquiry: " + (service || "General enquiry") + " (" + name + ")");
+        packet.append("_subject", "ORION.DIGITAL Enquiry: " + service + " (" + name + ")");
         packet.append("_template", "table");
         packet.append("_captcha", "false");
 
