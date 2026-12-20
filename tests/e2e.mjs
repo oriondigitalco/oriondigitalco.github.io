@@ -98,6 +98,7 @@ try {
   assert((await page.locator("#enquiry-name").getAttribute("aria-invalid")) === "true", "Contact form marks invalid empty name");
   await page.fill("#enquiry-name", "Alex Rivera");
   await page.fill("#enquiry-email", "alex@example.com");
+  await page.locator("#enquiry-form details.form-extra > summary").click();
   await page.fill("#enquiry-country", "United States");
   await page.selectOption("#enquiry-service", "SEO Optimisation");
   await page.fill("#enquiry-description", "Looking for a technical SEO audit and metadata plan for our SaaS website.");

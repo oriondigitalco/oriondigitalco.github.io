@@ -1210,6 +1210,46 @@ textarea.form-control {
   min-height: 1.1em;
 }
 
+.form-extra {
+  grid-column: 1 / -1;
+  margin-top: 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-strong);
+}
+
+.form-extra > summary {
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: var(--fg-muted);
+  list-style: none;
+}
+
+.form-extra > summary::-webkit-details-marker {
+  display: none;
+}
+
+.form-extra > summary::after {
+  content: "+";
+  float: right;
+}
+
+.form-extra[open] > summary::after {
+  content: "\2013";
+}
+
+.form-extra__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  .form-extra__body {
+    grid-template-columns: 1fr;
+  }
+}
+
 .form-status {
   grid-column: 1 / -1;
   margin: 0.75rem 0 0;
