@@ -482,7 +482,6 @@
         packet.append("budget", budget || "To be discussed");
         packet.append("currency", curCode);
         packet.append("description", desc);
-        packet.append("page", window.location.href);
         packet.append("_subject", "ORION.DIGITAL Enquiry: " + service + " (" + name + ")");
         packet.append("_template", "table");
         packet.append("_captcha", "false");
@@ -499,7 +498,8 @@
                 return {};
               })
               .then(function (data) {
-                if (!res.ok) throw new Error("send-failed");
+                var accepted = res.ok && String((data && data.success) || "true") !== "false";
+                if (!accepted) throw new Error("send-failed");
                 return data;
               });
           })
