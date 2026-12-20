@@ -1,5 +1,12 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-20 — Indexing Window: 5 More Pages Requested in Google
+- **GSC Request Indexing (`5` URLs accepted):** `/about.html` (was `URL is unknown to Google`), `/contact.html`, `/services.html`, `/portfolio.html`, `/portfolio/datawithdeepankar.html`. Every request returned `Indexing requested — URL was added to a priority crawl queue`.
+- **Quota:** the window closed with `Quota Exceeded` on `/portfolio/workingment.html`, so `21` URLs are still pending: the `5` remaining portfolio case studies, `/privacy.html`, `/terms.html` and the `15` `/services/*.html` pages.
+- **Microsoft / Bing:** new script `scripts/indexnow-ping.mjs` reads the live sitemap and POSTs every URL. Run: `api.indexnow.org` HTTP `200` (`64` URLs), `www.bing.com/indexnow` HTTP `200`, `yandex.com/indexnow` HTTP `202`.
+- **Analytics:** checked all `64` HTML files carry the GA4 tag `G-R1SB0ET3B0`; none is missing.
+- **Next:** retry the `21` pending URLs when the GSC quota resets; Bing Webmaster Tools property still needs a Microsoft sign-in.
+
 ## 2026-12-19 — Singapore Batch 8 Outreach (F&B, Tuition, Renovation, Clinics)
 - **Prospects:** `32` Singapore businesses added to `seo-reports/CLIENT-OUTREACH-LEADS.md` as Batch 8, numbered `119–150`: F&B `9` (Daily Ground, Atlas Coffeehouse, Keong Saik Bakery, Dona Manis, Group Therapy, Little Rogue, Bakeri, Thong Huat, Nassim Hill), tuition `8` (Brain Matter, Camden, Spring, Habitat, Focus, Gavin's, Alpha Grades, Mindlab), renovation `6` (Sin Siang Huat, PRDT, Hoong Fatt Heng, Dream Creations, PJ Designworks, King Hall), dental clinics `9` (Pang & Ng, DentalWorks, Ashford, Dental Forté, Dental People, Newlife, Dr Mike Teoh, Bright Dental, Toothsmith).
 - **Verification (`verify-batch8.mjs`):** every address found on the company's live page (HTTP 200) and the mail domain passed an MX check. Excluded: The Dessert Party, House of Hows, Home Reno (no email on page), Lionbuild and ARC Square (no MX record), B & F Dental (email not on live page).

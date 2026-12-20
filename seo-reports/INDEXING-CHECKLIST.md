@@ -33,7 +33,8 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 - **Confirmed on Google (`URL is on Google`):** `/insights/small-business-website-cost.html` (checked 2026-12-19).
 - **Quota (`2026-12-19`):** the window closed with `Quota Exceeded` on `/about.html` after `7` requests. Retry the list below when the quota resets.
 - **Sitemaps status (`2026-12-19`):** URL Inspection reports `No referring sitemaps detected` for `/singapore/` and `Temporary processing error` under Sitemaps for `/insights/b2b-lead-generation-uae-uk-usa.html`. Sitemap is live (HTTP `200`, `64` URLs) and submitted; re-check in GSC → Sitemaps after the next crawl.
-- **Still to submit (next quota window, re-check each with URL Inspection first):** `/about.html`, `/portfolio.html`, `/services.html`, `/contact.html`, `/privacy.html`, `/terms.html`, the `14` `/services/*.html` pages, the `6` `/portfolio/*.html` case studies.
+- **Request Indexing submitted (`2026-12-20`, new quota window, `5` URLs accepted):** `/about.html` (was `URL is unknown to Google`), `/contact.html`, `/services.html`, `/portfolio.html`, `/portfolio/datawithdeepankar.html`. All returned `Indexing requested — URL was added to a priority crawl queue`. The window closed with `Quota Exceeded` on `/portfolio/workingment.html`.
+- **Still to submit (next quota window):** `/portfolio/workingment.html`, `/portfolio/beetle-dynamics.html`, `/portfolio/boontoon.html`, `/portfolio/the-tutorment.html`, `/portfolio/shotsbysaqlain.html`, `/privacy.html`, `/terms.html` and the `15` `/services/*.html` pages.
 - **Pre-Submission Verification (all confirmed `2026-12-18`):** every URL returns HTTP `200` on the live site, is in `sitemap.xml` (`63` URLs), is `robots: index, follow`, has one `<h1>` and a self-referencing canonical. `node tests/seo-audit.mjs` reports `0` issues across all `64` HTML files. URL Inspection for `/digital-marketing-small-business-nz/` showed `No referring sitemaps detected`; keep the sitemap submitted and re-check after Google's next crawl.
 
 ## 2. Bing Webmaster Tools & IndexNow
@@ -41,6 +42,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 - [x] **Yandex sitemap ping** (`2026-12-18`): `https://yandex.com/ping?sitemap=...` returned HTTP `200`.
 - [x] **IndexNow re-ping** (`2026-12-18`): `11` updated URLs (3 new guides + homepage + 7 country pages) POSTed to `https://api.indexnow.org/indexnow` — HTTP `200`.
 - [x] **IndexNow full-site ping (`2026-12-19`):** all `64` URLs in the live `sitemap.xml` (including `/singapore/`) POSTed to `https://api.indexnow.org/indexnow` — HTTP `200`.
+- [x] **IndexNow full-site ping (`2026-12-20`, after the form revert):** `node scripts/indexnow-ping.mjs` POSTed all `64` sitemap URLs to `api.indexnow.org` (HTTP `200`), `www.bing.com/indexnow` (HTTP `200`) and `yandex.com/indexnow` (HTTP `202`). Microsoft/Bing and Yandex now have the current set of URLs.
 - [ ] **Bing Webmaster Tools property setup (recommended, owner action):** sign in at `https://www.bing.com/webmasters`, add `https://oriondigitalco.github.io/` (it can be imported directly from Google Search Console), and submit `https://oriondigitalco.github.io/sitemap.xml`. Verification is done by placing a generated token in one of two files at the site root — **`BingSiteAuth.xml`** (XML containing a `<User>` value) or **`msvalidate.01.txt`** (the 32-character token as plain text). Either is a one-file commit. Until the property exists, the token cannot be generated, so it cannot be pre-created.
 - [ ] **IndexNow auto-ping workflow — committed locally, push blocked:** `.github/workflows/indexnow.yml` reads the live `sitemap.xml`, builds an IndexNow payload for every URL, and POSTs it on every push to `main`. It is committed on the local branch `indexnow-workflow` (commit `78cdfac`) but **cannot be pushed from this session** — GitHub refuses to create workflow files without the `workflow` OAuth scope, and the current `gh` token only has `gist`, `read:org`, `repo`. **To publish it**, run the following once in a terminal (it opens a browser for approval), then push:
   ```powershell
@@ -116,6 +118,6 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 
 ---
 
-**Last Updated:** `2026-12-19`  
+**Last Updated:** `2026-12-20`  
 **Next Review:** `2026-12-22` (check Sitemaps, Pages report, and the next quota window)  
 **Files Updated:** `INDEXING-CHECKLIST.md`, `BACKLINK-SUBMISSION-TRACKER.csv`, `SEO-CHANGELOG.md`, `COMPLETE-SITE-AUDIT.md`, `KEYWORD-MAP.csv`, `CONTENT-CALENDAR.csv`, `CLIENT-OUTREACH-LEADS.md`, `backlink_domain_ledger.json`
