@@ -453,6 +453,77 @@
         country: country,
       });
 
+      var sendStatus = document.getElementById("enquiry-send-status");
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var endpoint = typeof contactCfg.formEndpoint === "string" ? contactCfg.formEndpoint.trim() : "";
+
+      function setSendStatus(message, state) {
+        if (!sendStatus) return;
+        sendStatus.textContent = message || "";
+        sendStatus.hidden = !message;
+        if (state) sendStatus.setAttribute("data-state", state);
+        else sendStatus.removeAttribute("data-state");
+      }
+
+      if (endpoint) {
+        setSendStatus("Sending your enquiry to our team...", "pending");
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.setAttribute("aria-busy", "true");
+        }
+        var packet = new URLSearchParams();
+        packet.append("name", name);
+        packet.append("email", email);
+        packet.append("business", business || "Not provided");
+        packet.append("website", website || "Not provided");
+        packet.append("country", country);
+        packet.append("service", service);
+        packet.append("package", pkg || "Undecided");
+        packet.append("budget", budget || "To be discussed");
+        packet.append("currency", curCode);
+        packet.append("description", desc);
+        packet.append("page", window.location.href);
+        packet.append("_subject", "ORION.DIGITAL Enquiry: " + service + " (" + name + ")");
+        packet.append("_template", "table");
+        packet.append("_captcha", "false");
+
+        fetch(endpoint, {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: packet,
+        })
+          .then(function (res) {
+            return res
+              .json()
+              .catch(function () {
+                return {};
+              })
+              .then(function (data) {
+                if (!res.ok) throw new Error("send-failed");
+                return data;
+              });
+          })
+          .then(function () {
+            setSendStatus(
+              "Enquiry sent. Our team received your brief and will reply to " + email + ". A copy of your brief is below.",
+              "sent"
+            );
+            trackEvent("enquiry_delivered", { service: service, currency: curCode });
+          })
+          .catch(function () {
+            setSendStatus(
+              "We could not send it automatically. Use the Email, WhatsApp or Copy button below to reach us directly.",
+              "failed"
+            );
+          })
+          .then(function () {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.removeAttribute("aria-busy");
+            }
+          });
+      }
+
       var outputBox = document.getElementById("enquiry-output");
       var preview = document.getElementById("enquiry-preview");
       var emailBtn = document.getElementById("dispatch-email");

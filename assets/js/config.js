@@ -18,6 +18,9 @@
     contact: {
       businessEmail: "connectwithoriondigital@gmail.com",
       whatsappNumber: "",
+      // Static-site form delivery: each valid submission is POSTed here and
+      // delivered by email. Leave as "" to disable automatic sending.
+      formEndpoint: "https://formsubmit.co/ajax/d2c7a1220e03115a25c802339df98d98",
     },
     social: {
       instagram: "https://www.instagram.com/oriondigital.co/",

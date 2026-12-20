@@ -649,7 +649,8 @@ fs.writeFileSync(
           </div>
 
           <div class="form-field form-field--full">
-            <button class="btn btn--primary-light btn-magnetic" type="submit">Generate Formatted Enquiry</button>
+            <button class="btn btn--primary-light btn-magnetic" type="submit">Send Project Enquiry</button>
+            <p id="enquiry-send-status" class="form-status" role="status" aria-live="polite" hidden></p>
           </div>
 
           <div id="enquiry-output" class="enquiry-output" hidden>
