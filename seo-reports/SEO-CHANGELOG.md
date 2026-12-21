@@ -1,5 +1,13 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-21 (later) — Sitemap Fetch Error Rechecked and Resubmitted; Off-Page Sheet Started
+- **GSC sitemap error:** the Sitemaps report showed `/sitemap.xml` as `Couldn't fetch`, type `Unknown`, `0` discovered pages, last read `Dec 16, 2026`. The drilldown said `Sitemap could not be read`.
+- **Checks on the live file (all pass):** HTTP `200`, `Content-Type: application/xml`, `11,143` bytes, valid XML, `64` `<loc>` entries, no duplicate URLs, every URL returns `200`, `robots.txt` allows all bots and names the sitemap, response is the same over IPv4 and IPv6 and with a Googlebot user agent, live file is byte-identical to the repository copy.
+- **Action:** resubmitted `https://oriondigitalco.github.io/sitemap.xml` in GSC. The submit date changed from `Dec 16, 2026` to `Dec 21, 2026`, so Google accepted the resubmission and will re-read the file.
+- **Note:** the Pages report shows `27` indexed and `1` `Crawled - currently not indexed`, so Googlebot can crawl the site. The error is limited to the sitemap fetch. Check the Sitemap row again in `2-3` days.
+- **Off-page started:** new sheet `seo-reports/OFF-PAGE-EXECUTION-2026-12-21.md` holds the live-link check, the copy block, and the order of work (Google-login profiles, email-check directories, Singapore directories, client links). Hashnode signup is blocked: the onboarding email field is disabled until a Google or GitHub sign-in, and every other directory needs an email verification code.
+- **Live-link check:** `instagram.com`, `github.com` and `dev.to` return `200`. `medium.com`, `behance.net` and `fiverr.com` return `403` and `linkedin.com` returns `999` to bots only; these are bot blocks, not dead links.
+
 ## 2026-12-21 — Indexing Complete: All Remaining 22 URLs Requested in Google
 - **GSC Request Indexing (`22` URLs accepted, new quota window):** all `5` portfolio case studies first (`/portfolio/workingment.html`, `/portfolio/beetle-dynamics.html`, `/portfolio/boontoon.html`, `/portfolio/the-tutorment.html`, `/portfolio/shotsbysaqlain.html`), then `/privacy.html`, `/terms.html`, and all `15` `/services/*.html` pages. Each returned `Indexing requested — URL was added to a priority crawl queue`; no quota error appeared.
 - **Result:** the pending list is empty. Every URL in `sitemap.xml` has now had a Request Indexing submission in Google Search Console.
