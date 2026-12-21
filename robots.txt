@@ -20,3 +20,4 @@ User-agent: ClaudeBot
 Allow: /
 
 Sitemap: https://oriondigitalco.github.io/sitemap.xml
+Sitemap: https://oriondigitalco.github.io/sitemap-index.xml

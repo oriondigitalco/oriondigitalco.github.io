@@ -2729,7 +2729,7 @@ for (const m of MARKETS) {
 // 10. robots.txt & sitemap.xml
 fs.writeFileSync(
   path.join(rootDir, "robots.txt"),
-  `User-agent: *\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`,
+  `User-agent: *\nAllow: /\n\nUser-agent: Googlebot\nAllow: /\n\nUser-agent: Bingbot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\nSitemap: ${SITE_URL}/sitemap-index.xml\n`,
   "utf8"
 );
 
@@ -2758,4 +2758,11 @@ fs.writeFileSync(
   "utf8"
 );
 
-console.log(`Generated 7 root subpages, ${SILO_HUBS.length} silo hubs, ${INDUSTRIES.length} industry pages, ${INSIGHTS.length + 1} insights pages, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, and sitemap.xml.`);
+// A sitemap index gives Google a second fetch path to the same XML sitemap.
+fs.writeFileSync(
+  path.join(rootDir, "sitemap-index.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>${SITE_URL}/sitemap.xml</loc><lastmod>${BUILD_DATE}</lastmod></sitemap>\n</sitemapindex>\n`,
+  "utf8"
+);
+
+console.log(`Generated 7 root subpages, ${SILO_HUBS.length} silo hubs, ${INDUSTRIES.length} industry pages, ${INSIGHTS.length + 1} insights pages, ${SERVICES.length} service pages, ${PORTFOLIO.length} portfolio pages, robots.txt, sitemap.xml, and sitemap-index.xml.`);
