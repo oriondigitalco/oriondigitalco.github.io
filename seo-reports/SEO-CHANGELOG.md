@@ -1,5 +1,14 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-21 (evening) — Sitemap Index Added as a Second Fetch Path
+- **Why:** the `/sitemap.xml` row still showed `Couldn't fetch` after the earlier resubmission, although the live file passes every technical check.
+- **New file:** `sitemap-index.xml` at the site root. It is a valid `<sitemapindex>` with one child, `https://oriondigitalco.github.io/sitemap.xml`, and `lastmod` `2026-12-21`.
+- **`robots.txt`:** now lists both `Sitemap: /sitemap.xml` and `Sitemap: /sitemap-index.xml`.
+- **Build:** `scripts/build-pages.mjs` writes both files and both robots lines, so a rebuild keeps them.
+- **Checks:** build OK (`64` HTML files), `node tests/seo-audit.mjs` → `0` issues, both XML files parse, live `sitemap-index.xml` returns `200` after the GitHub Pages deploy, live `robots.txt` shows both sitemap lines.
+- **GSC:** `https://oriondigitalco.github.io/sitemap-index.xml` submitted and listed with submit date `Dec 21, 2026`. Both rows showed `Couldn't fetch` at submit time; Google fills the status on its next fetch.
+- **Commits:** `76ac710` (sitemap index, robots, build script) pushed to `main`.
+
 ## 2026-12-21 (later) — Sitemap Fetch Error Rechecked and Resubmitted; Off-Page Sheet Started
 - **GSC sitemap error:** the Sitemaps report showed `/sitemap.xml` as `Couldn't fetch`, type `Unknown`, `0` discovered pages, last read `Dec 16, 2026`. The drilldown said `Sitemap could not be read`.
 - **Checks on the live file (all pass):** HTTP `200`, `Content-Type: application/xml`, `11,143` bytes, valid XML, `64` `<loc>` entries, no duplicate URLs, every URL returns `200`, `robots.txt` allows all bots and names the sitemap, response is the same over IPv4 and IPv6 and with a Googlebot user agent, live file is byte-identical to the repository copy.
