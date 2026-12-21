@@ -1,5 +1,10 @@
 # ORION.DIGITAL — SEO Campaign Changelog
 
+## 2026-12-21 — Indexing Complete: All Remaining 22 URLs Requested in Google
+- **GSC Request Indexing (`22` URLs accepted, new quota window):** all `5` portfolio case studies first (`/portfolio/workingment.html`, `/portfolio/beetle-dynamics.html`, `/portfolio/boontoon.html`, `/portfolio/the-tutorment.html`, `/portfolio/shotsbysaqlain.html`), then `/privacy.html`, `/terms.html`, and all `15` `/services/*.html` pages. Each returned `Indexing requested — URL was added to a priority crawl queue`; no quota error appeared.
+- **Result:** the pending list is empty. Every URL in `sitemap.xml` has now had a Request Indexing submission in Google Search Console.
+- **Checks:** URL Inspection before each request showed `URL is unknown to Google` for these pages, so the requests are the first crawl signal for them.
+
 ## 2026-12-20 — Indexing Window: 5 More Pages Requested in Google
 - **GSC Request Indexing (`5` URLs accepted):** `/about.html` (was `URL is unknown to Google`), `/contact.html`, `/services.html`, `/portfolio.html`, `/portfolio/datawithdeepankar.html`. Every request returned `Indexing requested — URL was added to a priority crawl queue`.
 - **Quota:** the window closed with `Quota Exceeded` on `/portfolio/workingment.html`, so `21` URLs are still pending: the `5` remaining portfolio case studies, `/privacy.html`, `/terms.html` and the `15` `/services/*.html` pages.

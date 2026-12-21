@@ -34,7 +34,7 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 - **Quota (`2026-12-19`):** the window closed with `Quota Exceeded` on `/about.html` after `7` requests. Retry the list below when the quota resets.
 - **Sitemaps status (`2026-12-19`):** URL Inspection reports `No referring sitemaps detected` for `/singapore/` and `Temporary processing error` under Sitemaps for `/insights/b2b-lead-generation-uae-uk-usa.html`. Sitemap is live (HTTP `200`, `64` URLs) and submitted; re-check in GSC → Sitemaps after the next crawl.
 - **Request Indexing submitted (`2026-12-20`, new quota window, `5` URLs accepted):** `/about.html` (was `URL is unknown to Google`), `/contact.html`, `/services.html`, `/portfolio.html`, `/portfolio/datawithdeepankar.html`. All returned `Indexing requested — URL was added to a priority crawl queue`. The window closed with `Quota Exceeded` on `/portfolio/workingment.html`.
-- **Still to submit (next quota window):** `/portfolio/workingment.html`, `/portfolio/beetle-dynamics.html`, `/portfolio/boontoon.html`, `/portfolio/the-tutorment.html`, `/portfolio/shotsbysaqlain.html`, `/privacy.html`, `/terms.html` and the `15` `/services/*.html` pages.
+- **Request Indexing submitted (`2026-12-21`, new quota window, `22` URLs accepted — all remaining):** all `5` portfolio case studies (`/portfolio/workingment.html`, `/portfolio/beetle-dynamics.html`, `/portfolio/boontoon.html`, `/portfolio/the-tutorment.html`, `/portfolio/shotsbysaqlain.html`), `/privacy.html`, `/terms.html` and all `15` `/services/*.html` pages. Every URL returned `Indexing requested — URL was added to a priority crawl queue`; no quota error. This clears the pending list: every sitemap URL has now had a Request Indexing submission.
 - **Pre-Submission Verification (all confirmed `2026-12-18`):** every URL returns HTTP `200` on the live site, is in `sitemap.xml` (`63` URLs), is `robots: index, follow`, has one `<h1>` and a self-referencing canonical. `node tests/seo-audit.mjs` reports `0` issues across all `64` HTML files. URL Inspection for `/digital-marketing-small-business-nz/` showed `No referring sitemaps detected`; keep the sitemap submitted and re-check after Google's next crawl.
 
 ## 2. Bing Webmaster Tools & IndexNow
@@ -118,6 +118,6 @@ All `60` sitemap URLs return HTTP `200`, are `index, follow`, have one `<h1>`, a
 
 ---
 
-**Last Updated:** `2026-12-20`  
+**Last Updated:** `2026-12-21`  
 **Next Review:** `2026-12-22` (check Sitemaps, Pages report, and the next quota window)  
 **Files Updated:** `INDEXING-CHECKLIST.md`, `BACKLINK-SUBMISSION-TRACKER.csv`, `SEO-CHANGELOG.md`, `COMPLETE-SITE-AUDIT.md`, `KEYWORD-MAP.csv`, `CONTENT-CALENDAR.csv`, `CLIENT-OUTREACH-LEADS.md`, `backlink_domain_ledger.json`
