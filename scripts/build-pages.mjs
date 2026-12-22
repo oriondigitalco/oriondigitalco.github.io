@@ -2035,8 +2035,8 @@ const INSIGHTS = [
     title: "How to Choose a Digital Marketing Agency Without Lock-In",
     metaTitle: "How to Choose a Marketing Agency Without Lock-In | ORION.DIGITAL",
     description: "A buyer's checklist for choosing a digital marketing agency: ownership of accounts and data, clear scope, honest reporting, pricing and exit terms.",
-    date: "2026-12-18",
-    readTime: "5 min read",
+    date: "2026-12-22",
+    readTime: "6 min read",
     ctaService: "SEO Optimisation",
     ctaHref: "../about.html",
     ctaLabel: "Learn About ORION.DIGITAL",
@@ -2045,7 +2045,9 @@ const INSIGHTS = [
       { h2: "2. Is the Scope Written Down Before You Pay?", p: "A clear proposal lists deliverables, number of pages or posts, revision rounds, delivery dates and what is excluded. Avoid open-ended monthly retainers with vague promises. Fixed-scope packages or monthly cycles with defined outputs make it easy to compare providers and to stop or scale work when priorities change." },
       { h2: "3. Are the Reporting Metrics Real and Transparent?", p: "Ask for a sample report. Look for enquiries, phone calls, form submissions, keyword positions and cost per lead, not vanity metrics such as impressions alone. Treat guaranteed top-ranking claims or fixed lead counts with caution: nobody controls Google's algorithm. Honest partners explain what they measure and how." },
       { h2: "4. What Do the Exit Terms Look Like?", p: "Check notice periods, handover rules and whether you keep campaign history when you leave. A fair agreement lets you cancel with reasonable notice and gives you admin access at the end. If exit terms are unclear, ask for them in writing before signing." },
-      { h2: "5. Questions to Ask Before You Sign", p: "Use this short list: Who will do the actual work? How do you measure success? Which tools or licenses are billed separately? What happens to my accounts if we part ways? Can I speak to a reference client? Compare two or three answers side by side and choose the partner that gives clear, direct answers." }
+      { h2: "5. Questions to Ask Before You Sign", p: "Use this short list: Who will do the actual work? How do you measure success? Which tools or licenses are billed separately? What happens to my accounts if we part ways? Can I speak to a reference client? Compare two or three answers side by side and choose the partner that gives clear, direct answers." },
+      { h2: "6. Red Flags That Signal Agency Lock-In", p: "Watch out for three common traps: bundled ad-spend markups where media bills are hidden inside one invoice, proprietary CMS or landing page builders that break if you stop paying a monthly fee, and 6-to-12 month lock-in contracts before any initial deliverables are proven. Transparent partners separate management fees from ad spend and build on portable open standards." },
+      { h2: "7. Modular Remote Studios vs. Traditional Retainers", p: "Traditional brick-and-mortar agencies often bundle office overheads and account-manager layers into high minimum retainers. Lean remote studios like ORION.DIGITAL offer modular Basic, Standard, and Premium tiers with published starting rates, direct strategist communication, and 100% client ownership of domains, ad accounts, and source files." }
     ],
     relatedLinks: [
       { href: "../about.html", label: "About ORION.DIGITAL" },
