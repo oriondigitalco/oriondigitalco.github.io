@@ -355,8 +355,8 @@ fs.writeFileSync(
   path.join(rootDir, "services.html"),
   layout({
     pagePath: "services.html",
-    title: "Digital Marketing, SEO & Web Design Services | ORION.DIGITAL",
-    description: "Explore 15 digital marketing, SEO optimisation, Google & Meta Ads, branding, video, and web design packages for ambitious businesses worldwide.",
+    title: "Digital Marketing Agency Pricing & 15 Packages | ORION",
+    description: "Transparent digital marketing agency pricing, SEO fees, Google & Meta Ads packages, and web design rates from $10 USD (auto-converted to local currency).",
     activeNav: "services",
     includeServicesScripts: true,
     schemaJson: {
@@ -1827,8 +1827,8 @@ const INSIGHTS = [
   {
     slug: "website-design-cost-nz",
     title: "How Much Does Website Design Cost in New Zealand?",
-    metaTitle: "How Much Does Website Design Cost in NZ? | ORION.DIGITAL",
-    description: "Compare New Zealand small business website design costs in NZD—freelancers, agencies, and high-speed static builds with zero vendor lock-in.",
+    metaTitle: "Website Design Cost NZ & Pricing Guide | ORION.DIGITAL",
+    description: "Compare NZ website design cost & agency fees (NZ$1,500–NZ$10,000+) vs fast semantic HTML5 builds with 100% domain ownership.",
     date: "2026-12-15",
     readTime: "4 min read",
     ctaService: "Website Design and Development",
@@ -1927,8 +1927,8 @@ const INSIGHTS = [
     slug: "digital-marketing-cost-australia",
     lang: "en",
     title: "Digital Marketing Costs for Australian Small Businesses",
-    metaTitle: "Digital Marketing Cost in Australia (AUD) | ORION.DIGITAL",
-    description: "Understand Australian digital marketing agency pricing in AUD (A$1,000–A$6,000+/mo) across SEO, Google Ads & Meta Ads for SMEs.",
+    metaTitle: "Digital Marketing Cost Australia (AUD Pricing) | ORION",
+    description: "Compare Australian digital marketing agency pricing & fees in AUD (A$1,000–A$6,000+/mo) across SEO, Google Ads & Meta Ads for SMEs.",
     date: "2026-12-15",
     readTime: "5 min read",
     ctaService: "SEO Optimisation",
