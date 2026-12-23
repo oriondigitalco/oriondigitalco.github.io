@@ -81,6 +81,23 @@
       "verified_via_gmail": true,
       "note": "LinkedIn profile completed with vanity URL /in/orion-digital/, OD logo, banner, headline, About, and https://oriondigitalco.github.io/ website link.",
       "timestamp": "2026-12-17T02:30:00+05:30"
+    },
+    {
+      "domain": "pinterest.com",
+      "live_url": "https://in.pinterest.com/oriondigitalco/",
+      "pin_url": "https://in.pinterest.com/pin/240942648811143204/",
+      "anchor_type": "brand_profile_and_pin_backlink",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-23T22:53:00+05:30"
+    },
+    {
+      "domain": "reddit.com",
+      "live_url": "https://www.reddit.com/user/oriondigitalco/",
+      "anchor_type": "brand_profile_and_social_link",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "timestamp": "2026-12-23T22:56:00+05:30"
     }
   ]
 }
