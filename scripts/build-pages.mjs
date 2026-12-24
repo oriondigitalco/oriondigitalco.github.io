@@ -248,7 +248,7 @@ fs.writeFileSync(
             "name": "ORION.DIGITAL",
             "url": `${SITE_URL}/`,
             "logo": OG_IMAGE,
-            "sameAs": ["https://www.instagram.com/oriondigital.co/", "https://www.pinterest.com/oriondigitalco/", "https://www.linkedin.com/in/orion-digital/", "https://www.behance.net/oriondigital6", "https://medium.com/@connectwithoriondigital", "https://www.reddit.com/user/oriondigitalco/", "https://www.tumblr.com/oriondigitalco", "https://github.com/oriondigitalco"],
+            "sameAs": ["https://www.instagram.com/oriondigital.co/", "https://www.pinterest.com/oriondigitalco/", "https://www.linkedin.com/in/orion-digital/", "https://www.behance.net/oriondigital6", "https://medium.com/@connectwithoriondigital", "https://www.reddit.com/user/oriondigitalco/", "https://www.tumblr.com/oriondigitalco", "https://github.com/oriondigitalco", "https://www.sortlist.com/agency/orion-digital-5", "https://www.facebook.com/profile.php?id=61597814048600"],
             "email": "connectwithoriondigital@gmail.com",
             "areaServed": [
               { "@type": "Country", "name": "United Kingdom" },
