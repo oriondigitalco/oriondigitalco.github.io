@@ -107,6 +107,33 @@
       "status": "LIVE",
       "verified_via_gmail": true,
       "timestamp": "2026-12-23T23:08:00+05:30"
+    },
+    {
+      "domain": "sortlist.com",
+      "live_url": "https://www.sortlist.com/agency/orion-digital-5",
+      "anchor_type": "agency_directory_profile",
+      "status": "LIVE",
+      "verified_via_gmail": true,
+      "note": "Published live with OD logo, Jaipur India HQ, remote global delivery, 25 team size, founded 2025, 5 core services.",
+      "timestamp": "2026-12-24T15:06:33+05:30"
+    },
+    {
+      "domain": "clutch.co",
+      "live_url": "https://clutch.co/profile/oriondigital",
+      "anchor_type": "agency_directory_profile",
+      "status": "PENDING",
+      "verified_via_gmail": true,
+      "note": "Submitted and under Clutch review. All 5 onboarding steps completed (Jaipur India, 2025, 25 employees, 5 service lines).",
+      "timestamp": "2026-12-24T14:50:37+05:30"
+    },
+    {
+      "domain": "goodfirms.co",
+      "live_url": "https://www.goodfirms.co/company/orion-digital",
+      "anchor_type": "agency_directory_profile",
+      "status": "PENDING",
+      "verified_via_gmail": true,
+      "note": "Submitted and under GoodFirms review. All 4 steps completed (Jaipur India, 2025, 10-49 employees, 5 service lines).",
+      "timestamp": "2026-12-24T15:05:31+05:30"
     }
   ]
 }
