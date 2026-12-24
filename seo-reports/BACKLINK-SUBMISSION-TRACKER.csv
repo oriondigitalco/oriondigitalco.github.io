@@ -7,14 +7,14 @@ Agency Spotter,https://www.agencyspotter.com/,PENDING,AUTH_REQUIRED,,,,
 Dev.to,https://dev.to/enter,2026-12-18,LIVE,connectwithoriondigital@gmail.com,Google OAuth,https://dev.to/oriondigitalco,https://dev.to/oriondigitalco/why-static-html-websites-cost-less-to-own-than-cheap-cms-builds-38gl,https://oriondigitalco.github.io/insights/small-business-website-cost.html,Profile + contextual article live (published 2026-12-18),2026-12-25,Profile and article verified HTTP 200 on 2026-12-18
 Hashnode,https://hashnode.com/onboard,2026-12-21,AUTH_REQUIRED,connectwithoriondigital@gmail.com,,,,,Blocked 2026-12-21: onboarding email field is disabled until a Google or GitHub sign-in; email verification code not reachable,2026-12-28,
 Medium,https://medium.com/@connectwithoriondigital,LIVE,connectwithoriondigital@gmail.com,,https://medium.com/@connectwithoriondigital/why-most-small-businesses-waste-40-of-their-google-ads-budget-and-how-to-fix-it-c13b851eeb93,Contextual link in article,,
-Behance,,PENDING,,,,,
-Dribbble,,PENDING,,,,,
+Behance,https://www.behance.net/oriondigital6,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://www.behance.net/oriondigital6,https://oriondigitalco.github.io/,ORION.DIGITAL,"Profile live: headline, About Me, website, links set; location India",2026-12-31,
+Dribbble,https://dribbble.com/signup,2026-12-24,LIVE,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://dribbble.com/connectwithoriondigital,https://oriondigitalco.github.io,ORION.DIGITAL,Profile live: bio + website text; location India; Company profile Orion Digital with Company URL saved; avatar uploaded,2026-12-31,
 LinkedIn Company Page,,PENDING,,,,,
 Crunchbase,,PENDING,,,,,
-About.me,,PENDING,,,,,
-Gravatar,,PENDING,,,,,
+About.me,https://about.me/signup,2026-12-24,BLOCKED,,,,,,Signup page sirf Facebook button deta hai; email form load nahi hua. Account nahi bana,2026-12-31,
+Gravatar,https://gravatar.com/site/signup,2026-12-24,PENDING OTP,connectwithoriondigital@gmail.com,OrionDig1tal!2026,,,ORION.DIGITAL,WordPress.com email verification code bheja gaya; OTP enter nahi kiya (user ne OTP par rukne ko kaha),2026-12-31,
 Substack,,PENDING,,,,,
-Product Hunt,,PENDING,,,,,
+Product Hunt,https://www.producthunt.com/,2026-12-24,BLOCKED,connectwithoriondigital@gmail.com,,,,ORION.DIGITAL,"Sign-in sirf LinkedIn/GitHub/X; LinkedIn login blocked, GitHub personal, X nahi. Brand account nahi ban sakta",2026-12-31,
 F6S,,PENDING,,,,,
 Wellfound (AngelList),,,PENDING,,,,,
 Bark UK,,PENDING,,,,,
@@ -33,3 +33,21 @@ Hotfrog NZ,,PENDING,,,,,
 Cylex NZ,,PENDING,,,,,
 Brownbook,,PENDING,,,,,
 Kompass,,PENDING,,,,,
+Pinterest,https://www.pinterest.com/oriondigitalco/,2026-12-23,LIVE,connectwithoriondigital@gmail.com,(see chat),https://www.pinterest.com/oriondigitalco/,https://www.pinterest.com/oriondigitalco/,ORION.DIGITAL,Profile live + optimized (bio, website, 4 boards). Instagram claim + auto-publish PENDING brand IG login,2026-12-30
+Tumblr,https://www.tumblr.com/register,2026-12-23,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://oriondigitalco.tumblr.com/,https://oriondigitalco.tumblr.com/,ORION.DIGITAL,Blog live + title/description/OG set. No auto-post (Tumblr bans mass automation),2026-12-30
+Quora,https://www.quora.com/,2026-12-23,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://www.quora.com/profile/Orion-Digital-12,https://www.quora.com/profile/Orion-Digital-12,ORION.DIGITAL,Profile live + bio with site link. Answer manually; no auto-post API,2026-12-30
+Reddit,https://www.reddit.com/user/oriondigitalco/,2026-12-23,LIVE,,, , , ,Profile bana: u/oriondigitalco, display name ORION.DIGITAL, bio me site link. Comment/post profile se backlink milega.,2026-12-30
+Facebook Page,https://www.facebook.com/profile.php?id=61597706562502,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(see chat),https://www.facebook.com/profile.php?id=61597706562502,https://www.facebook.com/profile.php?id=61597706562502,Orion Digital,Page live: avatar, cover, bio, website + email set. Username oriondigitalco pending,2026-12-31
+GitLab,https://gitlab.com/connectwithoriondigital,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://gitlab.com/connectwithoriondigital,https://gitlab.com/connectwithoriondigital,ORION.DIGITAL,Profile live: bio + website link,2026-12-31
+CodePen,https://codepen.io/Orion-Digital,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://codepen.io/Orion-Digital,https://codepen.io/Orion-Digital,ORION.DIGITAL,Profile live: bio + website link,2026-12-31
+Kaggle,https://www.kaggle.com/oriondigitalco,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://www.kaggle.com/oriondigitalco,https://www.kaggle.com/oriondigitalco,Orion Digital,Profile live. Bio/website pending,2026-12-31
+Linktree,https://linktr.ee/oriondigitalco,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://linktr.ee/oriondigitalco,https://oriondigitalco.github.io,ORION.DIGITAL,Free plan. 1 link live: ORION.DIGITAL -> site (published),2026-12-31
+Substack,https://substack.com/,2026-12-24,ACCOUNT ONLY,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://substack.com/,,,Account + email confirmed. Public profile/username pending,2026-12-31
+Stack Overflow,https://stackoverflow.com/users/signup,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://stackoverflow.com/users/33399307/orion-digital,https://oriondigitalco.github.io,Orion Digital,"Profile live: title, location India, website and About Me saved",2026-12-31,
+Open Collective,https://opencollective.com/create-account,2026-12-24,PENDING OTP,connectwithoriondigital@gmail.com,OrionDig1tal!2026,,,Orion Digital,Email verification code bheja gaya; OTP enter nahi kiya (user ne OTP par rukne ko kaha),2026-12-31,
+Contra,https://contra.com/sign-up?userType=independent,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://contra.com/oriondigital,https://oriondigitalco.github.io,Orion Digital,"Company profile live: Jaipur, Rajasthan, India; one-liner, website and logo set; onboarding complete on Free plan",2026-12-31,
+Upwork,https://www.upwork.com/signup,2026-12-24,ACCOUNT ONLY,connectwithoriondigital@gmail.com,(Google sign-in),https://www.upwork.com/nx/create-profile/glidepath,https://oriondigitalco.github.io,Orion Digital,"Google se account bana. Signup me country galti se Pakistan set hua; Account Settings > Location se India karna hoga (onboarding ke baad). Onboarding 2/5 tak: manual fill, category Sales & Marketing > Digital Marketing",2026-12-31,
+Fiverr,https://www.fiverr.com/join,2026-12-24,BLOCKED,connectwithoriondigital@gmail.com,(Google sign-in),,,Orion Digital,Google sign-in par Fiverr captcha 'It needs a human touch' aaya; account nahi bana,2026-12-31,
+Mastodon,https://mastodon.social/@oriondigitalco,2026-12-24,LIVE,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://mastodon.social/@oriondigitalco,https://mastodon.social/@oriondigitalco,ORION.DIGITAL,"Profile live: display name ORION.DIGITAL, avatar, cover, bio + custom field Website verified on public profile",2026-12-31,
+Hugging Face,https://huggingface.co/join,2026-12-24,BLOCKED,connectwithoriondigital@gmail.com,OrionDig1tal!2026,,,oriondigitalco,Join form pe hCaptcha challenge; account nahi bana,2026-12-31
+

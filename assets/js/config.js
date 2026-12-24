@@ -24,6 +24,7 @@
     },
     social: {
       instagram: "https://www.instagram.com/oriondigital.co/",
+      pinterest: "https://www.pinterest.com/oriondigitalco/",
       fiverr: "",
       linkedin: "https://www.linkedin.com/in/orion-digital/",
       github: "",
