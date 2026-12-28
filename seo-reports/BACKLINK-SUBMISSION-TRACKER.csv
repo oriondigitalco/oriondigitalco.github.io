@@ -12,7 +12,7 @@ Dribbble,https://dribbble.com/signup,2026-12-24,LIVE,connectwithoriondigital@gma
 LinkedIn Company Page,,PENDING,,,,,
 Crunchbase,,PENDING,,,,,
 About.me,https://about.me/signup,2026-12-24,BLOCKED,,,,,,Signup page sirf Facebook button deta hai; email form load nahi hua. Account nahi bana,2026-12-31,
-Gravatar,https://gravatar.com/site/signup,2026-12-24,PENDING OTP,connectwithoriondigital@gmail.com,OrionDig1tal!2026,,,ORION.DIGITAL,WordPress.com email verification code bheja gaya; OTP enter nahi kiya (user ne OTP par rukne ko kaha),2026-12-31,
+Gravatar,https://gravatar.com/site/signup,2026-12-24,LIVE,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://gravatar.com/bananathoroughly2f5331d93d,,ORION.DIGITAL,"Email verified; bio, location Jaipur India and Website link live on public profile",2026-12-31,
 Substack,,PENDING,,,,,
 Product Hunt,https://www.producthunt.com/,2026-12-24,BLOCKED,connectwithoriondigital@gmail.com,,,,ORION.DIGITAL,"Sign-in sirf LinkedIn/GitHub/X; LinkedIn login blocked, GitHub personal, X nahi. Brand account nahi ban sakta",2026-12-31,
 F6S,,PENDING,,,,,
@@ -44,7 +44,7 @@ Kaggle,https://www.kaggle.com/oriondigitalco,2026-12-24,LIVE,connectwithoriondig
 Linktree,https://linktr.ee/oriondigitalco,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://linktr.ee/oriondigitalco,https://oriondigitalco.github.io,ORION.DIGITAL,Free plan. 1 link live: ORION.DIGITAL -> site (published),2026-12-31
 Substack,https://substack.com/,2026-12-24,ACCOUNT ONLY,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://substack.com/,,,Account + email confirmed. Public profile/username pending,2026-12-31
 Stack Overflow,https://stackoverflow.com/users/signup,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://stackoverflow.com/users/33399307/orion-digital,https://oriondigitalco.github.io,Orion Digital,"Profile live: title, location India, website and About Me saved",2026-12-31,
-Open Collective,https://opencollective.com/create-account,2026-12-24,PENDING OTP,connectwithoriondigital@gmail.com,OrionDig1tal!2026,,,Orion Digital,Email verification code bheja gaya; OTP enter nahi kiya (user ne OTP par rukne ko kaha),2026-12-31,
+Open Collective,https://opencollective.com/create-account,2026-12-24,LIVE,connectwithoriondigital@gmail.com,OrionDig1tal!2026,https://opencollective.com/orion-digital,,Orion Digital,Email verified; public profile bio + clickable website link set,2026-12-31,
 Contra,https://contra.com/sign-up?userType=independent,2026-12-24,LIVE,connectwithoriondigital@gmail.com,(Google sign-in),https://contra.com/oriondigital,https://oriondigitalco.github.io,Orion Digital,"Company profile live: Jaipur, Rajasthan, India; one-liner, website and logo set; onboarding complete on Free plan",2026-12-31,
 Upwork,https://www.upwork.com/signup,2026-12-24,ACCOUNT ONLY,connectwithoriondigital@gmail.com,(Google sign-in),https://www.upwork.com/nx/create-profile/glidepath,https://oriondigitalco.github.io,Orion Digital,"Google se account bana. Signup me country galti se Pakistan set hua; Account Settings > Location se India karna hoga (onboarding ke baad). Onboarding 2/5 tak: manual fill, category Sales & Marketing > Digital Marketing",2026-12-31,
 Fiverr,https://www.fiverr.com/join,2026-12-24,BLOCKED,connectwithoriondigital@gmail.com,(Google sign-in),,,Orion Digital,Google sign-in par Fiverr captcha 'It needs a human touch' aaya; account nahi bana,2026-12-31,
